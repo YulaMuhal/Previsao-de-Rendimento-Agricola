@@ -1,0 +1,1446 @@
+﻿id_producao,ano_campanha,ano_inicio,ano_fim,provincia,distrito,cultura,area_plantada_ha,area_colhida_ha,producao_kg,fonte_registo
+PRO-00001,2010/2011,2010,2011,Nampula,Nampula,Milho,2485.4,2213.4,4477571,Direccao Provincial
+PRO-00002,2010/2011,2010,2011,Nampula,Nampula,Mandioca,1519.3,1358.7,17832733,Relatorio local
+PRO-00003,2010/2011,2010,2011,Nampula,Nampula,Amendoim,557.7,516.8,557467,Relatorio local
+PRO-00004,2010/2011,2010,2011,Nampula,Nampula,Feijão,744.6,680.8,738268,Estimativa distrital
+PRO-00005,2010/2011,2010,2011,Nampula,Nampula,Arroz,722.9,573.6,1264234,Estimativa distrital
+PRO-00006,2010/2011,2010,2011,Nampula,Nampula,Gergelim,302.7,248.6,253832,Direccao Provincial
+PRO-00007,2010/2011,2010,2011,Nampula,Nacala-Porto,Milho,1935.2,1760.4,3754594,Direccao Provincial
+PRO-00008,2010/2011,2010,2011,Nampula,Nacala-Porto,Mandioca,1901.5,1843.2,26384154,Direccao Provincial
+PRO-00009,2010/2011,2010,2011,Nampula,Nacala-Porto,Amendoim,123.8,111.0,158596,Relatorio local
+PRO-00010,2010/2011,2010,2011,Nampula,Nacala-Porto,Feijão,508.7,423.1,456983,Inquerito agricola
+PRO-00011,2010/2011,2010,2011,Nampula,Nacala-Porto,Arroz,80.5,66.8,128787,Estimativa distrital
+PRO-00012,2010/2011,2010,2011,Nampula,Nacala-Porto,Gergelim,836.0,808.0,843369,SDAE
+PRO-00013,2010/2011,2010,2011,Nampula,Nacala-a-Velha,Milho,2366.7,2122.7,4032206,Relatorio local
+PRO-00014,2010/2011,2010,2011,Nampula,Nacala-a-Velha,Mandioca,1034.8,898.7,10172713,Direccao Provincial
+PRO-00015,2010/2011,2010,2011,Nampula,Nacala-a-Velha,Amendoim,631.0,609.2,674316,SDAE
+PRO-00016,2010/2011,2010,2011,Nampula,Nacala-a-Velha,Feijão,693.4,556.2,584697,SDAE
+PRO-00017,2010/2011,2010,2011,Nampula,Nacala-a-Velha,Arroz,740.0,718.2,1600916,SDAE
+PRO-00018,2010/2011,2010,2011,Nampula,Nacala-a-Velha,Gergelim,790.4,723.6,530724,Estimativa distrital
+PRO-00019,2010/2011,2010,2011,Nampula,Monapo,Milho,556.7,452.7,789386,SDAE
+PRO-00020,2010/2011,2010,2011,Nampula,Monapo,Mandioca,604.9,534.6,6926202,Relatorio local
+PRO-00021,2010/2011,2010,2011,Nampula,Monapo,Amendoim,732.6,632.3,681283,SDAE
+PRO-00022,2010/2011,2010,2011,Nampula,Monapo,Feijão,196.2,176.8,124596,SDAE
+PRO-00023,2010/2011,2010,2011,Nampula,MONAPO,Arroz,61.9,58.1,169982,Estimativa distrital
+PRO-00024,2010/2011,2010,2011,Nampula,Monapo,Gergelim,497.0,420.8,237390,Relatorio local
+PRO-00025,2010/2011,2010,2011,Nampula,Meconta,Milho,2168.2,2082.2,4172487,Direccao Provincial
+PRO-00026,2010/2011,2010,2011,Nampula,Meconta,Mandioca,1572.7,1363.1,19435538,Inquerito agricola
+PRO-00027,2010/2011,2010,2011,Nampula,Meconta,Amendoim,942.4,868.6,972592,Inquerito agricola
+PRO-00028,2010/2011,2010,2011,Nampula,Meconta,Feijão,847.0,796.6,970944,SDAE
+PRO-00029,2010/2011,2010,2011,Nampula,Meconta,Arroz,591.3,568.6,1448641,Estimativa distrital
+PRO-00030,2010/2011,2010,2011,Nampula,Meconta,Gergelim,233.5,196.8,112075,Direccao Provincial
+PRO-00031,2010/2011,2010,2011,Nampula,Murrupula,Milho,1889.4,1774.6,3031182,Relatorio local
+PRO-00032,2010/2011,2010,2011,Nampula,Murrupula,Mandioca,1061.9,884.5,9831188,Inquerito agricola
+PRO-00033,2010/2011,2010,2011,Nampula,Murrupula,Amendoim,586.3,461.0,344777,Relatorio local
+PRO-00034,2010/2011,2010,2011,Nampula,Murrupula,Feijão,863.9,816.4,795355,Relatorio local
+PRO-00035,2010/2011,2010,2011,Nampula,Murrupula,Arroz,709.7,587.9,1403092,Estimativa distrital
+PRO-00036,2010/2011,2010,2011,Nampula,Murrupula,Gergelim,72.3,67.5,43505,Estimativa distrital
+PRO-00037,2010/2011,2010,2011,Nampula,Ribáuè,Milho,1681.1,1506.6,3027314,Estimativa distrital
+PRO-00038,2010/2011,2010,2011,Nampula,Ribáuè,Mandioca,1082.3,890.0,11015488,SDAE
+PRO-00039,2010/2011,2010,2011,Nampula,Ribáuè,Amendoim,757.5,693.5,697160,Direccao Provincial
+PRO-00040,2010/2011,2010,2011,Nampula,Ribáuè,Feijão,607.0,495.3,456056,Relatorio local
+PRO-00041,2010/2011,2010,2011,Nampula,Ribáuè,Arroz,577.1,546.8,1593793,Estimativa distrital
+PRO-00042,2010/2011,2010,2011,Nampula,Ribáuè,Gergelim,554.8,472.1,284242,Estimativa distrital
+PRO-00043,2010/2011,2010,2011,Nampula,Malema,Milho,2366.2,1938.7,4103674,Relatorio local
+PRO-00044,2010/2011,2010,2011,Nampula,Malema,Mandioca,993.7,943.5,11904688,Direccao Provincial
+PRO-00045,2010/2011,2010,2011,Nampula,Malema,Amendoim,547.0,456.1,447298,Relatorio local
+PRO-00046,2010/2011,2010,2011,Nampula,Malema,Feijão,358.6,296.4,244308,Direccao Provincial
+PRO-00047,2010/2011,2010,2011,Nampula,Malema,Arroz,157.1,125.1,366845,Relatorio local
+PRO-00048,2010/2011,2010,2011,Nampula,Malema,Gergelim,407.0,324.2,185713,Inquerito agricola
+PRO-00049,2010/2011,2010,2011,Nampula,Mogovolas,Milho,1987.2,1858.9,3798347,Relatorio local
+PRO-00050,2010/2011,2010,2011,Nampula,Mogovolas,Mandioca,1144.2,1003.1,10548600,SDAE
+PRO-00051,2010/2011,2010,2011,Nampula,Mogovolas,Amendoim,302.5,293.5,323447,Inquerito agricola
+PRO-00052,2010/2011,2010,2011,Nampula,Mogovolas,Feijão,561.8,459.0,413902,Relatorio local
+PRO-00053,2010/2011,2010,2011,Nampula,Mogovolas,Arroz,521.0,444.6,989484,Estimativa distrital
+PRO-00054,2010/2011,2010,2011,Nampula,Mogovolas,Gergelim,285.2,222.5,181123,Inquerito agricola
+PRO-00055,2010/2011,2010,2011,Nampula,Angoche,Milho,415.9,348.6,602886,Direccao Provincial
+PRO-00056,2010/2011,2010,2011,Nampula,Angoche,Mandioca,2087.8,1949.8,22938111,Relatorio local
+PRO-00057,2010/2011,2010,2011,Nampula,Angoche,Amendoim,1033.8,911.8,1330498,Estimativa distrital
+PRO-00058,2010/2011,2010,2011,Nampula,Angoche,Feijão,318.3,259.3,221472,Relatorio local
+PRO-00059,2010/2011,2010,2011,Nampula,Angoche,Arroz,327.8,260.0,623066,Inquerito agricola
+PRO-00060,2010/2011,2010,2011,Nampula,Angoche,Gergelim,635.7,536.2,341309,Direccao Provincial
+PRO-00061,2010/2011,2010,2011,Nampula,Moma,Milho,1775.9,1736.9,3462075,Direccao Provincial
+PRO-00062,2010/2011,2010,2011,Nampula,Moma,Mandioca,1562.8,1358.6,13687746,Estimativa distrital
+PRO-00063,2010/2011,2010,2011,Nampula,Moma,Amendoim,911.7,849.1,1217298,Relatorio local
+PRO-00064,2010/2011,2010,2011,Nampula,Moma,Feijão,249.1,203.5,209190,Direccao Provincial
+PRO-00065,2010/2011,2010,2011,Nampula,Moma,Arroz,287.2,233.4,607567,SDAE
+PRO-00066,2010/2011,2010,2011,Nampula,Moma,Gergelim,340.9,266.6,226750,Inquerito agricola
+PRO-00067,2010/2011,2010,2011,Nampula,Eráti,Milho,528.2,430.2,692423,Relatorio local
+PRO-00068,2010/2011,2010,2011,Nampula,Eráti,Mandioca,791.9,625.6,7334860,SDAE
+PRO-00069,2010/2011,2010,2011,Nampula,Eráti,Amendoim,578.9,492.2,591873,Inquerito agricola
+PRO-00070,2010/2011,2010,2011,Nampula,Eráti,Feijão,686.1,648.2,560799,SDAE
+PRO-00071,2010/2011,2010,2011,Nampula,Eráti,Arroz,310.0,251.8,742836,Direccao Provincial
+PRO-00072,2010/2011,2010,2011,Nampula,Eráti,Gergelim,718.2,655.2,431511,Inquerito agricola
+PRO-00073,2010/2011,2010,2011,Nampula,Memba,Milho,1014.5,875.2,1501538,Relatorio local
+PRO-00074,2010/2011,2010,2011,Nampula,Memba,Mandioca,592.8,522.0,5470948,Direccao Provincial
+PRO-00075,2010/2011,2010,2011,Nampula,Memba,Amendoim,541.5,503.9,685653,Direccao Provincial
+PRO-00076,2010/2011,2010,2011,Nampula,Memba,Feijão,368.6,355.0,381092,Direccao Provincial
+PRO-00077,2010/2011,2010,2011,Nampula,Memba,Arroz,304.5,278.4,495022,SDAE
+PRO-00078,2010/2011,2010,2011,Nampula,MEMBA,Gergelim,546.4,501.3,384875,SDAE
+PRO-00079,2010/2011,2010,2011,Nampula,Mossuril,Milho,1185.7,1104.4,2140113,Inquerito agricola
+PRO-00080,2010/2011,2010,2011,Nampula,Mossuril,Mandioca,1546.7,1493.0,19779771,Estimativa distrital
+PRO-00081,2010/2011,2010,2011,Nampula,Mossuril,Amendoim,888.7,747.6,978231,Relatorio local
+PRO-00082,2010/2011,2010,2011,Nampula,Mossuril,Feijão,563.5,445.2,428762,Inquerito agricola
+PRO-00083,2010/2011,2010,2011,Nampula,Mossuril,Arroz,87.0,76.4,184914,Estimativa distrital
+PRO-00084,2010/2011,2010,2011,Nampula,Mossuril,Gergelim,275.1,234.4,198020,SDAE
+PRO-00085,2010/2011,2010,2011,Nampula,Ilha de Moçambique,Milho,2461.9,2066.6,3936440,Relatorio local
+PRO-00086,2010/2011,2010,2011,Nampula,Ilha de Moçambique,Mandioca,874.2,799.2,11963863,Inquerito agricola
+PRO-00087,2010/2011,2010,2011,Nampula,Ilha de Moçambique,Amendoim,438.8,383.3,602257,SDAE
+PRO-00088,2010/2011,2010,2011,Nampula,Ilha de Moçambique,Feijão,582.1,544.8,635403,Estimativa distrital
+PRO-00089,2010/2011,2010,2011,Nampula,Ilha de Moçambique,Arroz,127.2,102.4,255397,Relatorio local
+PRO-00090,2010/2011,2010,2011,Nampula,Ilha de Moçambique,Gergelim,258.1,241.0,218546,Direccao Provincial
+PRO-00091,2010/2011,2010,2011,Nampula,Lalaua,Milho,2127.7,1800.8,3756528,Inquerito agricola
+PRO-00092,2010/2011,2010,2011,Nampula,Lalaua,Mandioca,392.8,329.6,5232317,Inquerito agricola
+PRO-00093,2010/2011,2010,2011,Nampula,Lalaua,Amendoim,417.4,402.1,455732,Direccao Provincial
+PRO-00094,2010/2011,2010,2011,Nampula,Lalaua,Feijão,598.4,548.1,507009,SDAE
+PRO-00095,2010/2011,2010,2011,Nampula,Lalaua,Arroz,426.2,361.7,1109938,Inquerito agricola
+PRO-00096,2010/2011,2010,2011,Nampula,Lalaua,Gergelim,63.1,58.2,42231,Estimativa distrital
+PRO-00097,2010/2011,2010,2011,Nampula,Rapale,Milho,1228.3,1107.3,2977450,Relatorio local
+PRO-00098,2010/2011,2010,2011,Nampula,Rapale,Mandioca,1176.9,1123.6,15494617,Inquerito agricola
+PRO-00099,2010/2011,2010,2011,Nampula,Rapale,Amendoim,739.7,596.0,753176,Estimativa distrital
+PRO-00100,2010/2011,2010,2011,Nampula,Rapale,Feijão,277.0,217.5,196732,Inquerito agricola
+PRO-00101,2010/2011,2010,2011,Nampula,Rapale,Arroz,104.2,83.5,217498,Estimativa distrital
+PRO-00102,2010/2011,2010,2011,Nampula,Rapale,Gergelim,552.1,529.8,378612,SDAE
+PRO-00103,2011/2012,2011,2012,Nampula,Nampula,Milho,1694.0,1442.8,2968069,Estimativa distrital
+PRO-00104,2011/2012,2011,2012,Nampula,Nampula,Mandioca,1239.3,1068.8,12561055,Direccao Provincial
+PRO-00105,2011/2012,2011,2012,Nampula,Nampula,Amendoim,694.1,563.8,639143,SDAE
+PRO-00106,2011/2012,2011,2012,Nampula,Nampula,Feijão,580.4,527.9,521552,Inquerito agricola
+PRO-00107,2011/2012,2011,2012,Nampula,Nampula,Arroz,287.8,231.8,566362,Direccao Provincial
+PRO-00108,2011/2012,2011,2012,Nampula,Nampula,Gergelim,722.3,641.5,533513,Inquerito agricola
+PRO-00109,2011/2012,2011,2012,Nampula,Nacala-Porto,Milho,2559.0,2382.5,4148182,Relatorio local
+PRO-00110,2011/2012,2011,2012,Nampula,Nacala-Porto,Mandioca,2073.1,1668.6,17941866,SDAE
+PRO-00111,2011/2012,2011,2012,Nampula,Nacala-Porto,Amendoim,672.3,633.2,830728,SDAE
+PRO-00112,2011/2012,2011,2012,Nampula,Nacala-Porto,Feijão,642.1,549.8,554570,SDAE
+PRO-00113,2011/2012,2011,2012,Nampula,Nacala-Porto,Arroz,455.2,430.2,1112933,SDAE
+PRO-00114,2011/2012,2011,2012,Nampula,Nacala-Porto,Gergelim,263.4,208.6,175887,Estimativa distrital
+PRO-00115,2011/2012,2011,2012,Nampula,Nacala-a-Velha,Milho,741.4,608.3,820904,Direccao Provincial
+PRO-00116,2011/2012,2011,2012,Nampula,Nacala-a-Velha,Mandioca,363.5,325.3,3593336,Inquerito agricola
+PRO-00117,2011/2012,2011,2012,Nampula,Nacala-a-Velha,Amendoim,162.3,157.3,227289,SDAE
+PRO-00118,2011/2012,2011,2012,Nampula,Nacala-a-Velha,Feijão,215.2,184.3,211091,Estimativa distrital
+PRO-00119,2011/2012,2011,2012,Nampula,Nacala-a-Velha,Arroz,78.5,66.5,79936,SDAE
+PRO-00120,2011/2012,2011,2012,Nampula,Nacala-a-Velha,Gergelim,571.3,499.9,521854,Estimativa distrital
+PRO-00121,2011/2012,2011,2012,Nampula,Monapo,Milho,1225.6,1056.4,2129602,Direccao Provincial
+PRO-00122,2011/2012,2011,2012,Nampula,Monapo,Mandioca,1649.4,1572.4,23950290,SDAE
+PRO-00123,2011/2012,2011,2012,Nampula,Monapo,Amendoim,502.6,405.4,527791,Estimativa distrital
+PRO-00124,2011/2012,2011,2012,Nampula,Monapo,Feijão,387.6,348.3,220602,Estimativa distrital
+PRO-00125,2011/2012,2011,2012,Nampula,Monapo,Arroz,479.5,428.4,937678,Estimativa distrital
+PRO-00126,2011/2012,2011,2012,Nampula,Monapo,Gergelim,452.6,379.2,343910,Inquerito agricola
+PRO-00127,2011/2012,2011,2012,Nampula,Meconta,Milho,1524.0,1347.7,3322982,Relatorio local
+PRO-00128,2011/2012,2011,2012,Nampula,Meconta,Mandioca,2046.7,1830.6,26108731,SDAE
+PRO-00129,2011/2012,2011,2012,Nampula,Meconta,Amendoim,196.5,160.0,274941,Direccao Provincial
+PRO-00130,2011/2012,2011,2012,Nampula,Meconta,Feijão,881.1,851.7,1068112,Direccao Provincial
+PRO-00131,2011/2012,2011,2012,Nampula,Meconta,Arroz,98.4,81.3,217344,Inquerito agricola
+PRO-00132,2011/2012,2011,2012,Nampula,Meconta,Gergelim,366.5,315.9,307484,SDAE
+PRO-00133,2011/2012,2011,2012,Nampula,Murrupula,Milho,575.2,526.0,1056826,Direccao Provincial
+PRO-00134,2011/2012,2011,2012,Nampula,Murrupúla,Mandioca,639.1,550.3,7567009,Direccao Provincial
+PRO-00135,2011/2012,2011,2012,Nampula,Murrupula,Amendoim,194.0,161.0,182585,Direccao Provincial
+PRO-00136,2011/2012,2011,2012,Nampula,Murrupula,Feijão,638.4,540.3,462181,Relatorio local
+PRO-00137,2011/2012,2011,2012,Nampula,Murrupula,Arroz,627.7,608.3,1471520,SDAE
+PRO-00138,2011/2012,2011,2012,Nampula,Murrupula,Gergelim,710.5,608.7,388692,SDAE
+PRO-00139,2011/2012,2011,2012,Nampula,Ribáuè,Milho,1972.9,1580.4,3959472,SDAE
+PRO-00140,2011/2012,2011,2012,Nampula,Ribáuè,Mandioca,1552.0,1225.2,15065376,SDAE
+PRO-00141,2011/2012,2011,2012,Nampula,Ribáuè,Amendoim,105.0,93.3,95265,Inquerito agricola
+PRO-00142,2011/2012,2011,2012,Nampula,Ribáuè,Feijão,552.9,446.5,421673,Relatorio local
+PRO-00143,2011/2012,2011,2012,Nampula,Ribáuè,Arroz,508.9,439.5,1106795,Direccao Provincial
+PRO-00144,2011/2012,2011,2012,Nampula,Ribáuè,Gergelim,813.1,690.3,498899,Estimativa distrital
+PRO-00145,2011/2012,2011,2012,Nampula,Malema,Milho,2330.6,2018.5,4334602,SDAE
+PRO-00146,2011/2012,2011,2012,Nampula,Malema,Mandioca,1037.1,949.1,11416247,Relatorio local
+PRO-00147,2011/2012,2011,2012,Nampula,Malema,Amendoim,1133.0,1078.1,1227923,Estimativa distrital
+PRO-00148,2011/2012,2011,2012,Nampula,Malema,Feijão,253.2,200.9,219855,Direccao Provincial
+PRO-00149,2011/2012,2011,2012,Nampula,Malema,Arroz,643.2,509.5,1363797,Inquerito agricola
+PRO-00150,2011/2012,2011,2012,Nampula,Malema,Gergelim,522.7,415.9,363461,SDAE
+PRO-00151,2011/2012,2011,2012,Nampula,Mogovolas,Milho,2352.5,2262.8,5113668,Relatorio local
+PRO-00152,2011/2012,2011,2012,Nampula,Mogovolas,Mandioca,526.0,442.9,3637885,Estimativa distrital
+PRO-00153,2011/2012,2011,2012,Nampula,Mogovolas,Amendoim,479.3,377.7,440946,Estimativa distrital
+PRO-00154,2011/2012,2011,2012,Nampula,Mogovolas,Feijão,160.5,156.7,173415,SDAE
+PRO-00155,2011/2012,2011,2012,Nampula,Mogovolas,Arroz,422.1,359.3,581041,Direccao Provincial
+PRO-00156,2011/2012,2011,2012,Nampula,Mogovolas,Gergelim,690.6,588.7,588913,SDAE
+PRO-00157,2011/2012,2011,2012,Nampula,Angoche,Milho,387.3,349.3,764728,Relatorio local
+PRO-00158,2011/2012,2011,2012,Nampula,Angoche,Mandioca,522.2,508.2,6729186,Relatorio local
+PRO-00159,2011/2012,2011,2012,Nampula,Angoche,Amendoim,465.2,433.6,574340,Estimativa distrital
+PRO-00160,2011/2012,2011,2012,Nampula,Angoche,Feijão,232.0,215.4,230414,Estimativa distrital
+PRO-00161,2011/2012,2011,2012,Nampula,Angoche,Arroz,652.7,553.8,1183278,SDAE
+PRO-00162,2011/2012,2011,2012,Nampula,Angoche,Gergelim,769.2,660.7,651664,SDAE
+PRO-00163,2011/2012,2011,2012,Nampula,Moma,Milho,831.4,697.0,1492337,Estimativa distrital
+PRO-00164,2011/2012,2011,2012,Nampula,Moma,Mandioca,1326.3,1101.4,9108148,Estimativa distrital
+PRO-00165,2011/2012,2011,2012,Nampula,Moma,Amendoim,831.5,740.1,1112929,SDAE
+PRO-00166,2011/2012,2011,2012,Nampula,Moma,Feijão,812.7,653.3,627051,Direccao Provincial
+PRO-00167,2011/2012,2011,2012,Nampula,Moma,Arroz,583.7,476.5,1046921,Estimativa distrital
+PRO-00168,2011/2012,2011,2012,Nampula,Moma,Gergelim,415.0,402.8,260466,Estimativa distrital
+PRO-00169,2011/2012,2011,2012,Nampula,Eráti,Milho,1341.4,1197.7,1880831,SDAE
+PRO-00170,2011/2012,2011,2012,Nampula,Eráti,Mandioca,1111.4,1005.5,11743034,Relatorio local
+PRO-00171,2011/2012,2011,2012,Nampula,Eráti,Amendoim,186.5,161.8,129256,Relatorio local
+PRO-00172,2011/2012,2011,2012,Nampula,Eráti,Feijão,117.0,102.4,88350,Relatorio local
+PRO-00173,2011/2012,2011,2012,Nampula,Eráti,Arroz,321.3,255.4,680452,Inquerito agricola
+PRO-00174,2011/2012,2011,2012,Nampula,Eráti,Gergelim,291.8,252.2,126080,Relatorio local
+PRO-00175,2011/2012,2011,2012,Nampula,Memba,Milho,2375.3,2313.6,3942777,Relatorio local
+PRO-00176,2011/2012,2011,2012,Nampula,Memba,Mandioca,654.5,552.2,8025740,Inquerito agricola
+PRO-00177,2011/2012,2011,2012,Nampula,Memba,Amendoim,600.7,480.5,453930,Relatorio local
+PRO-00178,2011/2012,2011,2012,Nampula,Memba,Feijão,693.9,597.6,589728,Inquerito agricola
+PRO-00179,2011/2012,2011,2012,Nampula,Memba,Arroz,265.8,217.1,550722,SDAE
+PRO-00180,2011/2012,2011,2012,Nampula,Memba,Gergelim,628.7,543.9,368141,Relatorio local
+PRO-00181,2011/2012,2011,2012,Nampula,Mossuril,Milho,2148.1,1842.2,3162010,Relatorio local
+PRO-00182,2011/2012,2011,2012,Nampula,Mossuril,Mandioca,1237.5,1154.7,11930420,Relatorio local
+PRO-00183,2011/2012,2011,2012,Nampula,Mossuril,Amendoim,987.5,897.2,951642,Estimativa distrital
+PRO-00184,2011/2012,2011,2012,Nampula,Mossuril,Feijão,550.9,478.7,391726,Relatorio local
+PRO-00185,2011/2012,2011,2012,Nampula,Mossuril,Arroz,83.6,75.0,123295,Inquerito agricola
+PRO-00186,2011/2012,2011,2012,Nampula,Mossuril,Gergelim,348.8,340.4,208542,Estimativa distrital
+PRO-00187,2011/2012,2011,2012,Nampula,Ilha de Moçambique,Milho,2072.0,1905.1,3815408,Inquerito agricola
+PRO-00188,2011/2012,2011,2012,Nampula,Ilha de Moçambique,Mandioca,354.8,345.7,4177326,Inquerito agricola
+PRO-00189,2011/2012,2011,2012,Nampula,Ilha de Moçambique,Amendoim,866.6,757.7,905179,Estimativa distrital
+PRO-00190,2011/2012,2011,2012,Nampula,Ilha de Moçambique,Feijão,741.7,724.4,854909,SDAE
+PRO-00191,2011/2012,2011,2012,Nampula,Ilha de Moçambique,Arroz,92.6,86.7,177076,Direccao Provincial
+PRO-00192,2011/2012,2011,2012,Nampula,Ilha de Moçambique,Gergelim,605.4,584.4,546253,Estimativa distrital
+PRO-00193,2011/2012,2011,2012,Nampula,Lalaua,Milho,2189.5,1731.9,3441719,Direccao Provincial
+PRO-00194,2011/2012,2011,2012,Nampula,Lalaua,Mandioca,655.3,637.8,7978500,Direccao Provincial
+PRO-00195,2011/2012,2011,2012,Nampula,Lalaua,Amendoim,716.5,664.0,788528,Relatorio local
+PRO-00196,2011/2012,2011,2012,Nampula,Lalaua,Feijão,247.1,219.6,282472,Estimativa distrital
+PRO-00197,2011/2012,2011,2012,Nampula,Lalaua,Arroz,483.4,423.9,734853,SDAE
+PRO-00198,2011/2012,2011,2012,Nampula,Lalaua,Gergelim,72.0,65.5,37391,Estimativa distrital
+PRO-00199,2011/2012,2011,2012,Nampula,Rapale,Milho,1346.6,1075.2,2006513,Estimativa distrital
+PRO-00200,2011/2012,2011,2012,Nampula,Rapale,Mandioca,1595.0,1552.5,17376443,SDAE
+PRO-00201,2011/2012,2011,2012,Nampula,Rapale,Amendoim,448.3,366.9,330455,Relatorio local
+PRO-00202,2011/2012,2011,2012,Nampula,Rapale,Feijão,173.1,158.5,117679,SDAE
+PRO-00203,2011/2012,2011,2012,Nampula,Rapale,Arroz,695.6,552.7,1713686,Direccao Provincial
+PRO-00204,2011/2012,2011,2012,Nampula,Rapale,Gergelim,288.8,246.5,149072,Inquerito agricola
+PRO-00205,2012/2013,2012,2013,Nampula,Nampula,Milho,2861.5,2715.5,4336703,Estimativa distrital
+PRO-00206,2012/2013,2012,2013,Nampula,Nampula,Mandioca,915.2,862.4,9798120,SDAE
+PRO-00207,2012/2013,2012,2013,Nampula,NAMPULA,Amendoim,456.6,399.5,503382,Inquerito agricola
+PRO-00208,2012/2013,2012,2013,Nampula,Nampula,Feijão,409.0,340.1,263844,Estimativa distrital
+PRO-00209,2012/2013,2012,2013,Nampula,Nampula,Arroz,544.0,515.0,1536872,Relatorio local
+PRO-00210,2012/2013,2012,2013,Nampula,Nampula,Gergelim,334.2,297.2,137271,Inquerito agricola
+PRO-00211,2012/2013,2012,2013,Nampula,Nacala-Porto,Milho,1962.7,1871.6,3350963,SDAE
+PRO-00212,2012/2013,2012,2013,Nampula,Nacala-Porto,Mandioca,1420.6,1345.3,16147041,Inquerito agricola
+PRO-00213,2012/2013,2012,2013,Nampula,Nacala-Porto,Amendoim,140.7,129.3,159058,Estimativa distrital
+PRO-00214,2012/2013,2012,2013,Nampula,Nacala-Porto,Feijão,1036.0,997.0,1009168,Estimativa distrital
+PRO-00215,2012/2013,2012,2013,Nampula,Nacala-Porto,Arroz,566.1,476.9,1125362,SDAE
+PRO-00216,2012/2013,2012,2013,Nampula,Nacala-Porto,Gergelim,780.4,650.6,566489,Estimativa distrital
+PRO-00217,2012/2013,2012,2013,Nampula,Nacala-a-Velha,Milho,1884.0,1779.0,3066522,Relatorio local
+PRO-00218,2012/2013,2012,2013,Nampula,Nacala-a-Velha,Mandioca,354.5,330.2,4175148,Estimativa distrital
+PRO-00219,2012/2013,2012,2013,Nampula,Nacala-a-Velha,Amendoim,460.5,414.1,414994,SDAE
+PRO-00220,2012/2013,2012,2013,Nampula,Nacala-a-Velha,Feijão,186.0,170.3,151498,Estimativa distrital
+PRO-00221,2012/2013,2012,2013,Nampula,Nacala-a-Velha,Arroz,653.5,601.6,1809779,Direccao Provincial
+PRO-00222,2012/2013,2012,2013,Nampula,Nacala-a-Velha,Gergelim,214.6,197.9,98879,Relatorio local
+PRO-00223,2012/2013,2012,2013,Nampula,Monapo,Milho,632.4,579.7,1344078,Estimativa distrital
+PRO-00224,2012/2013,2012,2013,Nampula,Monapo,Mandioca,796.4,711.2,7529421,Inquerito agricola
+PRO-00225,2012/2013,2012,2013,Nampula,Monapo,Amendoim,445.8,364.5,421783,Direccao Provincial
+PRO-00226,2012/2013,2012,2013,Nampula,Monapo,Feijão,509.5,466.4,524183,Relatorio local
+PRO-00227,2012/2013,2012,2013,Nampula,Monapo,Arroz,801.8,783.5,2047437,Relatorio local
+PRO-00228,2012/2013,2012,2013,Nampula,Monapo,Gergelim,393.5,341.3,261349,Relatorio local
+PRO-00229,2012/2013,2012,2013,Nampula,Meconta,Milho,2503.8,2270.1,3861428,Inquerito agricola
+PRO-00230,2012/2013,2012,2013,Nampula,Meconta,Mandioca,1018.8,916.2,10661555,Direccao Provincial
+PRO-00231,2012/2013,2012,2013,Nampula,Meconta,Amendoim,1139.9,1003.8,965211,Estimativa distrital
+PRO-00232,2012/2013,2012,2013,Nampula,Meconta,Feijão,797.4,682.3,480840,Relatorio local
+PRO-00233,2012/2013,2012,2013,Nampula,Meconta,Arroz,421.5,399.8,1182375,Direccao Provincial
+PRO-00234,2012/2013,2012,2013,Nampula,Meconta,Gergelim,491.1,463.2,183000,Direccao Provincial
+PRO-00235,2012/2013,2012,2013,Nampula,Murrupula,Milho,1781.0,1503.1,2861426,Inquerito agricola
+PRO-00236,2012/2013,2012,2013,Nampula,Murrupula,Mandioca,268.6,210.6,2053844,Direccao Provincial
+PRO-00237,2012/2013,2012,2013,Nampula,Murrupula,Amendoim,716.2,588.8,429555,Estimativa distrital
+PRO-00238,2012/2013,2012,2013,Nampula,Murrupula,Feijão,517.3,440.6,376067,SDAE
+PRO-00239,2012/2013,2012,2013,Nampula,Murrupula,Arroz,415.8,365.2,975181,Estimativa distrital
+PRO-00240,2012/2013,2012,2013,Nampula,Murrupula,Gergelim,361.9,289.5,98737,Estimativa distrital
+PRO-00241,2012/2013,2012,2013,Nampula,Ribáuè,Milho,521.5,509.5,767513,Relatorio local
+PRO-00242,2012/2013,2012,2013,Nampula,Ribáuè,Mandioca,1482.8,1387.0,11081110,Estimativa distrital
+PRO-00243,2012/2013,2012,2013,Nampula,Ribáuè,Amendoim,372.2,320.9,280762,Direccao Provincial
+PRO-00244,2012/2013,2012,2013,Nampula,Ribáuè,Feijão,623.2,491.7,359443,Inquerito agricola
+PRO-00245,2012/2013,2012,2013,Nampula,Ribáuè,Arroz,596.7,523.1,1164765,Inquerito agricola
+PRO-00246,2012/2013,2012,2013,Nampula,Ribáuè,Gergelim,807.0,637.5,249688,Estimativa distrital
+PRO-00247,2012/2013,2012,2013,Nampula,Malema,Milho,2180.5,1706.6,2459435,Relatorio local
+PRO-00248,2012/2013,2012,2013,Nampula,Malema,Mandioca,551.2,501.4,4947961,Relatorio local
+PRO-00249,2012/2013,2012,2013,Nampula,MALEMA,Amendoim,888.1,866.6,825636,SDAE
+PRO-00250,2012/2013,2012,2013,Nampula,Malema,Feijão,197.7,182.6,94612,Relatorio local
+PRO-00251,2012/2013,2012,2013,Nampula,Malema,Arroz,146.8,127.0,264418,Estimativa distrital
+PRO-00252,2012/2013,2012,2013,Nampula,Malema,Gergelim,385.6,366.2,195525,Relatorio local
+PRO-00253,2012/2013,2012,2013,Nampula,Mogovolas,Milho,1287.7,1065.8,1532906,SDAE
+PRO-00254,2012/2013,2012,2013,Nampula,Mogovolas,Mandioca,256.2,216.4,2172970,SDAE
+PRO-00255,2012/2013,2012,2013,Nampula,Mogovolas,Amendoim,517.6,482.3,351830,Inquerito agricola
+PRO-00256,2012/2013,2012,2013,Nampula,Mogovolas,Feijão,817.7,695.5,466902,Estimativa distrital
+PRO-00257,2012/2013,2012,2013,Nampula,Mogovolas,Arroz,436.3,397.8,1008075,Estimativa distrital
+PRO-00258,2012/2013,2012,2013,Nampula,Mogovolas,Gergelim,338.1,273.9,148234,Estimativa distrital
+PRO-00259,2012/2013,2012,2013,Nampula,Angoche,Milho,2172.0,1896.8,4435963,Estimativa distrital
+PRO-00260,2012/2013,2012,2013,Nampula,Angoche,Mandioca,1102.6,871.1,11595933,Direccao Provincial
+PRO-00261,2012/2013,2012,2013,Nampula,Angoche,Amendoim,435.2,361.6,519976,Direccao Provincial
+PRO-00262,2012/2013,2012,2013,Nampula,Angoche,Feijão,779.1,687.5,719738,Inquerito agricola
+PRO-00263,2012/2013,2012,2013,Nampula,Angoche,Arroz,263.2,212.4,484113,Estimativa distrital
+PRO-00264,2012/2013,2012,2013,Nampula,Angoche,Gergelim,122.9,113.2,86521,SDAE
+PRO-00265,2012/2013,2012,2013,Nampula,Moma,Milho,559.9,481.6,700645,SDAE
+PRO-00266,2012/2013,2012,2013,Nampula,Moma,Mandioca,1271.9,1040.5,12760472,SDAE
+PRO-00267,2012/2013,2012,2013,Nampula,Moma,Amendoim,271.6,232.4,184060,SDAE
+PRO-00268,2012/2013,2012,2013,Nampula,MOMA,Feijão,624.3,581.5,420434,Relatorio local
+PRO-00269,2012/2013,2012,2013,Nampula,Moma,Arroz,402.2,363.5,825975,Direccao Provincial
+PRO-00270,2012/2013,2012,2013,Nampula,Moma,Gergelim,143.1,120.3,71216,Relatorio local
+PRO-00271,2012/2013,2012,2013,Nampula,Eráti,Milho,765.2,723.4,1020869,Direccao Provincial
+PRO-00272,2012/2013,2012,2013,Nampula,Eráti,Mandioca,915.2,740.0,6632770,Inquerito agricola
+PRO-00273,2012/2013,2012,2013,Nampula,Eráti,Amendoim,570.2,500.1,281731,Relatorio local
+PRO-00274,2012/2013,2012,2013,Nampula,Eráti,Feijão,540.1,493.7,240752,Direccao Provincial
+PRO-00275,2012/2013,2012,2013,Nampula,Eráti,Arroz,295.3,235.1,727615,Inquerito agricola
+PRO-00276,2012/2013,2012,2013,Nampula,Eráti,Gergelim,633.0,515.0,157657,Estimativa distrital
+PRO-00277,2012/2013,2012,2013,Nampula,Memba,Milho,2298.0,2066.5,3899350,SDAE
+PRO-00278,2012/2013,2012,2013,Nampula,Memba,Mandioca,1313.7,1041.7,14281252,Direccao Provincial
+PRO-00279,2012/2013,2012,2013,Nampula,Memba,Amendoim,800.8,730.9,805991,Estimativa distrital
+PRO-00280,2012/2013,2012,2013,Nampula,Memba,Feijão,260.9,227.5,216949,Estimativa distrital
+PRO-00281,2012/2013,2012,2013,Nampula,Memba,Arroz,463.6,453.4,1320890,Inquerito agricola
+PRO-00282,2012/2013,2012,2013,Nampula,Memba,Gergelim,322.0,284.2,193883,Relatorio local
+PRO-00283,2012/2013,2012,2013,Nampula,Mossuril,Milho,1426.0,1394.1,2184161,Relatorio local
+PRO-00284,2012/2013,2012,2013,Nampula,Mossuril,Mandioca,1247.5,1153.1,13864967,Relatorio local
+PRO-00285,2012/2013,2012,2013,Nampula,Mossuril,Amendoim,643.0,626.1,661846,Relatorio local
+PRO-00286,2012/2013,2012,2013,Nampula,Mossuril,Feijão,231.3,208.9,195628,Relatorio local
+PRO-00287,2012/2013,2012,2013,Nampula,Mossuril,Arroz,99.4,96.1,253403,SDAE
+PRO-00288,2012/2013,2012,2013,Nampula,Mossuril,Gergelim,169.8,152.6,108563,Relatorio local
+PRO-00289,2012/2013,2012,2013,Nampula,Ilha de Moçambique,Milho,1667.3,1501.9,2394012,Relatorio local
+PRO-00290,2012/2013,2012,2013,Nampula,Ilha de Moçambique,Mandioca,259.1,206.5,2552295,Relatorio local
+PRO-00291,2012/2013,2012,2013,Nampula,Ilha de Moçambique,Amendoim,348.1,330.4,448460,Estimativa distrital
+PRO-00292,2012/2013,2012,2013,Nampula,Ilha de Moçambique,Feijão,868.0,773.3,840374,Relatorio local
+PRO-00293,2012/2013,2012,2013,Nampula,Ilha de Moçambique,Arroz,543.3,528.9,1234978,Inquerito agricola
+PRO-00294,2012/2013,2012,2013,Nampula,Ilha de Moçambique,Gergelim,95.5,89.0,80023,Estimativa distrital
+PRO-00295,2012/2013,2012,2013,Nampula,Lalaua,Milho,1391.2,1128.2,1995413,Inquerito agricola
+PRO-00296,2012/2013,2012,2013,Nampula,Lalaua,Mandioca,982.2,939.3,12074266,Relatorio local
+PRO-00297,2012/2013,2012,2013,Nampula,Lalaua,Amendoim,420.1,359.9,389908,Direccao Provincial
+PRO-00298,2012/2013,2012,2013,Nampula,Lalaua,Feijão,589.1,521.1,623509,Relatorio local
+PRO-00299,2012/2013,2012,2013,Nampula,Lalaua,Arroz,256.9,226.2,662879,Relatorio local
+PRO-00300,2012/2013,2012,2013,Nampula,Lalaua,Gergelim,545.1,485.8,369949,Inquerito agricola
+PRO-00301,2012/2013,2012,2013,Nampula,Rapale,Milho,1302.1,1212.6,2160635,SDAE
+PRO-00302,2012/2013,2012,2013,Nampula,Rapale,Mandioca,1781.1,1420.9,17619989,Relatorio local
+PRO-00303,2012/2013,2012,2013,Nampula,Rapale,Amendoim,608.2,516.5,549250,SDAE
+PRO-00304,2012/2013,2012,2013,Nampula,Rapale,Feijão,745.2,618.0,443379,SDAE
+PRO-00305,2012/2013,2012,2013,Nampula,Rapale,Arroz,269.2,247.3,716522,Direccao Provincial
+PRO-00306,2012/2013,2012,2013,Nampula,Rapale,Gergelim,765.8,698.7,489266,Estimativa distrital
+PRO-00307,2013/2014,2013,2014,Nampula,Nampula,Milho,2813.2,2249.8,5029265,Estimativa distrital
+PRO-00308,2013/2014,2013,2014,Nampula,Nampula,Mandioca,413.0,390.5,5372718,Direccao Provincial
+PRO-00309,2013/2014,2013,2014,Nampula,Nampula,Amendoim,761.9,738.1,718115,Relatorio local
+PRO-00310,2013/2014,2013,2014,Nampula,Nampula,Feijão,606.9,510.3,355319,SDAE
+PRO-00311,2013/2014,2013,2014,Nampula,Nampula,Arroz,281.5,264.3,699907,Relatorio local
+PRO-00312,2013/2014,2013,2014,Nampula,Nampula,Gergelim,342.5,317.7,187621,Estimativa distrital
+PRO-00313,2013/2014,2013,2014,Nampula,Nacala-Porto,Milho,1774.5,1677.2,2912963,Inquerito agricola
+PRO-00314,2013/2014,2013,2014,Nampula,Nacala-Porto,Mandioca,457.7,377.1,4848865,SDAE
+PRO-00315,2013/2014,2013,2014,Nampula,Nacala-Porto,Amendoim,164.9,129.0,157532,Direccao Provincial
+PRO-00316,2013/2014,2013,2014,Nampula,Nacala-Porto,Feijão,1026.5,844.9,948742,Inquerito agricola
+PRO-00317,2013/2014,2013,2014,Nampula,Nacala-Porto,Arroz,693.8,666.6,1631201,Direccao Provincial
+PRO-00318,2013/2014,2013,2014,Nampula,Nacala-Porto,Gergelim,132.5,109.3,106921,SDAE
+PRO-00319,2013/2014,2013,2014,Nampula,Nacala-a-Velha,Milho,2338.6,2272.1,3945413,Relatorio local
+PRO-00320,2013/2014,2013,2014,Nampula,Nacala-a-Velha,Mandioca,842.5,801.4,10619572,Relatorio local
+PRO-00321,2013/2014,2013,2014,Nampula,Nacala-a-Velha,Amendoim,556.2,538.7,671632,Inquerito agricola
+PRO-00322,2013/2014,2013,2014,Nampula,Nacala-a-Velha,Feijão,231.6,182.4,153183,Estimativa distrital
+PRO-00323,2013/2014,2013,2014,Nampula,Nacala-a-Velha,Arroz,703.1,576.6,870744,Direccao Provincial
+PRO-00324,2013/2014,2013,2014,Nampula,Nacala-a-Velha,Gergelim,116.8,100.5,118424,Direccao Provincial
+PRO-00325,2013/2014,2013,2014,Nampula,Monapo,Milho,1059.3,998.3,1906211,Direccao Provincial
+PRO-00326,2013/2014,2013,2014,Nampula,Monapo,Mandioca,297.0,276.4,3552113,Inquerito agricola
+PRO-00327,2013/2014,2013,2014,Nampula,Monapo,Amendoim,541.1,525.3,745114,SDAE
+PRO-00328,2013/2014,2013,2014,Nampula,Monapo,Feijão,612.7,485.4,442408,SDAE
+PRO-00329,2013/2014,2013,2014,Nampula,Monapo,Arroz,280.2,242.6,558121,Estimativa distrital
+PRO-00330,2013/2014,2013,2014,Nampula,Monapo,Gergelim,587.7,463.0,455156,SDAE
+PRO-00331,2013/2014,2013,2014,Nampula,Meconta,Milho,760.8,670.2,1252597,Relatorio local
+PRO-00332,2013/2014,2013,2014,Nampula,Meconta,Mandioca,1226.2,966.3,14328001,SDAE
+PRO-00333,2013/2014,2013,2014,Nampula,Meconta,Amendoim,583.5,517.9,797678,Estimativa distrital
+PRO-00334,2013/2014,2013,2014,Nampula,Meconta,Feijão,101.1,83.0,91151,SDAE
+PRO-00335,2013/2014,2013,2014,Nampula,Meconta,Arroz,697.1,675.2,1735018,Relatorio local
+PRO-00336,2013/2014,2013,2014,Nampula,Meconta,Gergelim,434.3,392.8,298721,Direccao Provincial
+PRO-00337,2013/2014,2013,2014,Nampula,Murrupula,Milho,1305.2,1187.2,2368551,Inquerito agricola
+PRO-00338,2013/2014,2013,2014,Nampula,Murrupula,Mandioca,1120.9,1061.6,13543473,Inquerito agricola
+PRO-00339,2013/2014,2013,2014,Nampula,Murrupula,Amendoim,529.1,488.9,575296,SDAE
+PRO-00340,2013/2014,2013,2014,Nampula,Murrupula,Feijão,523.4,503.2,390365,Inquerito agricola
+PRO-00341,2013/2014,2013,2014,Nampula,Murrupula,Arroz,355.1,324.7,833033,SDAE
+PRO-00342,2013/2014,2013,2014,Nampula,Murrupula,Gergelim,617.5,574.7,296607,SDAE
+PRO-00343,2013/2014,2013,2014,Nampula,Ribáuè,Milho,1494.3,1259.5,2587913,SDAE
+PRO-00344,2013/2014,2013,2014,Nampula,Ribáuè,Mandioca,1659.5,1420.0,16750916,Inquerito agricola
+PRO-00345,2013/2014,2013,2014,Nampula,Ribáuè,Amendoim,525.2,491.6,430938,SDAE
+PRO-00346,2013/2014,2013,2014,Nampula,Ribáuè,Feijão,254.5,239.9,264712,Relatorio local
+PRO-00347,2013/2014,2013,2014,Nampula,Ribáuè,Arroz,124.2,120.1,310939,Inquerito agricola
+PRO-00348,2013/2014,2013,2014,Nampula,Ribáuè,Gergelim,564.8,504.5,329017,Relatorio local
+PRO-00349,2013/2014,2013,2014,Nampula,Malema,Milho,1279.1,1009.5,1507248,Inquerito agricola
+PRO-00350,2013/2014,2013,2014,Nampula,Malema,Mandioca,1647.8,1324.7,17846322,Inquerito agricola
+PRO-00351,2013/2014,2013,2014,Nampula,Malema,Amendoim,1004.1,847.6,898437,SDAE
+PRO-00352,2013/2014,2013,2014,Nampula,Malema,Feijão,75.1,70.7,59684,Estimativa distrital
+PRO-00353,2013/2014,2013,2014,Nampula,Malema,Arroz,611.9,514.2,1357937,Relatorio local
+PRO-00354,2013/2014,2013,2014,Nampula,Malema,Gergelim,302.8,293.6,251377,Inquerito agricola
+PRO-00355,2013/2014,2013,2014,Nampula,Mogovolas,Milho,1147.7,958.3,1771008,Direccao Provincial
+PRO-00356,2013/2014,2013,2014,Nampula,Mogovolas,Mandioca,822.9,652.8,6340860,Relatorio local
+PRO-00357,2013/2014,2013,2014,Nampula,Mogovolas,Amendoim,282.5,232.5,363223,Relatorio local
+PRO-00358,2013/2014,2013,2014,Nampula,Mogovolas,Feijão,275.9,218.0,150376,Estimativa distrital
+PRO-00359,2013/2014,2013,2014,Nampula,Mogovolas,Arroz,309.6,285.2,583246,Direccao Provincial
+PRO-00360,2013/2014,2013,2014,Nampula,Mogovolas,Gergelim,839.5,735.4,623900,Direccao Provincial
+PRO-00361,2013/2014,2013,2014,Nampula,Angoche,Milho,439.8,389.4,802383,Direccao Provincial
+PRO-00362,2013/2014,2013,2014,Nampula,Angoche,Mandioca,794.4,634.7,9508163,Relatorio local
+PRO-00363,2013/2014,2013,2014,Nampula,Angoche,Amendoim,360.5,285.9,401181,SDAE
+PRO-00364,2013/2014,2013,2014,Nampula,Angoche,Feijão,515.2,428.1,357159,Inquerito agricola
+PRO-00365,2013/2014,2013,2014,Nampula,Angoche,Arroz,304.1,265.8,632673,Relatorio local
+PRO-00366,2013/2014,2013,2014,Nampula,Angoche,Gergelim,232.0,182.0,142211,Direccao Provincial
+PRO-00367,2013/2014,2013,2014,Nampula,Moma,Milho,880.0,801.0,1870199,Estimativa distrital
+PRO-00368,2013/2014,2013,2014,Nampula,Moma,Mandioca,793.9,764.3,8973703,Relatorio local
+PRO-00369,2013/2014,2013,2014,Nampula,Moma,Amendoim,129.7,123.8,166602,Inquerito agricola
+PRO-00370,2013/2014,2013,2014,Nampula,Moma,Feijão,470.3,404.8,390287,Direccao Provincial
+PRO-00371,2013/2014,2013,2014,Nampula,Moma,Arroz,380.8,362.6,635635,Relatorio local
+PRO-00372,2013/2014,2013,2014,Nampula,Moma,Gergelim,334.4,301.4,280212,Direccao Provincial
+PRO-00373,2013/2014,2013,2014,Nampula,Eráti,Milho,435.8,372.1,741560,Direccao Provincial
+PRO-00374,2013/2014,2013,2014,Nampula,Eráti,Mandioca,668.2,532.5,7973716,Inquerito agricola
+PRO-00375,2013/2014,2013,2014,Nampula,Eráti,Amendoim,150.6,135.2,136741,Direccao Provincial
+PRO-00376,2013/2014,2013,2014,Nampula,Eráti ,Feijão,510.4,462.5,421192,SDAE
+PRO-00377,2013/2014,2013,2014,Nampula,Eráti,Arroz,518.1,456.0,937952,Inquerito agricola
+PRO-00378,2013/2014,2013,2014,Nampula,Eráti,Gergelim,621.9,599.0,415378,Inquerito agricola
+PRO-00379,2013/2014,2013,2014,Nampula,Memba,Milho,2103.5,1860.3,3019835,Inquerito agricola
+PRO-00380,2013/2014,2013,2014,Nampula,Memba,Mandioca,1424.8,1202.6,15441524,Direccao Provincial
+PRO-00381,2013/2014,2013,2014,Nampula,Memba,Amendoim,683.3,665.7,793222,Direccao Provincial
+PRO-00382,2013/2014,2013,2014,Nampula,Memba,Feijão,435.1,417.8,461308,SDAE
+PRO-00383,2013/2014,2013,2014,Nampula,Memba,Arroz,69.1,60.1,104318,Estimativa distrital
+PRO-00384,2013/2014,2013,2014,Nampula,Memba,Gergelim,467.8,371.6,298251,SDAE
+PRO-00385,2013/2014,2013,2014,Nampula,Mossuril,Milho,1680.1,1571.9,3077332,Inquerito agricola
+PRO-00386,2013/2014,2013,2014,Nampula,Mossuril,Mandioca,1152.1,1017.9,10939057,SDAE
+PRO-00387,2013/2014,2013,2014,Nampula,Mossuril,Amendoim,610.0,487.2,776319,Relatorio local
+PRO-00388,2013/2014,2013,2014,Nampula,Mossuril,Feijão,669.1,577.4,626210,Estimativa distrital
+PRO-00389,2013/2014,2013,2014,Nampula,Mossuril ,Arroz,78.9,70.3,145591,SDAE
+PRO-00390,2013/2014,2013,2014,Nampula,Mossuril,Gergelim,828.8,738.3,590232,Estimativa distrital
+PRO-00391,2013/2014,2013,2014,Nampula,Ilha de Moçambique,Milho,1542.0,1365.4,2981856,Direccao Provincial
+PRO-00392,2013/2014,2013,2014,Nampula,Ilha de Moçambique,Mandioca,496.0,459.9,6382810,Direccao Provincial
+PRO-00393,2013/2014,2013,2014,Nampula,Ilha de Moçambique,Amendoim,563.8,467.7,605470,SDAE
+PRO-00394,2013/2014,2013,2014,Nampula,Ilha de Moçambique,Feijão,662.4,554.1,560574,SDAE
+PRO-00395,2013/2014,2013,2014,Nampula,Ilha de Moçambique,Arroz,409.2,356.4,738069,Direccao Provincial
+PRO-00396,2013/2014,2013,2014,Nampula,Ilha de Moçambique,Gergelim,586.5,542.8,631934,Inquerito agricola
+PRO-00397,2013/2014,2013,2014,Nampula,Lalaua,Milho,2084.3,1732.9,3532843,Relatorio local
+PRO-00398,2013/2014,2013,2014,Nampula,Lalaua,Mandioca,652.1,562.4,7714981,Inquerito agricola
+PRO-00399,2013/2014,2013,2014,Nampula,Lalaua,Amendoim,878.1,712.7,732775,SDAE
+PRO-00400,2013/2014,2013,2014,Nampula,Lalaua,Feijão,605.0,572.6,552812,Relatorio local
+PRO-00401,2013/2014,2013,2014,Nampula,Lalaua,Arroz,256.8,221.4,473733,SDAE
+PRO-00402,2013/2014,2013,2014,Nampula,Lalaua,Gergelim,62.9,59.6,53769,Relatorio local
+PRO-00403,2013/2014,2013,2014,Nampula,Rapale,Milho,2083.0,1668.4,4057599,SDAE
+PRO-00404,2013/2014,2013,2014,Nampula,Rapale,Mandioca,1622.5,1494.7,20455701,SDAE
+PRO-00405,2013/2014,2013,2014,Nampula,Rapale,Amendoim,696.5,666.0,763742,SDAE
+PRO-00406,2013/2014,2013,2014,Nampula,Rapale,Feijão,146.0,141.4,114792,Direccao Provincial
+PRO-00407,2013/2014,2013,2014,Nampula,Rapale,Arroz,134.6,118.7,341259,SDAE
+PRO-00408,2013/2014,2013,2014,Nampula,Rapale,Gergelim,177.3,160.4,118944,Relatorio local
+PRO-00409,2014/2015,2014,2015,Nampula,Nampula,Milho,447.5,427.7,839741,Relatorio local
+PRO-00410,2014/2015,2014,2015,Nampula,Nampula,Mandioca,1822.5,1609.7,21305275,Relatorio local
+PRO-00411,2014/2015,2014,2015,Nampula,Nampula,Amendoim,1022.7,958.0,967571,Relatorio local
+PRO-00412,2014/2015,2014,2015,Nampula,Nampula,Feijão,505.7,486.3,429897,Inquerito agricola
+PRO-00413,2014/2015,2014,2015,Nampula,Nampula,Arroz,107.1,101.5,238025,Relatorio local
+PRO-00414,2014/2015,2014,2015,Nampula,Nampula,Gergelim,860.7,809.3,796863,Direccao Provincial
+PRO-00415,2014/2015,2014,2015,Nampula,Nacala-Porto,Milho,561.5,527.2,1085292,Estimativa distrital
+PRO-00416,2014/2015,2014,2015,Nampula,Nacala-Porto,Mandioca,347.7,331.7,4592351,Relatorio local
+PRO-00417,2014/2015,2014,2015,Nampula,Nacala-Porto,Amendoim,738.1,669.0,748918,Estimativa distrital
+PRO-00418,2014/2015,2014,2015,Nampula,Nacala-Porto,Feijão,421.4,390.5,317595,Estimativa distrital
+PRO-00419,2014/2015,2014,2015,Nampula,Nacala-Porto,Arroz,170.3,140.2,152792,Inquerito agricola
+PRO-00420,2014/2015,2014,2015,Nampula,Nacala-Porto,Gergelim,912.8,727.2,669071,Direccao Provincial
+PRO-00421,2014/2015,2014,2015,Nampula,Nacala-a-Velha,Milho,2123.2,1868.2,4587071,SDAE
+PRO-00422,2014/2015,2014,2015,Nampula,Nacala-a-Velha,Mandioca,1332.6,1070.9,10463896,Inquerito agricola
+PRO-00423,2014/2015,2014,2015,Nampula,Nacala-a-Velha,Amendoim,519.1,475.6,613916,Relatorio local
+PRO-00424,2014/2015,2014,2015,Nampula,Nacala-a-Velha ,Feijão,108.7,91.4,116893,Inquerito agricola
+PRO-00425,2014/2015,2014,2015,Nampula,Nacala-a-Velha,Arroz,305.9,263.2,665899,Relatorio local
+PRO-00426,2014/2015,2014,2015,Nampula,Nacala-a-Velha,Gergelim,225.7,212.9,174201,Inquerito agricola
+PRO-00427,2014/2015,2014,2015,Nampula,Monapo,Milho,2434.9,2152.5,4037877,Estimativa distrital
+PRO-00428,2014/2015,2014,2015,Nampula,Monapo,Mandioca,332.8,272.3,3957984,Inquerito agricola
+PRO-00429,2014/2015,2014,2015,Nampula,Monapo,Amendoim,905.7,709.3,821379,Direccao Provincial
+PRO-00430,2014/2015,2014,2015,Nampula,Monapo,Feijão,562.3,479.1,453066,Estimativa distrital
+PRO-00431,2014/2015,2014,2015,Nampula,Monapo,Arroz,695.1,629.7,1622434,Estimativa distrital
+PRO-00432,2014/2015,2014,2015,Nampula,Monapo,Gergelim,791.6,763.3,631475,Inquerito agricola
+PRO-00433,2014/2015,2014,2015,Nampula,Meconta,Milho,2293.5,1828.2,3777996,Relatorio local
+PRO-00434,2014/2015,2014,2015,Nampula,Meconta,Mandioca,504.1,400.2,5015393,Relatorio local
+PRO-00435,2014/2015,2014,2015,Nampula,Meconta,Amendoim,128.4,102.1,90042,Inquerito agricola
+PRO-00436,2014/2015,2014,2015,Nampula,Meconta,Feijão,724.4,569.2,568978,Direccao Provincial
+PRO-00437,2014/2015,2014,2015,Nampula,Meconta,Arroz,397.8,348.2,796104,SDAE
+PRO-00438,2014/2015,2014,2015,Nampula,Meconta,Gergelim,623.0,511.6,470996,SDAE
+PRO-00439,2014/2015,2014,2015,Nampula,Murrupula,Milho,1355.0,1269.9,2377521,Relatorio local
+PRO-00440,2014/2015,2014,2015,Nampula,Murrupula,Mandioca,979.1,953.3,8960822,Estimativa distrital
+PRO-00441,2014/2015,2014,2015,Nampula,Murrupula,Amendoim,564.3,446.0,446831,Inquerito agricola
+PRO-00442,2014/2015,2014,2015,Nampula,Murrupula,Feijão,177.6,144.1,149773,SDAE
+PRO-00443,2014/2015,2014,2015,Nampula,Murrupula,Arroz,174.0,158.8,355797,Direccao Provincial
+PRO-00444,2014/2015,2014,2015,Nampula,Murrupula,Gergelim,129.2,125.6,70385,Relatorio local
+PRO-00445,2014/2015,2014,2015,Nampula,Ribáuè,Milho,1545.2,1345.7,2727711,Estimativa distrital
+PRO-00446,2014/2015,2014,2015,Nampula,Ribáuè,Mandioca,555.2,496.6,7023273,Inquerito agricola
+PRO-00447,2014/2015,2014,2015,Nampula,Ribáuè,Amendoim,939.6,913.6,1258820,SDAE
+PRO-00448,2014/2015,2014,2015,Nampula,Ribáuè,Feijão,600.3,536.1,518693,Inquerito agricola
+PRO-00449,2014/2015,2014,2015,Nampula,Ribáuè,Arroz,154.1,140.0,354180,SDAE
+PRO-00450,2014/2015,2014,2015,Nampula,Ribáuè,Gergelim,72.1,59.4,36759,SDAE
+PRO-00451,2014/2015,2014,2015,Nampula,Malema,Milho,2419.1,2235.5,5083825,Direccao Provincial
+PRO-00452,2014/2015,2014,2015,Nampula,Malema,Mandioca,1583.2,1293.7,16500911,Inquerito agricola
+PRO-00453,2014/2015,2014,2015,Nampula,Malema,Amendoim,418.8,342.2,306414,SDAE
+PRO-00454,2014/2015,2014,2015,Nampula,Malema,Feijão,837.0,728.6,574710,SDAE
+PRO-00455,2014/2015,2014,2015,Nampula,Malema,Arroz,74.2,66.1,186187,Relatorio local
+PRO-00456,2014/2015,2014,2015,Nampula,Malema,Gergelim,642.7,552.5,422747,Inquerito agricola
+PRO-00457,2014/2015,2014,2015,Nampula,Mogovolas,Milho,1132.4,975.2,1870984,SDAE
+PRO-00458,2014/2015,2014,2015,Nampula,Mogovolas,Mandioca,1078.8,1039.8,14268031,Relatorio local
+PRO-00459,2014/2015,2014,2015,Nampula,Mogovolas,Amendoim,162.9,149.1,188060,Direccao Provincial
+PRO-00460,2014/2015,2014,2015,Nampula,Mogovolas,Feijão,695.6,614.0,756939,Relatorio local
+PRO-00461,2014/2015,2014,2015,Nampula,Mogovolas,Arroz,487.1,420.7,1182029,SDAE
+PRO-00462,2014/2015,2014,2015,Nampula,Mogovolas,Gergelim,670.5,579.1,479931,Relatorio local
+PRO-00463,2014/2015,2014,2015,Nampula,Angoche,Milho,1940.7,1623.7,2518414,SDAE
+PRO-00464,2014/2015,2014,2015,Nampula,Angoche,Mandioca,1005.8,906.5,11415836,SDAE
+PRO-00465,2014/2015,2014,2015,Nampula,Angoche,Amendoim,321.9,263.7,267967,Estimativa distrital
+PRO-00466,2014/2015,2014,2015,Nampula,Angoche,Feijão,780.2,676.2,719883,Relatorio local
+PRO-00467,2014/2015,2014,2015,Nampula,Angoche,Arroz,180.3,142.8,315833,Direccao Provincial
+PRO-00468,2014/2015,2014,2015,Nampula,Angoche,Gergelim,574.1,484.0,446376,Relatorio local
+PRO-00469,2014/2015,2014,2015,Nampula,Moma,Milho,1578.5,1380.0,3034287,Estimativa distrital
+PRO-00470,2014/2015,2014,2015,Nampula,Moma,Mandioca,1260.9,1186.8,14393294,Estimativa distrital
+PRO-00471,2014/2015,2014,2015,Nampula,Moma,Amendoim,701.4,578.0,702942,Relatorio local
+PRO-00472,2014/2015,2014,2015,Nampula,Moma,Feijão,645.4,536.0,400973,SDAE
+PRO-00473,2014/2015,2014,2015,Nampula,Moma,Arroz,78.2,69.1,144949,Relatorio local
+PRO-00474,2014/2015,2014,2015,Nampula,Moma,Gergelim,308.4,253.5,189149,Estimativa distrital
+PRO-00475,2014/2015,2014,2015,Nampula,Eráti,Milho,588.9,506.3,1041149,Direccao Provincial
+PRO-00476,2014/2015,2014,2015,Nampula,Eráti,Mandioca,1477.8,1244.0,15423510,SDAE
+PRO-00477,2014/2015,2014,2015,Nampula,Eráti,Amendoim,467.4,377.4,430832,Direccao Provincial
+PRO-00478,2014/2015,2014,2015,Nampula,Eráti,Feijão,752.3,592.9,533517,Direccao Provincial
+PRO-00479,2014/2015,2014,2015,Nampula,Eráti,Arroz,228.4,182.0,487639,Relatorio local
+PRO-00480,2014/2015,2014,2015,Nampula,ERÁTI,Gergelim,352.1,325.3,202998,SDAE
+PRO-00481,2014/2015,2014,2015,Nampula,Memba,Milho,1991.4,1649.6,2972553,Direccao Provincial
+PRO-00482,2014/2015,2014,2015,Nampula,Memba,Mandioca,419.2,344.9,4025700,Estimativa distrital
+PRO-00483,2014/2015,2014,2015,Nampula,Memba,Amendoim,502.9,484.5,757015,Direccao Provincial
+PRO-00484,2014/2015,2014,2015,Nampula,Memba,Feijão,440.8,346.9,338120,Estimativa distrital
+PRO-00485,2014/2015,2014,2015,Nampula,Memba,Arroz,140.6,118.7,227008,Direccao Provincial
+PRO-00486,2014/2015,2014,2015,Nampula,Memba,Gergelim,601.0,545.5,525333,Estimativa distrital
+PRO-00487,2014/2015,2014,2015,Nampula,Mossuril,Milho,1527.7,1352.6,1619868,Estimativa distrital
+PRO-00488,2014/2015,2014,2015,Nampula,Mossuril,Mandioca,1220.6,1100.9,14106930,Direccao Provincial
+PRO-00489,2014/2015,2014,2015,Nampula,Mossuril,Amendoim,1003.2,843.4,1195835,Estimativa distrital
+PRO-00490,2014/2015,2014,2015,Nampula,Mossuril,Feijão,847.1,763.9,824635,Estimativa distrital
+PRO-00491,2014/2015,2014,2015,Nampula,Mossuril,Arroz,604.2,540.3,1316211,Relatorio local
+PRO-00492,2014/2015,2014,2015,Nampula,Mossuril ,Gergelim,364.7,339.5,355428,Direccao Provincial
+PRO-00493,2014/2015,2014,2015,Nampula,Ilha de Moçambique,Milho,1341.2,1125.6,2030255,Direccao Provincial
+PRO-00494,2014/2015,2014,2015,Nampula,Ilha de Moçambique,Mandioca,979.9,887.8,12569453,Estimativa distrital
+PRO-00495,2014/2015,2014,2015,Nampula,Ilha de Moçambique,Amendoim,1081.1,948.1,1096947,Estimativa distrital
+PRO-00496,2014/2015,2014,2015,Nampula,Ilha de Moçambique,Feijão,880.9,767.1,847353,Inquerito agricola
+PRO-00497,2014/2015,2014,2015,Nampula,Ilha de Moçambique,Arroz,440.8,427.9,652236,Estimativa distrital
+PRO-00498,2014/2015,2014,2015,Nampula,Ilha de Moçambique,Gergelim,223.9,216.0,181461,Estimativa distrital
+PRO-00499,2014/2015,2014,2015,Nampula,Lalaua,Milho,1284.3,1096.7,2108647,Direccao Provincial
+PRO-00500,2014/2015,2014,2015,Nampula,Lalaua,Mandioca,1280.7,1083.3,10690967,Estimativa distrital
+PRO-00501,2014/2015,2014,2015,Nampula,Lalaua,Amendoim,1052.4,881.6,1176191,Relatorio local
+PRO-00502,2014/2015,2014,2015,Nampula,Lalaua,Feijão,667.1,550.0,506461,Inquerito agricola
+PRO-00503,2014/2015,2014,2015,Nampula,Lalaua,Arroz,694.7,596.5,1200780,Inquerito agricola
+PRO-00504,2014/2015,2014,2015,Nampula,Lalaua,Gergelim,297.6,278.3,216333,Direccao Provincial
+PRO-00505,2014/2015,2014,2015,Nampula,Rapale,Milho,1114.2,960.3,1890828,Estimativa distrital
+PRO-00506,2014/2015,2014,2015,Nampula,Rapale,Mandioca,1012.2,973.5,14479949,Relatorio local
+PRO-00507,2014/2015,2014,2015,Nampula,Rapale,Amendoim,949.3,746.5,847687,Direccao Provincial
+PRO-00508,2014/2015,2014,2015,Nampula,Rapale,Feijão,633.6,583.1,679169,Direccao Provincial
+PRO-00509,2014/2015,2014,2015,Nampula,Rapale,Arroz,132.3,122.8,278375,Relatorio local
+PRO-00510,2014/2015,2014,2015,Nampula,Rapale,Gergelim,650.4,610.3,476401,Estimativa distrital
+PRO-00511,2015/2016,2015,2016,Nampula,Nampula,Milho,1111.8,941.9,1443820,Estimativa distrital
+PRO-00512,2015/2016,2015,2016,Nampula,Nampula,Mandioca,313.6,229.1,2986261,Relatorio local
+PRO-00513,2015/2016,2015,2016,Nampula,Nampula,Amendoim,690.0,530.7,684675,Direccao Provincial
+PRO-00514,2015/2016,2015,2016,Nampula,Nampula,Feijão,548.0,434.3,486518,Inquerito agricola
+PRO-00515,2015/2016,2015,2016,Nampula,Nampula,Arroz,410.9,357.6,673069,Estimativa distrital
+PRO-00516,2015/2016,2015,2016,Nampula,Nampula,Gergelim,668.4,590.6,604066,Inquerito agricola
+PRO-00517,2015/2016,2015,2016,Nampula,Nacala-Porto,Milho,1747.9,1565.6,2512965,Estimativa distrital
+PRO-00518,2015/2016,2015,2016,Nampula,Nacala-Porto,Mandioca,1600.2,1230.7,16192221,Estimativa distrital
+PRO-00519,2015/2016,2015,2016,Nampula,Nacala-Porto,Amendoim,957.7,787.8,820191,Direccao Provincial
+PRO-00520,2015/2016,2015,2016,Nampula,Nacala-Porto,Feijão,1002.6,908.9,1015251,Direccao Provincial
+PRO-00521,2015/2016,2015,2016,Nampula,Nacala-Porto,Arroz,194.3,167.5,261401,Inquerito agricola
+PRO-00522,2015/2016,2015,2016,Nampula,Nacala-Porto,Gergelim,792.4,632.5,651637,Relatorio local
+PRO-00523,2015/2016,2015,2016,Nampula,Nacala-a-Velha,Milho,1048.2,816.8,1343298,Inquerito agricola
+PRO-00524,2015/2016,2015,2016,Nampula,Nacala-a-Velha,Mandioca,1073.0,746.6,5518640,Inquerito agricola
+PRO-00525,2015/2016,2015,2016,Nampula,Nacala-a-Velha,Amendoim,747.0,672.1,706050,Direccao Provincial
+PRO-00526,2015/2016,2015,2016,Nampula,Nacala-a-Velha,Feijão,630.7,470.2,399480,Estimativa distrital
+PRO-00527,2015/2016,2015,2016,Nampula,Nacala-a-Velha,Arroz,246.0,217.0,248857,Estimativa distrital
+PRO-00528,2015/2016,2015,2016,Nampula,Nacala-a-Velha,Gergelim,408.4,355.6,287633,Direccao Provincial
+PRO-00529,2015/2016,2015,2016,Nampula,Monapo,Milho,2853.5,2437.5,3101548,SDAE
+PRO-00530,2015/2016,2015,2016,Nampula,Monapo,Mandioca,447.1,338.4,2760338,Direccao Provincial
+PRO-00531,2015/2016,2015,2016,Nampula,Monapo,Amendoim,298.6,251.7,159756,SDAE
+PRO-00532,2015/2016,2015,2016,Nampula,Monapo,Feijão,424.1,357.9,345281,SDAE
+PRO-00533,2015/2016,2015,2016,Nampula,Monapo,Arroz,556.9,460.2,972425,Relatorio local
+PRO-00534,2015/2016,2015,2016,Nampula,Monapo,Gergelim,542.6,494.6,363873,Estimativa distrital
+PRO-00535,2015/2016,2015,2016,Nampula,Meconta,Milho,2551.0,1756.4,3344592,Inquerito agricola
+PRO-00536,2015/2016,2015,2016,Nampula,Meconta,Mandioca,948.1,726.2,9737487,Inquerito agricola
+PRO-00537,2015/2016,2015,2016,Nampula,Meconta,Amendoim,464.5,385.2,497853,Direccao Provincial
+PRO-00538,2015/2016,2015,2016,Nampula,Meconta,Feijão,527.1,375.1,513544,Inquerito agricola
+PRO-00539,2015/2016,2015,2016,Nampula,Meconta,Arroz,100.9,82.0,172120,Relatorio local
+PRO-00540,2015/2016,2015,2016,Nampula,Mêconta,Gergelim,430.1,316.3,306558,Direccao Provincial
+PRO-00541,2015/2016,2015,2016,Nampula,Murrupula,Milho,1752.0,1252.1,1323884,Inquerito agricola
+PRO-00542,2015/2016,2015,2016,Nampula,Murrupula,Mandioca,796.1,649.8,5277076,Inquerito agricola
+PRO-00543,2015/2016,2015,2016,Nampula,Murrupula,Amendoim,306.9,247.6,166790,Relatorio local
+PRO-00544,2015/2016,2015,2016,Nampula,Murrupula,Feijão,472.8,407.0,378439,Inquerito agricola
+PRO-00545,2015/2016,2015,2016,Nampula,Murrupula,Arroz,379.9,299.1,495924,SDAE
+PRO-00546,2015/2016,2015,2016,Nampula,Murrupula,Gergelim,507.9,428.6,163668,Direccao Provincial
+PRO-00547,2015/2016,2015,2016,Nampula,Ribáuè,Milho,2023.7,1596.5,2483982,Direccao Provincial
+PRO-00548,2015/2016,2015,2016,Nampula,Ribáuè,Mandioca,1564.9,1398.1,13621582,SDAE
+PRO-00549,2015/2016,2015,2016,Nampula,Ribáuè,Amendoim,765.4,685.4,918996,Estimativa distrital
+PRO-00550,2015/2016,2015,2016,Nampula,Ribáuè,Feijão,107.1,97.7,84664,SDAE
+PRO-00551,2015/2016,2015,2016,Nampula,Ribáuè,Arroz,588.6,552.8,1100076,SDAE
+PRO-00552,2015/2016,2015,2016,Nampula,Ribáuè,Gergelim,393.1,332.8,290669,Inquerito agricola
+PRO-00553,2015/2016,2015,2016,Nampula,Malema,Milho,898.4,723.7,1129348,Estimativa distrital
+PRO-00554,2015/2016,2015,2016,Nampula,Malema,Mandioca,1578.1,1241.0,10749705,Estimativa distrital
+PRO-00555,2015/2016,2015,2016,Nampula,Malema,Amendoim,643.5,513.2,679568,Estimativa distrital
+PRO-00556,2015/2016,2015,2016,Nampula,Malema,Feijão,446.1,411.6,316891,Relatorio local
+PRO-00557,2015/2016,2015,2016,Nampula,Malema,Arroz,723.3,540.9,1064408,Estimativa distrital
+PRO-00558,2015/2016,2015,2016,Nampula,Malema,Gergelim,718.3,609.4,561084,Relatorio local
+PRO-00559,2015/2016,2015,2016,Nampula,Mogovolas,Milho,1363.6,1079.5,2150815,SDAE
+PRO-00560,2015/2016,2015,2016,Nampula,Mogovolas,Mandioca,685.0,645.1,8872894,Estimativa distrital
+PRO-00561,2015/2016,2015,2016,Nampula,MOGOVOLAS,Amendoim,792.5,730.7,975144,Estimativa distrital
+PRO-00562,2015/2016,2015,2016,Nampula,Mogovolas,Feijão,454.8,425.5,474581,Inquerito agricola
+PRO-00563,2015/2016,2015,2016,Nampula,Mogovolas,Arroz,688.1,576.4,1603659,Inquerito agricola
+PRO-00564,2015/2016,2015,2016,Nampula,Mogovolas,Gergelim,728.2,594.2,677501,Estimativa distrital
+PRO-00565,2015/2016,2015,2016,Nampula,Angoche,Milho,1385.0,1125.0,2031930,Direccao Provincial
+PRO-00566,2015/2016,2015,2016,Nampula,Angoche,Mandioca,944.5,757.1,11025142,SDAE
+PRO-00567,2015/2016,2015,2016,Nampula,Angoche,Amendoim,833.6,739.2,843485,Inquerito agricola
+PRO-00568,2015/2016,2015,2016,Nampula,Angoche,Feijão,448.2,408.5,293335,Estimativa distrital
+PRO-00569,2015/2016,2015,2016,Nampula,Angoche,Arroz,591.5,415.2,546523,SDAE
+PRO-00570,2015/2016,2015,2016,Nampula,Angoche,Gergelim,75.8,60.5,43531,Direccao Provincial
+PRO-00571,2015/2016,2015,2016,Nampula,Moma,Milho,1100.7,1001.1,1890610,SDAE
+PRO-00572,2015/2016,2015,2016,Nampula,Moma,Mandioca,1595.4,1259.5,15722188,Direccao Provincial
+PRO-00573,2015/2016,2015,2016,Nampula,Moma,Amendoim,310.5,224.9,239510,Direccao Provincial
+PRO-00574,2015/2016,2015,2016,Nampula,Moma,Feijão,121.4,108.9,112026,Estimativa distrital
+PRO-00575,2015/2016,2015,2016,Nampula,Moma,Arroz,193.3,152.4,315419,Relatorio local
+PRO-00576,2015/2016,2015,2016,Nampula,Moma,Gergelim,824.5,624.3,481131,Inquerito agricola
+PRO-00577,2015/2016,2015,2016,Nampula,Eráti,Milho,1771.5,1309.5,2702003,Estimativa distrital
+PRO-00578,2015/2016,2015,2016,Nampula,Eráti,Mandioca,1862.7,1386.0,19533238,SDAE
+PRO-00579,2015/2016,2015,2016,Nampula,Eráti,Amendoim,513.5,414.4,552681,Estimativa distrital
+PRO-00580,2015/2016,2015,2016,Nampula,Eráti,Feijão,705.7,579.0,523427,SDAE
+PRO-00581,2015/2016,2015,2016,Nampula,Eráti,Arroz,248.9,202.6,413038,Direccao Provincial
+PRO-00582,2015/2016,2015,2016,Nampula,Eráti,Gergelim,648.4,528.6,538575,Relatorio local
+PRO-00583,2015/2016,2015,2016,Nampula,Memba,Milho,2206.0,1824.9,2593889,Inquerito agricola
+PRO-00584,2015/2016,2015,2016,Nampula,Memba,Mandioca,270.2,213.0,2305651,Direccao Provincial
+PRO-00585,2015/2016,2015,2016,Nampula,Memba,Amendoim,811.4,752.2,730667,Direccao Provincial
+PRO-00586,2015/2016,2015,2016,Nampula,Memba,Feijão,702.7,561.3,576313,Estimativa distrital
+PRO-00587,2015/2016,2015,2016,Nampula,Memba,Arroz,68.5,56.7,92636,Estimativa distrital
+PRO-00588,2015/2016,2015,2016,Nampula,Memba,Gergelim,283.1,229.8,149999,Inquerito agricola
+PRO-00589,2015/2016,2015,2016,Nampula,Mossuril,Milho,990.0,853.6,958138,Estimativa distrital
+PRO-00590,2015/2016,2015,2016,Nampula,Mossuril,Mandioca,904.8,785.6,9605648,Estimativa distrital
+PRO-00591,2015/2016,2015,2016,Nampula,Mossuril,Amendoim,403.1,373.8,440277,Estimativa distrital
+PRO-00592,2015/2016,2015,2016,Nampula,Mossuril,Feijão,751.0,560.1,548162,Relatorio local
+PRO-00593,2015/2016,2015,2016,Nampula,Mossuril,Arroz,523.1,401.9,764081,Estimativa distrital
+PRO-00594,2015/2016,2015,2016,Nampula,Mossuril,Gergelim,506.0,404.7,391450,Inquerito agricola
+PRO-00595,2015/2016,2015,2016,Nampula,Ilha de Moçambique,Milho,1732.4,1467.8,1858894,Inquerito agricola
+PRO-00596,2015/2016,2015,2016,Nampula,Ilha de Moçambique,Mandioca,1136.1,855.7,9511851,SDAE
+PRO-00597,2015/2016,2015,2016,Nampula,Ilha de Moçambique,Amendoim,1068.8,982.6,834687,Relatorio local
+PRO-00598,2015/2016,2015,2016,Nampula,Ilha de Moçambique,Feijão,516.2,434.2,490061,Relatorio local
+PRO-00599,2015/2016,2015,2016,Nampula,Ilha de Moçambique,Arroz,565.0,439.9,880763,Relatorio local
+PRO-00600,2015/2016,2015,2016,Nampula,Ilha de Moçambique,Gergelim,618.2,553.7,334286,Direccao Provincial
+PRO-00601,2015/2016,2015,2016,Nampula,Lalaua,Milho,1017.5,780.8,1639472,Relatorio local
+PRO-00602,2015/2016,2015,2016,Nampula,Lalaua,Mandioca,1047.1,927.6,8829043,Relatorio local
+PRO-00603,2015/2016,2015,2016,Nampula,Lalaua,Amendoim,578.8,467.9,553814,Relatorio local
+PRO-00604,2015/2016,2015,2016,Nampula,Lalaua,Feijão,756.1,540.6,676453,Inquerito agricola
+PRO-00605,2015/2016,2015,2016,Nampula,Lalaua,Arroz,214.6,147.0,348775,SDAE
+PRO-00606,2015/2016,2015,2016,Nampula,Lalaua,Gergelim,463.5,393.2,351024,Estimativa distrital
+PRO-00607,2015/2016,2015,2016,Nampula,Rapale,Milho,975.9,711.2,1728390,Relatorio local
+PRO-00608,2015/2016,2015,2016,Nampula,Rapale,Mandioca,1770.2,1425.3,20843570,SDAE
+PRO-00609,2015/2016,2015,2016,Nampula,Rapale,Amendoim,176.3,145.4,176965,Estimativa distrital
+PRO-00610,2015/2016,2015,2016,Nampula,Rapale,Feijão,503.8,403.9,423521,SDAE
+PRO-00611,2015/2016,2015,2016,Nampula,Rapale,Arroz,496.1,397.6,1011669,SDAE
+PRO-00612,2015/2016,2015,2016,Nampula,Rapale,Gergelim,473.6,387.3,376709,Inquerito agricola
+PRO-00613,2016/2017,2016,2017,Nampula,Nampula,Milho,2271.0,2020.2,4993277,SDAE
+PRO-00614,2016/2017,2016,2017,Nampula,Nampula,Mandioca,714.4,650.0,8708567,Relatorio local
+PRO-00615,2016/2017,2016,2017,Nampula,Nampula,Amendoim,1215.4,980.7,833548,Relatorio local
+PRO-00616,2016/2017,2016,2017,Nampula,Nampula,Feijão,545.1,485.7,523002,SDAE
+PRO-00617,2016/2017,2016,2017,Nampula,Nampula,Arroz,287.7,257.3,722912,SDAE
+PRO-00618,2016/2017,2016,2017,Nampula,Nampula,Gergelim,622.5,533.2,426733,Inquerito agricola
+PRO-00619,2016/2017,2016,2017,Nampula,Nacala-Porto,Milho,627.8,490.1,879095,Inquerito agricola
+PRO-00620,2016/2017,2016,2017,Nampula,Nacala-Porto,Mandioca,814.6,712.9,5712710,Relatorio local
+PRO-00621,2016/2017,2016,2017,Nampula,Nacala-Porto,Amendoim,1053.9,1026.0,583704,Direccao Provincial
+PRO-00622,2016/2017,2016,2017,Nampula,Nacala-Porto,Feijão,228.7,203.8,158123,SDAE
+PRO-00623,2016/2017,2016,2017,Nampula,Nacala-Porto,Arroz,719.8,661.3,1278749,Direccao Provincial
+PRO-00624,2016/2017,2016,2017,Nampula,Nacala-Porto,Gergelim,237.1,221.8,132720,Estimativa distrital
+PRO-00625,2016/2017,2016,2017,Nampula,Nacala-a-Velha,Milho,2533.9,2205.0,5317308,Direccao Provincial
+PRO-00626,2016/2017,2016,2017,Nampula,Nacala-a-Velha,Mandioca,1357.0,1071.5,14333215,Relatorio local
+PRO-00627,2016/2017,2016,2017,Nampula,Nacala-a-Velha,Amendoim,808.0,700.3,582794,Inquerito agricola
+PRO-00628,2016/2017,2016,2017,Nampula,Nacala-a-Velha,Feijão,172.2,141.9,141643,Inquerito agricola
+PRO-00629,2016/2017,2016,2017,Nampula,Nacala-a-Velha,Arroz,279.6,260.8,654522,Estimativa distrital
+PRO-00630,2016/2017,2016,2017,Nampula,Nacala-a-Velha,Gergelim,625.5,568.5,407915,Estimativa distrital
+PRO-00631,2016/2017,2016,2017,Nampula,Monapo,Milho,1408.4,1237.7,1818863,Inquerito agricola
+PRO-00632,2016/2017,2016,2017,Nampula,Monapo,Mandioca,652.0,574.6,6899229,Direccao Provincial
+PRO-00633,2016/2017,2016,2017,Nampula,Monapo,Amendoim,977.9,877.6,756589,SDAE
+PRO-00634,2016/2017,2016,2017,Nampula,Monapo,Feijão,617.6,569.3,350271,Direccao Provincial
+PRO-00635,2016/2017,2016,2017,Nampula,Monapo,Arroz,358.2,284.1,767709,SDAE
+PRO-00636,2016/2017,2016,2017,Nampula,Monapo,Gergelim,141.7,121.5,58269,SDAE
+PRO-00637,2016/2017,2016,2017,Nampula,Meconta,Milho,622.4,493.7,872423,Estimativa distrital
+PRO-00638,2016/2017,2016,2017,Nampula,Meconta,Mandioca,807.6,765.9,7754186,Direccao Provincial
+PRO-00639,2016/2017,2016,2017,Nampula,Meconta,Amendoim,712.6,602.1,622354,Estimativa distrital
+PRO-00640,2016/2017,2016,2017,Nampula,Meconta,Feijão,290.1,278.8,176255,Direccao Provincial
+PRO-00641,2016/2017,2016,2017,Nampula,Meconta,Arroz,731.5,603.1,1527268,Inquerito agricola
+PRO-00642,2016/2017,2016,2017,Nampula,Meconta,Gergelim,841.8,709.6,455964,Inquerito agricola
+PRO-00643,2016/2017,2016,2017,Nampula,Murrupula,Milho,770.7,661.4,1267588,Relatorio local
+PRO-00644,2016/2017,2016,2017,Nampula,Murrupula,Mandioca,1318.4,1260.0,16324852,Inquerito agricola
+PRO-00645,2016/2017,2016,2017,Nampula,MURRUPULA,Amendoim,621.4,592.9,714551,Inquerito agricola
+PRO-00646,2016/2017,2016,2017,Nampula,Murrupula,Feijão,823.9,748.3,391758,Inquerito agricola
+PRO-00647,2016/2017,2016,2017,Nampula,Murrupula,Arroz,623.8,570.2,1318943,Inquerito agricola
+PRO-00648,2016/2017,2016,2017,Nampula,Murrupula,Gergelim,390.3,369.3,92330,Relatorio local
+PRO-00649,2016/2017,2016,2017,Nampula,Ribáuè,Milho,2105.3,1884.0,3811887,Estimativa distrital
+PRO-00650,2016/2017,2016,2017,Nampula,Ribáuè,Mandioca,454.4,356.6,3426624,Relatorio local
+PRO-00651,2016/2017,2016,2017,Nampula,Ribáuè,Amendoim,545.1,454.4,450506,Relatorio local
+PRO-00652,2016/2017,2016,2017,Nampula,Ribáuè,Feijão,554.2,511.9,388711,Direccao Provincial
+PRO-00653,2016/2017,2016,2017,Nampula,Ribáuè,Arroz,660.2,611.6,1253393,Estimativa distrital
+PRO-00654,2016/2017,2016,2017,Nampula,Ribáuè,Gergelim,491.0,411.7,212640,Inquerito agricola
+PRO-00655,2016/2017,2016,2017,Nampula,Malema,Milho,859.9,734.5,1133867,Relatorio local
+PRO-00656,2016/2017,2016,2017,Nampula,Malema,Mandioca,738.4,623.8,6949106,Direccao Provincial
+PRO-00657,2016/2017,2016,2017,Nampula,Malema,Amendoim,1039.9,815.8,914886,Inquerito agricola
+PRO-00658,2016/2017,2016,2017,Nampula,Malema,Feijão,590.5,490.4,347463,Relatorio local
+PRO-00659,2016/2017,2016,2017,Nampula,Malema,Arroz,516.5,500.0,1319736,Direccao Provincial
+PRO-00660,2016/2017,2016,2017,Nampula,Malema,Gergelim,523.3,471.8,221253,Direccao Provincial
+PRO-00661,2016/2017,2016,2017,Nampula,Mogovolas,Milho,2184.5,2097.9,3025708,Direccao Provincial
+PRO-00662,2016/2017,2016,2017,Nampula,Mogovolas,Mandioca,348.1,329.7,4317703,SDAE
+PRO-00663,2016/2017,2016,2017,Nampula,Mogovolas,Amendoim,553.1,509.1,486583,Direccao Provincial
+PRO-00664,2016/2017,2016,2017,Nampula,Mogovolas,Feijão,993.9,867.2,691163,Direccao Provincial
+PRO-00665,2016/2017,2016,2017,Nampula,Mogovolas,Arroz,538.4,479.6,1517479,Inquerito agricola
+PRO-00666,2016/2017,2016,2017,Nampula,Mogovolas,Gergelim,276.3,230.6,140532,SDAE
+PRO-00667,2016/2017,2016,2017,Nampula,ANGOCHE,Milho,515.6,416.4,871170,Direccao Provincial
+PRO-00668,2016/2017,2016,2017,Nampula,Angoche,Mandioca,844.5,752.2,11223237,Estimativa distrital
+PRO-00669,2016/2017,2016,2017,Nampula,Angoche,Amendoim,221.0,173.4,202050,Estimativa distrital
+PRO-00670,2016/2017,2016,2017,Nampula,Angoche,Feijão,473.3,402.9,482701,Inquerito agricola
+PRO-00671,2016/2017,2016,2017,Nampula,Angoche,Arroz,114.3,108.3,230041,Relatorio local
+PRO-00672,2016/2017,2016,2017,Nampula,Angoche,Gergelim,378.9,325.8,300051,Relatorio local
+PRO-00673,2016/2017,2016,2017,Nampula,Moma,Milho,328.7,274.4,540069,Direccao Provincial
+PRO-00674,2016/2017,2016,2017,Nampula,Moma,Mandioca,910.7,754.8,9652981,Direccao Provincial
+PRO-00675,2016/2017,2016,2017,Nampula,Moma,Amendoim,495.4,477.4,626761,Estimativa distrital
+PRO-00676,2016/2017,2016,2017,Nampula,Moma,Feijão,422.8,333.6,390538,Estimativa distrital
+PRO-00677,2016/2017,2016,2017,Nampula,Moma,Arroz,227.1,211.8,515071,Relatorio local
+PRO-00678,2016/2017,2016,2017,Nampula,Moma,Gergelim,459.5,404.9,346097,SDAE
+PRO-00679,2016/2017,2016,2017,Nampula,Eráti,Milho,1577.5,1452.6,2237272,Direccao Provincial
+PRO-00680,2016/2017,2016,2017,Nampula,Eráti,Mandioca,952.1,898.3,8551587,Estimativa distrital
+PRO-00681,2016/2017,2016,2017,Nampula,Eráti,Amendoim,537.2,471.0,195511,Direccao Provincial
+PRO-00682,2016/2017,2016,2017,Nampula,Eráti,Feijão,159.6,138.0,72749,Relatorio local
+PRO-00683,2016/2017,2016,2017,Nampula,Eráti,Arroz,539.1,426.8,886353,Relatorio local
+PRO-00684,2016/2017,2016,2017,Nampula,Eráti,Gergelim,372.5,332.1,184128,SDAE
+PRO-00685,2016/2017,2016,2017,Nampula,Memba,Milho,907.8,783.6,1656692,SDAE
+PRO-00686,2016/2017,2016,2017,Nampula,Memba,Mandioca,1562.6,1494.9,19892921,Estimativa distrital
+PRO-00687,2016/2017,2016,2017,Nampula,Memba,Amendoim,204.5,188.5,236895,Inquerito agricola
+PRO-00688,2016/2017,2016,2017,Nampula,Memba,Feijão,756.0,673.6,660397,Relatorio local
+PRO-00689,2016/2017,2016,2017,Nampula,Memba,Arroz,141.7,133.5,291859,Relatorio local
+PRO-00690,2016/2017,2016,2017,Nampula,Memba,Gergelim,605.5,545.8,466057,Inquerito agricola
+PRO-00691,2016/2017,2016,2017,Nampula,Mossuril,Milho,971.8,758.7,1289121,Relatorio local
+PRO-00692,2016/2017,2016,2017,Nampula,Mossuril,Mandioca,456.8,415.5,5932449,SDAE
+PRO-00693,2016/2017,2016,2017,Nampula,Mossuril,Amendoim,133.7,125.3,158671,Direccao Provincial
+PRO-00694,2016/2017,2016,2017,Nampula,Mossuril,Feijão,208.6,171.7,155588,SDAE
+PRO-00695,2016/2017,2016,2017,Nampula,Mossuril,Arroz,226.5,186.0,494786,Relatorio local
+PRO-00696,2016/2017,2016,2017,Nampula,Mossuril,Gergelim,258.2,204.7,154364,Relatorio local
+PRO-00697,2016/2017,2016,2017,Nampula,Ilha de Moçambique,Milho,2428.6,2049.6,4507582,Inquerito agricola
+PRO-00698,2016/2017,2016,2017,Nampula,Ilha de Moçambique,Mandioca,452.5,384.8,4621952,SDAE
+PRO-00699,2016/2017,2016,2017,Nampula,Ilha de Moçambique,Amendoim,1107.1,1002.9,1427206,SDAE
+PRO-00700,2016/2017,2016,2017,Nampula,Ilha de Moçambique,Feijão,577.8,512.4,422929,Estimativa distrital
+PRO-00701,2016/2017,2016,2017,Nampula,Ilha de Moçambique,Arroz,464.3,388.1,1057070,SDAE
+PRO-00702,2016/2017,2016,2017,Nampula,Ilha de Moçambique,Gergelim,353.6,286.3,174842,Estimativa distrital
+PRO-00703,2016/2017,2016,2017,Nampula,Lalaua,Milho,977.7,777.4,1254903,Relatorio local
+PRO-00704,2016/2017,2016,2017,Nampula,Lalaua,Mandioca,954.5,781.3,12376805,Estimativa distrital
+PRO-00705,2016/2017,2016,2017,Nampula,Lalaua,Amendoim,744.5,687.0,678031,Inquerito agricola
+PRO-00706,2016/2017,2016,2017,Nampula,Lalaua,Feijão,247.9,213.1,176940,Relatorio local
+PRO-00707,2016/2017,2016,2017,Nampula,Lalaua,Arroz,187.1,162.1,393144,Direccao Provincial
+PRO-00708,2016/2017,2016,2017,Nampula,Lalaua,Gergelim,431.9,411.0,319009,Relatorio local
+PRO-00709,2016/2017,2016,2017,Nampula,Rapale,Milho,2092.3,1974.4,2636602,Inquerito agricola
+PRO-00710,2016/2017,2016,2017,Nampula,Rapale,Mandioca,848.3,725.0,7588545,Inquerito agricola
+PRO-00711,2016/2017,2016,2017,Nampula,Rapale,Amendoim,415.3,386.7,355671,Inquerito agricola
+PRO-00712,2016/2017,2016,2017,Nampula,Rapale,Feijão,787.7,736.0,433293,Relatorio local
+PRO-00713,2016/2017,2016,2017,Nampula,Rapale,Arroz,533.9,521.3,1577845,Inquerito agricola
+PRO-00714,2016/2017,2016,2017,Nampula,Rapale,Gergelim,345.0,323.7,178022,Inquerito agricola
+PRO-00715,2017/2018,2017,2018,Nampula,Nampula,Milho,1762.2,1665.5,3180506,Relatorio local
+PRO-00716,2017/2018,2017,2018,Nampula,Nampula,Mandioca,286.8,264.9,3064090,Inquerito agricola
+PRO-00717,2017/2018,2017,2018,Nampula,Nampula,Amendoim,1165.7,1070.6,1470967,Direccao Provincial
+PRO-00718,2017/2018,2017,2018,Nampula,Nampula,Feijão,99.6,96.1,76027,Direccao Provincial
+PRO-00719,2017/2018,2017,2018,Nampula,Nampula,Arroz,802.6,673.6,1566498,SDAE
+PRO-00720,2017/2018,2017,2018,Nampula,Nampula,Gergelim,248.2,232.9,220943,Estimativa distrital
+PRO-00721,2017/2018,2017,2018,Nampula,Nacala-Porto,Milho,2211.2,2164.0,4695851,SDAE
+PRO-00722,2017/2018,2017,2018,Nampula,Nacala-Porto,Mandioca,612.0,544.5,6886480,SDAE
+PRO-00723,2017/2018,2017,2018,Nampula,Nacala-Porto,Amendoim,1014.8,882.4,957655,Inquerito agricola
+PRO-00724,2017/2018,2017,2018,Nampula,Nacala-Porto,Feijão,603.7,504.1,535494,Inquerito agricola
+PRO-00725,2017/2018,2017,2018,Nampula,Nacala-Porto,Arroz,115.3,95.5,221452,Direccao Provincial
+PRO-00726,2017/2018,2017,2018,Nampula,Nacala-Porto,Gergelim,617.8,490.8,373115,Estimativa distrital
+PRO-00727,2017/2018,2017,2018,Nampula,Nacala-a-Velha,Milho,476.6,443.2,918441,Inquerito agricola
+PRO-00728,2017/2018,2017,2018,Nampula,Nacala-a-Velha,Mandioca,1477.5,1317.1,16101888,SDAE
+PRO-00729,2017/2018,2017,2018,Nampula,Nacala-a-Velha,Amendoim,441.6,401.8,498662,Estimativa distrital
+PRO-00730,2017/2018,2017,2018,Nampula,Nacala-a-Velha,Feijão,784.3,702.5,736053,Direccao Provincial
+PRO-00731,2017/2018,2017,2018,Nampula,Nacala-a-Velha,Arroz,658.5,566.9,879966,Relatorio local
+PRO-00732,2017/2018,2017,2018,Nampula,Nacala-a-Velha,Gergelim,253.1,201.2,169222,Direccao Provincial
+PRO-00733,2017/2018,2017,2018,Nampula,Monapo,Milho,826.6,674.0,1387614,Inquerito agricola
+PRO-00734,2017/2018,2017,2018,Nampula,Monapo,Mandioca,792.7,685.9,9797820,Inquerito agricola
+PRO-00735,2017/2018,2017,2018,Nampula,Monapo,Amendoim,968.7,823.2,1003436,Direccao Provincial
+PRO-00736,2017/2018,2017,2018,Nampula,Monapo,Feijão,309.8,258.6,309024,SDAE
+PRO-00737,2017/2018,2017,2018,Nampula,Monapo,Arroz,189.2,165.5,457325,Estimativa distrital
+PRO-00738,2017/2018,2017,2018,Nampula,Monapo,Gergelim,345.9,270.7,229564,Estimativa distrital
+PRO-00739,2017/2018,2017,2018,Nampula,Meconta,Milho,2319.0,2065.5,3943824,SDAE
+PRO-00740,2017/2018,2017,2018,Nampula,Meconta,Mandioca,445.4,372.2,5306467,Relatorio local
+PRO-00741,2017/2018,2017,2018,Nampula,Meconta,Amendoim,692.8,622.6,736091,Estimativa distrital
+PRO-00742,2017/2018,2017,2018,Nampula,Meconta,Feijão,872.4,703.2,557923,Direccao Provincial
+PRO-00743,2017/2018,2017,2018,Nampula,Meconta,Arroz,775.5,703.4,1539936,Inquerito agricola
+PRO-00744,2017/2018,2017,2018,Nampula,Meconta,Gergelim,125.7,111.9,87160,Inquerito agricola
+PRO-00745,2017/2018,2017,2018,Nampula,Murrupula,Milho,2370.1,2165.2,4004375,Estimativa distrital
+PRO-00746,2017/2018,2017,2018,Nampula,Murrupula,Mandioca,1806.5,1763.8,22165239,Estimativa distrital
+PRO-00747,2017/2018,2017,2018,Nampula,Murrupula,Amendoim,444.8,412.9,290697,SDAE
+PRO-00748,2017/2018,2017,2018,Nampula,Murrupula,Feijão,660.7,616.3,284380,Relatorio local
+PRO-00749,2017/2018,2017,2018,Nampula,Murrupula,Arroz,472.6,377.7,1031969,Estimativa distrital
+PRO-00750,2017/2018,2017,2018,Nampula,Murrupula,Gergelim,629.3,535.1,133764,Direccao Provincial
+PRO-00751,2017/2018,2017,2018,Nampula,Ribáuè,Milho,1884.0,1764.8,4173204,Relatorio local
+PRO-00752,2017/2018,2017,2018,Nampula,Ribáuè,Mandioca,553.6,504.9,7316965,Relatorio local
+PRO-00753,2017/2018,2017,2018,Nampula,Ribáuè,Amendoim,425.1,377.3,452645,Relatorio local
+PRO-00754,2017/2018,2017,2018,Nampula,Ribáuè,Feijão,213.5,202.0,177699,Estimativa distrital
+PRO-00755,2017/2018,2017,2018,Nampula,Ribáuè,Arroz,667.4,562.4,1462871,Estimativa distrital
+PRO-00756,2017/2018,2017,2018,Nampula,Ribáuè,Gergelim,280.3,256.9,216217,SDAE
+PRO-00757,2017/2018,2017,2018,Nampula,Malema,Milho,1576.0,1358.9,1742076,Estimativa distrital
+PRO-00758,2017/2018,2017,2018,Nampula,Malema,Mandioca,926.2,903.5,11722214,Inquerito agricola
+PRO-00759,2017/2018,2017,2018,Nampula,Malema,Amendoim,796.0,777.9,568562,Inquerito agricola
+PRO-00760,2017/2018,2017,2018,Nampula,Malema,Feijão,570.3,549.0,466281,Relatorio local
+PRO-00761,2017/2018,2017,2018,Nampula,Malema,Arroz,169.9,140.2,363624,SDAE
+PRO-00762,2017/2018,2017,2018,Nampula,Malema,Gergelim,168.8,150.3,90846,Inquerito agricola
+PRO-00763,2017/2018,2017,2018,Nampula,Mogovolas,Milho,1060.6,885.0,1450464,Inquerito agricola
+PRO-00764,2017/2018,2017,2018,Nampula,Mogovolas,Mandioca,592.9,502.3,6975881,Estimativa distrital
+PRO-00765,2017/2018,2017,2018,Nampula,Mogovolas,Amendoim,1204.5,1099.8,1260311,Relatorio local
+PRO-00766,2017/2018,2017,2018,Nampula,Mogovolas,Feijão,798.4,690.7,708251,Inquerito agricola
+PRO-00767,2017/2018,2017,2018,Nampula,Mogovolas,Arroz,60.5,54.6,122302,Relatorio local
+PRO-00768,2017/2018,2017,2018,Nampula,Mogovolas,Gergelim,148.3,118.0,94520,Relatorio local
+PRO-00769,2017/2018,2017,2018,Nampula,Angoche,Milho,653.2,547.3,1154887,Relatorio local
+PRO-00770,2017/2018,2017,2018,Nampula,Angoche,Mandioca,1763.1,1511.3,18842172,Inquerito agricola
+PRO-00771,2017/2018,2017,2018,Nampula,Angoche,Amendoim,223.7,201.1,264818,SDAE
+PRO-00772,2017/2018,2017,2018,Nampula,Angoche,Feijão,311.6,256.0,283562,Estimativa distrital
+PRO-00773,2017/2018,2017,2018,Nampula,Angoche,Arroz,477.3,398.8,765398,SDAE
+PRO-00774,2017/2018,2017,2018,Nampula,Angoche,Gergelim,102.0,84.9,70329,Inquerito agricola
+PRO-00775,2017/2018,2017,2018,Nampula,Moma,Milho,746.7,636.0,1128534,Direccao Provincial
+PRO-00776,2017/2018,2017,2018,Nampula,Moma,Mandioca,1561.6,1346.7,15594700,Direccao Provincial
+PRO-00777,2017/2018,2017,2018,Nampula,Moma,Amendoim,290.5,266.9,267145,Inquerito agricola
+PRO-00778,2017/2018,2017,2018,Nampula,Moma,Feijão,717.6,597.9,587833,Inquerito agricola
+PRO-00779,2017/2018,2017,2018,Nampula,Moma,Arroz,134.8,107.0,167870,SDAE
+PRO-00780,2017/2018,2017,2018,Nampula,Moma,Gergelim,592.6,509.3,489804,Inquerito agricola
+PRO-00781,2017/2018,2017,2018,Nampula,Eráti,Milho,2314.3,2139.4,4237789,Direccao Provincial
+PRO-00782,2017/2018,2017,2018,Nampula,Eráti,Mandioca,1467.6,1197.9,14023242,SDAE
+PRO-00783,2017/2018,2017,2018,Nampula,Eráti,Amendoim,208.2,165.4,172676,Inquerito agricola
+PRO-00784,2017/2018,2017,2018,Nampula,Eráti,Feijão,327.3,269.6,262841,Relatorio local
+PRO-00785,2017/2018,2017,2018,Nampula,Eráti,Arroz,446.8,392.1,979013,Relatorio local
+PRO-00786,2017/2018,2017,2018,Nampula,ERÁTI,Gergelim,107.0,97.5,78004,Relatorio local
+PRO-00787,2017/2018,2017,2018,Nampula,Memba,Milho,1830.9,1707.0,2943405,SDAE
+PRO-00788,2017/2018,2017,2018,Nampula,Memba,Mandioca,823.4,671.6,8379597,Direccao Provincial
+PRO-00789,2017/2018,2017,2018,Nampula,Memba,Amendoim,747.7,588.7,761389,SDAE
+PRO-00790,2017/2018,2017,2018,Nampula,Memba,Feijão,491.2,438.0,542913,Direccao Provincial
+PRO-00791,2017/2018,2017,2018,Nampula,Memba,Arroz,366.6,307.8,524182,Estimativa distrital
+PRO-00792,2017/2018,2017,2018,Nampula,Memba,Gergelim,476.0,460.1,457511,SDAE
+PRO-00793,2017/2018,2017,2018,Nampula,Mossuril,Milho,1506.4,1451.8,2453229,Estimativa distrital
+PRO-00794,2017/2018,2017,2018,Nampula,Mossuril,Mandioca,617.5,598.2,6927294,SDAE
+PRO-00795,2017/2018,2017,2018,Nampula,Mossuril,Amendoim,758.7,662.8,910695,SDAE
+PRO-00796,2017/2018,2017,2018,Nampula,Mossuril,Feijão,641.2,591.5,748947,SDAE
+PRO-00797,2017/2018,2017,2018,Nampula,Mossuril,Arroz,221.6,206.3,462566,Relatorio local
+PRO-00798,2017/2018,2017,2018,Nampula,Mossuril,Gergelim,497.7,404.8,346290,Estimativa distrital
+PRO-00799,2017/2018,2017,2018,Nampula,Ilha de Moçambique,Milho,2491.7,2335.4,4872518,Inquerito agricola
+PRO-00800,2017/2018,2017,2018,Nampula,Ilha de Moçambique,Mandioca,1031.5,984.2,10499968,Estimativa distrital
+PRO-00801,2017/2018,2017,2018,Nampula,Ilha de Moçambique,Amendoim,940.1,833.6,1065997,Estimativa distrital
+PRO-00802,2017/2018,2017,2018,Nampula,Ilha de Mocambique,Feijão,326.5,289.2,279543,SDAE
+PRO-00803,2017/2018,2017,2018,Nampula,Ilha de Moçambique,Arroz,711.5,555.5,847132,Inquerito agricola
+PRO-00804,2017/2018,2017,2018,Nampula,Ilha de Moçambique,Gergelim,827.3,780.2,898306,Relatorio local
+PRO-00805,2017/2018,2017,2018,Nampula,Lalaua,Milho,1996.1,1694.3,3615996,Estimativa distrital
+PRO-00806,2017/2018,2017,2018,Nampula,Lalaua,Mandioca,393.0,336.7,3949261,Direccao Provincial
+PRO-00807,2017/2018,2017,2018,Nampula,Lalaua,Amendoim,291.7,283.4,251546,Direccao Provincial
+PRO-00808,2017/2018,2017,2018,Nampula,Lalaua,Feijão,90.0,70.9,61774,Inquerito agricola
+PRO-00809,2017/2018,2017,2018,Nampula,Lalaua,Arroz,508.7,440.3,1493109,SDAE
+PRO-00810,2017/2018,2017,2018,Nampula,Lalaua,Gergelim,385.3,377.5,241863,SDAE
+PRO-00811,2017/2018,2017,2018,Nampula,Rapale,Milho,953.6,780.8,1798713,Inquerito agricola
+PRO-00812,2017/2018,2017,2018,Nampula,Rapale,Mandioca,1152.2,1117.7,17596107,Direccao Provincial
+PRO-00813,2017/2018,2017,2018,Nampula,Rapale,Amendoim,778.3,642.5,730658,Direccao Provincial
+PRO-00814,2017/2018,2017,2018,Nampula,Rapale,Feijão,477.3,391.9,403748,Direccao Provincial
+PRO-00815,2017/2018,2017,2018,Nampula,Rapale,Arroz,365.8,327.8,755563,Estimativa distrital
+PRO-00816,2017/2018,2017,2018,Nampula,Rapale,Gergelim,276.7,252.8,207800,Inquerito agricola
+PRO-00817,2018/2019,2018,2019,Nampula,Nampula,Milho,1959.0,1620.0,2983861,Estimativa distrital
+PRO-00818,2018/2019,2018,2019,Nampula,NAMPULA,Mandioca,1499.8,1121.7,15918903,Direccao Provincial
+PRO-00819,2018/2019,2018,2019,Nampula,Nampula,Amendoim,958.8,833.8,1048643,SDAE
+PRO-00820,2018/2019,2018,2019,Nampula,Nampula,Feijão,160.7,131.5,158489,Relatorio local
+PRO-00821,2018/2019,2018,2019,Nampula,Nampula,Arroz,719.3,553.3,1688410,SDAE
+PRO-00822,2018/2019,2018,2019,Nampula,Nampula,Gergelim,923.2,728.7,563165,SDAE
+PRO-00823,2018/2019,2018,2019,Nampula,Nacala-Porto,Milho,1045.1,758.9,932446,Estimativa distrital
+PRO-00824,2018/2019,2018,2019,Nampula,Nacala-Porto,Mandioca,1619.7,1395.0,12457730,Inquerito agricola
+PRO-00825,2018/2019,2018,2019,Nampula,Nacala-Porto,Amendoim,494.2,370.0,348060,Inquerito agricola
+PRO-00826,2018/2019,2018,2019,Nampula,Nacala-Porto,Feijão,235.9,190.8,151230,SDAE
+PRO-00827,2018/2019,2018,2019,Nampula,Nacala-Porto,Arroz,685.3,613.6,1131675,SDAE
+PRO-00828,2018/2019,2018,2019,Nampula,Nacala-Porto,Gergelim,530.2,397.2,330445,Estimativa distrital
+PRO-00829,2018/2019,2018,2019,Nampula,Nacala-a-Velha,Milho,1631.5,1386.3,2204784,Relatorio local
+PRO-00830,2018/2019,2018,2019,Nampula,Nacala-a-Velha,Mandioca,1049.4,825.4,11526044,Inquerito agricola
+PRO-00831,2018/2019,2018,2019,Nampula,Nacala-a-Velha,Amendoim,451.8,362.7,487553,Relatorio local
+PRO-00832,2018/2019,2018,2019,Nampula,Nacala-a-Velha,Feijão,878.5,637.3,703336,Estimativa distrital
+PRO-00833,2018/2019,2018,2019,Nampula,Nacala-a-Velha,Arroz,303.4,240.9,401301,Relatorio local
+PRO-00834,2018/2019,2018,2019,Nampula,Nacala-a-Velha,Gergelim,450.7,353.1,340773,SDAE
+PRO-00835,2018/2019,2018,2019,Nampula,Monapo,Milho,813.9,706.5,518410,Direccao Provincial
+PRO-00836,2018/2019,2018,2019,Nampula,Monapo,Mandioca,690.1,527.3,7058153,Relatorio local
+PRO-00837,2018/2019,2018,2019,Nampula,Monapo,Amendoim,1137.5,978.6,844578,Estimativa distrital
+PRO-00838,2018/2019,2018,2019,Nampula,Monapo,Feijão,170.4,156.4,102538,Estimativa distrital
+PRO-00839,2018/2019,2018,2019,Nampula,Monapo,Arroz,600.9,430.6,549432,Inquerito agricola
+PRO-00840,2018/2019,2018,2019,Nampula,Monapo,Gergelim,690.1,568.1,380938,Inquerito agricola
+PRO-00841,2018/2019,2018,2019,Nampula,Meconta,Milho,337.4,239.5,445944,Direccao Provincial
+PRO-00842,2018/2019,2018,2019,Nampula,Meconta,Mandioca,1548.9,1187.9,14032073,Estimativa distrital
+PRO-00843,2018/2019,2018,2019,Nampula,Meconta,Amendoim,178.0,123.1,156854,SDAE
+PRO-00844,2018/2019,2018,2019,Nampula,Meconta,Feijão,513.7,472.5,577104,Direccao Provincial
+PRO-00845,2018/2019,2018,2019,Nampula,Meconta,Arroz,128.6,116.0,293004,Direccao Provincial
+PRO-00846,2018/2019,2018,2019,Nampula,Meconta,Gergelim,132.2,121.1,145276,Inquerito agricola
+PRO-00847,2018/2019,2018,2019,Nampula,Murrupula,Milho,776.1,683.5,1343350,Direccao Provincial
+PRO-00848,2018/2019,2018,2019,Nampula,Murrupula,Mandioca,500.9,378.6,3746605,SDAE
+PRO-00849,2018/2019,2018,2019,Nampula,Murrupula,Amendoim,793.0,616.5,874990,Inquerito agricola
+PRO-00850,2018/2019,2018,2019,Nampula,Murrupula,Feijão,429.8,345.4,307658,Relatorio local
+PRO-00851,2018/2019,2018,2019,Nampula,Murrupula,Arroz,450.1,343.6,688896,Relatorio local
+PRO-00852,2018/2019,2018,2019,Nampula,Murrupula,Gergelim,608.9,508.4,366972,Relatorio local
+PRO-00853,2018/2019,2018,2019,Nampula,Ribáuè,Milho,1375.2,1119.0,2207226,Inquerito agricola
+PRO-00854,2018/2019,2018,2019,Nampula,Ribáuè,Mandioca,1201.2,1022.7,10713917,Estimativa distrital
+PRO-00855,2018/2019,2018,2019,Nampula,Ribáuè,Amendoim,721.5,553.1,689530,Estimativa distrital
+PRO-00856,2018/2019,2018,2019,Nampula,Ribáuè,Feijão,399.3,356.4,330289,Relatorio local
+PRO-00857,2018/2019,2018,2019,Nampula,Ribáuè,Arroz,87.7,78.6,105160,SDAE
+PRO-00858,2018/2019,2018,2019,Nampula,Ribáuè,Gergelim,678.4,551.2,488868,SDAE
+PRO-00859,2018/2019,2018,2019,Nampula,Malema,Milho,764.9,606.3,930431,Inquerito agricola
+PRO-00860,2018/2019,2018,2019,Nampula,Malema,Mandioca,1607.3,1358.8,11951929,Inquerito agricola
+PRO-00861,2018/2019,2018,2019,Nampula,Malema,Amendoim,435.2,387.7,397460,Inquerito agricola
+PRO-00862,2018/2019,2018,2019,Nampula,Malema,Feijão,253.3,215.7,182280,Estimativa distrital
+PRO-00863,2018/2019,2018,2019,Nampula,Malema,Arroz,604.9,504.1,1040916,Direccao Provincial
+PRO-00864,2018/2019,2018,2019,Nampula,Malema,Gergelim,260.0,190.7,128107,Inquerito agricola
+PRO-00865,2018/2019,2018,2019,Nampula,Mogovolas,Milho,2091.5,1961.3,3557608,Direccao Provincial
+PRO-00866,2018/2019,2018,2019,Nampula,Mogovolas,Mandioca,1068.4,838.7,7865601,Inquerito agricola
+PRO-00867,2018/2019,2018,2019,Nampula,Mogovolas,Amendoim,295.0,251.0,339072,Inquerito agricola
+PRO-00868,2018/2019,2018,2019,Nampula,Mogovolas,Feijão,179.9,150.1,198444,Relatorio local
+PRO-00869,2018/2019,2018,2019,Nampula,Mogovolas,Arroz,585.9,402.4,753766,Estimativa distrital
+PRO-00870,2018/2019,2018,2019,Nampula,Mogovolas,Gergelim,519.6,402.1,401452,SDAE
+PRO-00871,2018/2019,2018,2019,Nampula,Angoche,Milho,1330.3,1171.5,1561539,Inquerito agricola
+PRO-00872,2018/2019,2018,2019,Nampula,Angoche,Mandioca,1146.3,962.4,10832433,SDAE
+PRO-00873,2018/2019,2018,2019,Nampula,Angoche,Amendoim,144.5,131.2,179363,Direccao Provincial
+PRO-00874,2018/2019,2018,2019,Nampula,ANGOCHE,Feijão,897.1,746.5,754824,Relatorio local
+PRO-00875,2018/2019,2018,2019,Nampula,Angoche,Arroz,181.3,148.6,323268,Inquerito agricola
+PRO-00876,2018/2019,2018,2019,Nampula,Angoche,Gergelim,482.6,405.4,345500,Estimativa distrital
+PRO-00877,2018/2019,2018,2019,Nampula,Moma,Milho,953.3,721.6,1123541,Inquerito agricola
+PRO-00878,2018/2019,2018,2019,Nampula,Moma,Mandioca,1433.0,1232.7,13384925,Estimativa distrital
+PRO-00879,2018/2019,2018,2019,Nampula,Moma,Amendoim,188.5,135.0,156505,Estimativa distrital
+PRO-00880,2018/2019,2018,2019,Nampula,Moma,Feijão,703.0,635.8,514345,Estimativa distrital
+PRO-00881,2018/2019,2018,2019,Nampula,Moma,Arroz,203.3,192.5,241092,Relatorio local
+PRO-00882,2018/2019,2018,2019,Nampula,Moma,Gergelim,825.4,620.3,533268,Inquerito agricola
+PRO-00883,2018/2019,2018,2019,Nampula,Eráti,Milho,409.0,312.6,596116,Inquerito agricola
+PRO-00884,2018/2019,2018,2019,Nampula,Eráti,Mandioca,945.3,835.5,10698677,Relatorio local
+PRO-00885,2018/2019,2018,2019,Nampula,Eráti,Amendoim,276.0,203.2,214300,Inquerito agricola
+PRO-00886,2018/2019,2018,2019,Nampula,Eráti,Feijão,660.3,537.7,537504,Relatorio local
+PRO-00887,2018/2019,2018,2019,Nampula,Eráti,Arroz,755.1,610.3,1106231,Relatorio local
+PRO-00888,2018/2019,2018,2019,Nampula,Eráti,Gergelim,215.1,180.8,161235,Direccao Provincial
+PRO-00889,2018/2019,2018,2019,Nampula,Memba,Milho,2041.1,1809.8,2094324,Relatorio local
+PRO-00890,2018/2019,2018,2019,Nampula,Memba,Mandioca,776.2,546.0,3761577,Estimativa distrital
+PRO-00891,2018/2019,2018,2019,Nampula,Memba,Amendoim,231.7,185.5,189681,Inquerito agricola
+PRO-00892,2018/2019,2018,2019,Nampula,Memba,Feijão,475.4,391.5,269111,SDAE
+PRO-00893,2018/2019,2018,2019,Nampula,Memba,Arroz,202.9,151.6,236128,Inquerito agricola
+PRO-00894,2018/2019,2018,2019,Nampula,Memba,Gergelim,336.3,243.2,182579,Estimativa distrital
+PRO-00895,2018/2019,2018,2019,Nampula,Mossuril,Milho,2130.3,1828.6,4032632,Estimativa distrital
+PRO-00896,2018/2019,2018,2019,Nampula,Mossuril,Mandioca,825.6,640.5,6851797,SDAE
+PRO-00897,2018/2019,2018,2019,Nampula,Mossuril,Amendoim,133.5,100.2,137395,SDAE
+PRO-00898,2018/2019,2018,2019,Nampula,Mossuril,Feijão,742.7,633.2,528188,Direccao Provincial
+PRO-00899,2018/2019,2018,2019,Nampula,Mossuril,Arroz,668.2,484.2,974672,Estimativa distrital
+PRO-00900,2018/2019,2018,2019,Nampula,Mossuril,Gergelim,482.5,399.2,353660,Relatorio local
+PRO-00901,2018/2019,2018,2019,Nampula,Ilha de Moçambique,Milho,1988.2,1552.7,3697052,Estimativa distrital
+PRO-00902,2018/2019,2018,2019,Nampula,Ilha de Moçambique,Mandioca,512.1,451.5,6785487,Inquerito agricola
+PRO-00903,2018/2019,2018,2019,Nampula,Ilha de Moçambique,Amendoim,512.6,432.3,694957,Direccao Provincial
+PRO-00904,2018/2019,2018,2019,Nampula,Ilha de Moçambique,Feijão,305.3,237.1,256176,SDAE
+PRO-00905,2018/2019,2018,2019,Nampula,Ilha de Moçambique,Arroz,677.8,645.9,1488406,Relatorio local
+PRO-00906,2018/2019,2018,2019,Nampula,Ilha de Moçambique,Gergelim,814.4,601.1,629258,Estimativa distrital
+PRO-00907,2018/2019,2018,2019,Nampula,Lalaua,Milho,1787.5,1536.9,2072479,Relatorio local
+PRO-00908,2018/2019,2018,2019,Nampula,Lalaua,Mandioca,701.3,495.8,4824826,Inquerito agricola
+PRO-00909,2018/2019,2018,2019,Nampula,Lalaua,Amendoim,130.8,119.0,161581,SDAE
+PRO-00910,2018/2019,2018,2019,Nampula,Lalaua,Feijão,486.1,417.5,421326,Estimativa distrital
+PRO-00911,2018/2019,2018,2019,Nampula,Lalaua,Arroz,503.5,451.8,793813,Inquerito agricola
+PRO-00912,2018/2019,2018,2019,Nampula,Lalaua,Gergelim,620.3,485.6,393693,Inquerito agricola
+PRO-00913,2018/2019,2018,2019,Nampula,Rapale,Milho,2535.2,2333.4,5525630,Estimativa distrital
+PRO-00914,2018/2019,2018,2019,Nampula,Rapale,Mandioca,1297.8,926.7,10459148,Estimativa distrital
+PRO-00915,2018/2019,2018,2019,Nampula,Rapale,Amendoim,550.9,404.5,435397,Inquerito agricola
+PRO-00916,2018/2019,2018,2019,Nampula,Rapale,Feijão,434.9,337.2,327230,SDAE
+PRO-00917,2018/2019,2018,2019,Nampula,Rapale,Arroz,610.7,462.6,767840,Inquerito agricola
+PRO-00918,2018/2019,2018,2019,Nampula,Rapale,Gergelim,343.3,257.3,240584,Direccao Provincial
+PRO-00919,2019/2020,2019,2020,Nampula,Nampula,Milho,1251.3,1058.3,2095227,SDAE
+PRO-00920,2019/2020,2019,2020,Nampula,Nampula,Mandioca,1698.7,1429.5,21939828,Inquerito agricola
+PRO-00921,2019/2020,2019,2020,Nampula,Nampula,Amendoim,1046.0,910.3,1207922,SDAE
+PRO-00922,2019/2020,2019,2020,Nampula,Nampula,Feijão,446.9,436.7,427597,SDAE
+PRO-00923,2019/2020,2019,2020,Nampula,Nampula,Arroz,127.6,118.2,326868,SDAE
+PRO-00924,2019/2020,2019,2020,Nampula,Nampula,Gergelim,924.4,865.0,686058,Relatorio local
+PRO-00925,2019/2020,2019,2020,Nampula,Nacala-Porto,Milho,2903.5,2411.0,4680347,Inquerito agricola
+PRO-00926,2019/2020,2019,2020,Nampula,Nacala-Porto,Mandioca,785.8,716.1,6753892,SDAE
+PRO-00927,2019/2020,2019,2020,Nampula,Nacala-Porto,Amendoim,798.7,708.0,971170,Direccao Provincial
+PRO-00928,2019/2020,2019,2020,Nampula,Nacala-Porto,Feijão,537.0,458.7,375779,Estimativa distrital
+PRO-00929,2019/2020,2019,2020,Nampula,Nacala-Porto,Arroz,495.0,399.7,862349,Relatorio local
+PRO-00930,2019/2020,2019,2020,Nampula,Nacala-Porto,Gergelim,826.2,731.1,522044,Direccao Provincial
+PRO-00931,2019/2020,2019,2020,Nampula,Nacala-a-Velha,Milho,1936.8,1585.4,2813904,Direccao Provincial
+PRO-00932,2019/2020,2019,2020,Nampula,Nacala-a-Velha,Mandioca,1171.5,1041.2,12647848,Relatorio local
+PRO-00933,2019/2020,2019,2020,Nampula,Nacala-a-Velha,Amendoim,214.3,207.1,293699,Inquerito agricola
+PRO-00934,2019/2020,2019,2020,Nampula,Nacala-a-Velha,Feijão,550.9,532.3,588994,Estimativa distrital
+PRO-00935,2019/2020,2019,2020,Nampula,Nacala-a-Velha,Arroz,459.2,432.2,933205,SDAE
+PRO-00936,2019/2020,2019,2020,Nampula,Nacala-a-Velha,Gergelim,796.3,703.4,537673,Inquerito agricola
+PRO-00937,2019/2020,2019,2020,Nampula,Monapo,Milho,2539.2,2081.8,3866397,Relatorio local
+PRO-00938,2019/2020,2019,2020,Nampula,Monapo,Mandioca,1705.2,1635.6,21774958,Estimativa distrital
+PRO-00939,2019/2020,2019,2020,Nampula,Monapo,Amendoim,1114.3,970.7,1061631,Relatorio local
+PRO-00940,2019/2020,2019,2020,Nampula,Monapo,Feijão,848.8,776.2,686734,Estimativa distrital
+PRO-00941,2019/2020,2019,2020,Nampula,Monapo,Arroz,55.6,46.8,73274,Direccao Provincial
+PRO-00942,2019/2020,2019,2020,Nampula,Monapo,Gergelim,480.1,441.9,490736,Inquerito agricola
+PRO-00943,2019/2020,2019,2020,Nampula,Meconta,Milho,2460.7,2098.7,4492394,Relatorio local
+PRO-00944,2019/2020,2019,2020,Nampula,Meconta,Mandioca,1574.3,1386.6,18273700,Relatorio local
+PRO-00945,2019/2020,2019,2020,Nampula,Meconta,Amendoim,572.7,460.9,633054,Inquerito agricola
+PRO-00946,2019/2020,2019,2020,Nampula,Meconta,Feijão,121.0,114.2,134308,Inquerito agricola
+PRO-00947,2019/2020,2019,2020,Nampula,Meconta,Arroz,584.6,464.8,1312557,Relatorio local
+PRO-00948,2019/2020,2019,2020,Nampula,Meconta,Gergelim,505.9,397.9,321848,Relatorio local
+PRO-00949,2019/2020,2019,2020,Nampula,Murrupula,Milho,1563.6,1450.6,2402300,Direccao Provincial
+PRO-00950,2019/2020,2019,2020,Nampula,Murrupula,Mandioca,899.5,724.4,6530736,Estimativa distrital
+PRO-00951,2019/2020,2019,2020,Nampula,Murrupula,Amendoim,294.9,237.3,252695,Estimativa distrital
+PRO-00952,2019/2020,2019,2020,Nampula,Murrupula,Feijão,359.3,322.8,189040,Relatorio local
+PRO-00953,2019/2020,2019,2020,Nampula,Murrupula,Arroz,128.0,109.7,264021,Inquerito agricola
+PRO-00954,2019/2020,2019,2020,Nampula,Murrupula,Gergelim,257.8,236.9,101356,Inquerito agricola
+PRO-00955,2019/2020,2019,2020,Nampula,Ribáuè,Milho,2015.0,1840.8,4447782,Relatorio local
+PRO-00956,2019/2020,2019,2020,Nampula,Ribáuè,Mandioca,665.2,585.3,8207291,SDAE
+PRO-00957,2019/2020,2019,2020,Nampula,Ribáuè,Amendoim,381.3,302.5,396233,Relatorio local
+PRO-00958,2019/2020,2019,2020,Nampula,Ribáuè,Feijão,841.6,670.5,580110,SDAE
+PRO-00959,2019/2020,2019,2020,Nampula,Ribáuè,Arroz,602.8,516.5,1111797,Direccao Provincial
+PRO-00960,2019/2020,2019,2020,Nampula,Ribáuè,Gergelim,577.4,466.9,438314,Estimativa distrital
+PRO-00961,2019/2020,2019,2020,Nampula,Malema,Milho,1866.4,1544.0,2934343,Inquerito agricola
+PRO-00962,2019/2020,2019,2020,Nampula,Malema,Mandioca,311.6,301.1,4196618,SDAE
+PRO-00963,2019/2020,2019,2020,Nampula,Malema,Amendoim,212.5,176.2,160227,Inquerito agricola
+PRO-00964,2019/2020,2019,2020,Nampula,Malema,Feijão,426.8,358.9,409296,Estimativa distrital
+PRO-00965,2019/2020,2019,2020,Nampula,Malema,Arroz,178.2,166.3,385346,SDAE
+PRO-00966,2019/2020,2019,2020,Nampula,Malema,Gergelim,114.8,101.4,89324,Relatorio local
+PRO-00967,2019/2020,2019,2020,Nampula,Mogovolas,Milho,1928.7,1778.5,3252830,Inquerito agricola
+PRO-00968,2019/2020,2019,2020,Nampula,Mogovolas,Mandioca,1476.3,1433.3,17903151,Inquerito agricola
+PRO-00969,2019/2020,2019,2020,Nampula,Mogovolas,Amendoim,658.4,552.8,495733,Relatorio local
+PRO-00970,2019/2020,2019,2020,Nampula,Mogovolas,Feijão,655.5,554.1,609984,Relatorio local
+PRO-00971,2019/2020,2019,2020,Nampula,Mogovolas,Arroz,440.0,362.0,875205,Inquerito agricola
+PRO-00972,2019/2020,2019,2020,Nampula,Mogovolas,Gergelim,555.0,481.0,358633,Estimativa distrital
+PRO-00973,2019/2020,2019,2020,Nampula,Angoche,Milho,1499.4,1427.7,3162424,Direccao Provincial
+PRO-00974,2019/2020,2019,2020,Nampula,Angoche,Mandioca,1029.8,824.6,10790436,Estimativa distrital
+PRO-00975,2019/2020,2019,2020,Nampula,Angoche,Amendoim,1278.3,1036.9,1167487,Estimativa distrital
+PRO-00976,2019/2020,2019,2020,Nampula,Angoche,Feijão,927.3,868.6,1070580,Relatorio local
+PRO-00977,2019/2020,2019,2020,Nampula,Angoche,Arroz,436.2,360.6,741618,Inquerito agricola
+PRO-00978,2019/2020,2019,2020,Nampula,Angoche,Gergelim,915.0,885.0,740541,Direccao Provincial
+PRO-00979,2019/2020,2019,2020,Nampula,Moma,Milho,1860.5,1572.5,2870293,SDAE
+PRO-00980,2019/2020,2019,2020,Nampula,Moma,Mandioca,817.2,744.3,6819193,Relatorio local
+PRO-00981,2019/2020,2019,2020,Nampula,Moma,Amendoim,629.4,589.5,832571,SDAE
+PRO-00982,2019/2020,2019,2020,Nampula,Moma,Feijão,647.4,573.0,605999,Direccao Provincial
+PRO-00983,2019/2020,2019,2020,Nampula,Moma,Arroz,57.4,53.1,91945,Estimativa distrital
+PRO-00984,2019/2020,2019,2020,Nampula,Moma,Gergelim,642.9,578.3,485656,SDAE
+PRO-00985,2019/2020,2019,2020,Nampula,Eráti,Milho,1144.7,935.6,1885584,Relatorio local
+PRO-00986,2019/2020,2019,2020,Nampula,Eráti,Mandioca,738.3,577.9,7618399,SDAE
+PRO-00987,2019/2020,2019,2020,Nampula,Eráti,Amendoim,941.5,907.6,965286,Estimativa distrital
+PRO-00988,2019/2020,2019,2020,Nampula,Eráti,Feijão,324.5,273.8,248746,Estimativa distrital
+PRO-00989,2019/2020,2019,2020,Nampula,Eráti,Arroz,268.5,226.7,535385,Estimativa distrital
+PRO-00990,2019/2020,2019,2020,Nampula,Eráti,Gergelim,707.3,635.9,534874,Estimativa distrital
+PRO-00991,2019/2020,2019,2020,Nampula,Memba,Milho,925.8,808.8,1432624,Direccao Provincial
+PRO-00992,2019/2020,2019,2020,Nampula,Memba,Mandioca,298.1,273.1,3419538,Relatorio local
+PRO-00993,2019/2020,2019,2020,Nampula,Memba,Amendoim,717.8,666.3,893871,Inquerito agricola
+PRO-00994,2019/2020,2019,2020,Nampula,Memba,Feijão,232.5,209.5,200890,SDAE
+PRO-00995,2019/2020,2019,2020,Nampula,Memba,Arroz,174.9,155.7,306972,Relatorio local
+PRO-00996,2019/2020,2019,2020,Nampula,Memba,Gergelim,862.7,787.3,549378,Inquerito agricola
+PRO-00997,2019/2020,2019,2020,Nampula,Mossuril,Milho,479.1,379.2,644172,SDAE
+PRO-00998,2019/2020,2019,2020,Nampula,Mossuril,Mandioca,1379.9,1221.9,16189477,Inquerito agricola
+PRO-00999,2019/2020,2019,2020,Nampula,Mossuril,Amendoim,785.3,696.5,858952,Estimativa distrital
+PRO-01000,2019/2020,2019,2020,Nampula,Mossuril,Feijão,330.2,264.3,338143,SDAE
+PRO-01001,2019/2020,2019,2020,Nampula,Mossuril,Arroz,206.8,172.4,400602,Direccao Provincial
+PRO-01002,2019/2020,2019,2020,Nampula,Mossuril,Gergelim,498.7,435.2,416318,Relatorio local
+PRO-01003,2019/2020,2019,2020,Nampula,Ilha de Moçambique,Milho,984.7,809.0,1048451,Inquerito agricola
+PRO-01004,2019/2020,2019,2020,Nampula,Ilha de Moçambique,Mandioca,1573.4,1462.3,15158915,SDAE
+PRO-01005,2019/2020,2019,2020,Nampula,Ilha de Moçambique,Amendoim,740.9,661.4,932692,SDAE
+PRO-01006,2019/2020,2019,2020,Nampula,Ilha de Moçambique,Feijão,729.5,636.6,526871,Direccao Provincial
+PRO-01007,2019/2020,2019,2020,Nampula,Ilha de Moçambique,Arroz,74.5,66.5,126992,Relatorio local
+PRO-01008,2019/2020,2019,2020,Nampula,Ilha de Moçambique,Gergelim,182.5,143.3,116505,SDAE
+PRO-01009,2019/2020,2019,2020,Nampula,Lalaua,Milho,1052.4,967.1,1830715,Direccao Provincial
+PRO-01010,2019/2020,2019,2020,Nampula,Lalaua,Mandioca,1489.3,1433.0,16851596,SDAE
+PRO-01011,2019/2020,2019,2020,Nampula,Lalaua,Amendoim,910.1,742.1,1005593,Estimativa distrital
+PRO-01012,2019/2020,2019,2020,Nampula,Lalaua,Feijão,510.5,428.7,471444,Estimativa distrital
+PRO-01013,2019/2020,2019,2020,Nampula,Lalaua,Arroz,622.7,498.1,1215031,Estimativa distrital
+PRO-01014,2019/2020,2019,2020,Nampula,Lalaua,Gergelim,588.6,505.4,503761,Inquerito agricola
+PRO-01015,2019/2020,2019,2020,Nampula,Rapale,Milho,1256.1,1081.2,1988372,Estimativa distrital
+PRO-01016,2019/2020,2019,2020,Nampula,Rapale,Mandioca,1575.8,1327.8,16788255,Direccao Provincial
+PRO-01017,2019/2020,2019,2020,Nampula,Rapale,Amendoim,703.9,626.6,807106,Inquerito agricola
+PRO-01018,2019/2020,2019,2020,Nampula,Rapale,Feijão,969.7,775.6,833542,Estimativa distrital
+PRO-01019,2019/2020,2019,2020,Nampula,Rapale,Arroz,556.6,451.6,960788,SDAE
+PRO-01020,2019/2020,2019,2020,Nampula,Rapale,Gergelim,141.6,114.5,82252,Estimativa distrital
+PRO-01021,2020/2021,2020,2021,Nampula,Nampula,Milho,2333.3,2152.7,3231062,Estimativa distrital
+PRO-01022,2020/2021,2020,2021,Nampula,Nampula,Mandioca,1242.0,1032.9,12688540,SDAE
+PRO-01023,2020/2021,2020,2021,Nampula,Nampula,Amendoim,1231.4,1102.4,1176749,SDAE
+PRO-01024,2020/2021,2020,2021,Nampula,Nampula,Feijão,541.4,441.5,310930,Relatorio local
+PRO-01025,2020/2021,2020,2021,Nampula,Nampula,Arroz,770.8,691.9,1829963,Direccao Provincial
+PRO-01026,2020/2021,2020,2021,Nampula,Nampula,Gergelim,581.0,506.5,194485,SDAE
+PRO-01027,2020/2021,2020,2021,Nampula,Nacala-Porto,Milho,797.5,741.7,1122901,Inquerito agricola
+PRO-01028,2020/2021,2020,2021,Nampula,Nacala-Porto,Mandioca,1032.7,946.0,9612522,Inquerito agricola
+PRO-01029,2020/2021,2020,2021,Nampula,Nacala-Porto,Amendoim,385.4,372.6,376437,Relatorio local
+PRO-01030,2020/2021,2020,2021,Nampula,Nacala-Porto,Feijão,837.1,802.0,696345,Relatorio local
+PRO-01031,2020/2021,2020,2021,Nampula,Nacala-Porto,Arroz,298.8,286.2,817680,Estimativa distrital
+PRO-01032,2020/2021,2020,2021,Nampula,Nacala-Porto,Gergelim,215.5,179.2,138663,Estimativa distrital
+PRO-01033,2020/2021,2020,2021,Nampula,Nacala-a-Velha,Milho,2077.2,1935.9,3287379,Direccao Provincial
+PRO-01034,2020/2021,2020,2021,Nampula,Nacala-a-Velha,Mandioca,786.5,699.2,9031611,Relatorio local
+PRO-01035,2020/2021,2020,2021,Nampula,Nacala-a-Velha,Amendoim,989.8,807.2,844160,Direccao Provincial
+PRO-01036,2020/2021,2020,2021,Nampula,Nacala-a-Velha,Feijão,505.0,491.4,331385,SDAE
+PRO-01037,2020/2021,2020,2021,Nampula,Nacala-a-Velha,Arroz,324.4,255.9,567672,Estimativa distrital
+PRO-01038,2020/2021,2020,2021,Nampula,Nacala-a-Velha,Gergelim,420.1,395.6,270906,Direccao Provincial
+PRO-01039,2020/2021,2020,2021,Nampula,Monapo,Milho,1808.7,1549.0,2648847,Relatorio local
+PRO-01040,2020/2021,2020,2021,Nampula,MONAPO,Mandioca,1432.5,1381.5,16192555,Relatorio local
+PRO-01041,2020/2021,2020,2021,Nampula,Monapo,Amendoim,1293.6,1121.5,988484,Direccao Provincial
+PRO-01042,2020/2021,2020,2021,Nampula,Monapo,Feijão,584.7,568.9,525532,SDAE
+PRO-01043,2020/2021,2020,2021,Nampula,Monapo,Arroz,703.9,655.5,1581133,Inquerito agricola
+PRO-01044,2020/2021,2020,2021,Nampula,Monapo,Gergelim,431.4,412.4,256580,SDAE
+PRO-01045,2020/2021,2020,2021,Nampula,Meconta,Milho,2217.4,1750.2,2987497,Estimativa distrital
+PRO-01046,2020/2021,2020,2021,Nampula,Meconta,Mandioca,1505.4,1245.3,15110370,SDAE
+PRO-01047,2020/2021,2020,2021,Nampula,Meconta,Amendoim,662.0,641.5,623373,Estimativa distrital
+PRO-01048,2020/2021,2020,2021,Nampula,Meconta,Feijão,827.2,806.7,693753,Relatorio local
+PRO-01049,2020/2021,2020,2021,Nampula,Meconta,Arroz,498.4,449.4,1297929,Direccao Provincial
+PRO-01050,2020/2021,2020,2021,Nampula,Meconta ,Gergelim,950.0,930.5,577955,Estimativa distrital
+PRO-01051,2020/2021,2020,2021,Nampula,Murrupula,Milho,1677.9,1413.6,2364019,Relatorio local
+PRO-01052,2020/2021,2020,2021,Nampula,Murrupula,Mandioca,341.3,309.4,3827974,Estimativa distrital
+PRO-01053,2020/2021,2020,2021,Nampula,Murrupula,Amendoim,201.9,177.6,102895,Estimativa distrital
+PRO-01054,2020/2021,2020,2021,Nampula,Murrupula,Feijão,379.3,320.5,208988,Relatorio local
+PRO-01055,2020/2021,2020,2021,Nampula,Murrupula,Arroz,442.1,354.5,921071,Estimativa distrital
+PRO-01056,2020/2021,2020,2021,Nampula,Murrupula,Gergelim,361.4,310.1,116649,SDAE
+PRO-01057,2020/2021,2020,2021,Nampula,Ribáuè,Milho,1881.5,1827.3,3263032,SDAE
+PRO-01058,2020/2021,2020,2021,Nampula,Ribáuè,Mandioca,554.2,455.7,5413347,Relatorio local
+PRO-01059,2020/2021,2020,2021,Nampula,Ribáuè,Amendoim,117.2,98.9,76307,Direccao Provincial
+PRO-01060,2020/2021,2020,2021,Nampula,Ribáuè,Feijão,569.1,487.8,378750,Inquerito agricola
+PRO-01061,2020/2021,2020,2021,Nampula,Ribáuè,Arroz,370.7,321.0,700092,Relatorio local
+PRO-01062,2020/2021,2020,2021,Nampula,Ribáuè,Gergelim,263.8,216.2,108250,Relatorio local
+PRO-01063,2020/2021,2020,2021,Nampula,Malema,Milho,1104.5,981.5,1687473,Estimativa distrital
+PRO-01064,2020/2021,2020,2021,Nampula,Malema,Mandioca,438.7,349.2,4247918,Estimativa distrital
+PRO-01065,2020/2021,2020,2021,Nampula,Malema,Amendoim,355.0,337.8,384838,SDAE
+PRO-01066,2020/2021,2020,2021,Nampula,Malema,Feijão,415.0,331.0,248960,SDAE
+PRO-01067,2020/2021,2020,2021,Nampula,Malema,Arroz,211.5,166.7,571385,Estimativa distrital
+PRO-01068,2020/2021,2020,2021,Nampula,Malema,Gergelim,411.1,358.4,185712,Relatorio local
+PRO-01069,2020/2021,2020,2021,Nampula,Mogovolas,Milho,718.1,631.4,1000554,Estimativa distrital
+PRO-01070,2020/2021,2020,2021,Nampula,Mogovolas,Mandioca,1180.5,1092.8,12926365,Direccao Provincial
+PRO-01071,2020/2021,2020,2021,Nampula,Mogovolas,Amendoim,810.0,678.9,568694,Relatorio local
+PRO-01072,2020/2021,2020,2021,Nampula,Mogovolas,Feijão,251.4,203.9,170278,Relatorio local
+PRO-01073,2020/2021,2020,2021,Nampula,Mogovolas,Arroz,156.2,122.5,339070,Estimativa distrital
+PRO-01074,2020/2021,2020,2021,Nampula,Mogovolas,Gergelim,593.2,489.3,231997,SDAE
+PRO-01075,2020/2021,2020,2021,Nampula,Angoche,Milho,762.6,607.4,1405748,Relatorio local
+PRO-01076,2020/2021,2020,2021,Nampula,Angoche,Mandioca,1070.1,1045.9,13052628,SDAE
+PRO-01077,2020/2021,2020,2021,Nampula,Angoche,Amendoim,962.2,808.6,999685,Relatorio local
+PRO-01078,2020/2021,2020,2021,Nampula,Angoche,Feijão,167.8,160.4,131722,Relatorio local
+PRO-01079,2020/2021,2020,2021,Nampula,Angoche,Arroz,426.0,379.5,1008557,Estimativa distrital
+PRO-01080,2020/2021,2020,2021,Nampula,Angoche,Gergelim,574.7,521.1,443027,Direccao Provincial
+PRO-01081,2020/2021,2020,2021,Nampula,Moma,Milho,420.4,369.2,799308,Direccao Provincial
+PRO-01082,2020/2021,2020,2021,Nampula,Moma,Mandioca,1329.7,1037.2,11803046,Inquerito agricola
+PRO-01083,2020/2021,2020,2021,Nampula,Moma,Amendoim,250.2,240.0,243919,Estimativa distrital
+PRO-01084,2020/2021,2020,2021,Nampula,Moma,Feijão,856.1,731.8,764632,Estimativa distrital
+PRO-01085,2020/2021,2020,2021,Nampula,Moma,Arroz,362.8,330.3,823112,Direccao Provincial
+PRO-01086,2020/2021,2020,2021,Nampula,Moma,Gergelim,907.1,744.0,824383,Inquerito agricola
+PRO-01087,2020/2021,2020,2021,Nampula,Eráti,Milho,2250.0,2016.5,1979099,SDAE
+PRO-01088,2020/2021,2020,2021,Nampula,Eráti,Mandioca,737.3,596.5,3847467,Direccao Provincial
+PRO-01089,2020/2021,2020,2021,Nampula,Eráti,Amendoim,392.7,372.7,199331,Direccao Provincial
+PRO-01090,2020/2021,2020,2021,Nampula,Eráti,Feijão,805.9,769.1,416694,Relatorio local
+PRO-01091,2020/2021,2020,2021,Nampula,Eráti,Arroz,636.1,587.5,1061507,Direccao Provincial
+PRO-01092,2020/2021,2020,2021,Nampula,Eráti,Gergelim,361.7,349.4,112573,Estimativa distrital
+PRO-01093,2020/2021,2020,2021,Nampula,Memba,Milho,1579.4,1458.6,3203717,SDAE
+PRO-01094,2020/2021,2020,2021,Nampula,Memba,Mandioca,369.0,355.8,5460959,Inquerito agricola
+PRO-01095,2020/2021,2020,2021,Nampula,Memba,Amendoim,487.6,411.0,435237,Estimativa distrital
+PRO-01096,2020/2021,2020,2021,Nampula,Memba,Feijão,863.7,760.1,783894,Direccao Provincial
+PRO-01097,2020/2021,2020,2021,Nampula,Memba,Arroz,384.7,364.9,828632,Direccao Provincial
+PRO-01098,2020/2021,2020,2021,Nampula,Memba,Gergelim,860.3,760.4,462998,Inquerito agricola
+PRO-01099,2020/2021,2020,2021,Nampula,Mossuril,Milho,1443.1,1372.7,2967234,Estimativa distrital
+PRO-01100,2020/2021,2020,2021,Nampula,Mossuril,Mandioca,854.2,678.8,8753444,Estimativa distrital
+PRO-01101,2020/2021,2020,2021,Nampula,Mossuril,Amendoim,148.7,144.8,151113,Direccao Provincial
+PRO-01102,2020/2021,2020,2021,Nampula,Mossuril,Feijão,779.5,745.6,802536,Estimativa distrital
+PRO-01103,2020/2021,2020,2021,Nampula,Mossuril,Arroz,305.1,273.7,714548,Direccao Provincial
+PRO-01104,2020/2021,2020,2021,Nampula,Mossuril,Gergelim,120.5,108.2,81420,Relatorio local
+PRO-01105,2020/2021,2020,2021,Nampula,Ilha de Moçambique,Milho,1709.9,1346.5,3002678,Inquerito agricola
+PRO-01106,2020/2021,2020,2021,Nampula,Ilha de Moçambique,Mandioca,784.3,752.4,9707413,Inquerito agricola
+PRO-01107,2020/2021,2020,2021,Nampula,Ilha de Moçambique,Amendoim,506.5,433.4,477458,Inquerito agricola
+PRO-01108,2020/2021,2020,2021,Nampula,Ilha de Moçambique,Feijão,669.9,534.7,584170,SDAE
+PRO-01109,2020/2021,2020,2021,Nampula,Ilha de Moçambique,Arroz,434.1,360.7,946148,SDAE
+PRO-01110,2020/2021,2020,2021,Nampula,Ilha de Moçambique,Gergelim,763.5,639.1,632332,Inquerito agricola
+PRO-01111,2020/2021,2020,2021,Nampula,Lalaua,Milho,900.2,874.6,1041656,Direccao Provincial
+PRO-01112,2020/2021,2020,2021,Nampula,Lalaua,Mandioca,717.2,582.9,6640591,Relatorio local
+PRO-01113,2020/2021,2020,2021,Nampula,Lalaua,Amendoim,534.4,436.7,486493,Direccao Provincial
+PRO-01114,2020/2021,2020,2021,Nampula,Lalaua,Feijão,204.2,195.6,135787,Estimativa distrital
+PRO-01115,2020/2021,2020,2021,Nampula,Lalaua,Arroz,229.9,213.5,535470,Inquerito agricola
+PRO-01116,2020/2021,2020,2021,Nampula,Lalaua,Gergelim,354.3,344.0,197119,Estimativa distrital
+PRO-01117,2020/2021,2020,2021,Nampula,Rapale,Milho,480.5,411.1,726805,SDAE
+PRO-01118,2020/2021,2020,2021,Nampula,Rapale,Mandioca,1693.2,1469.2,14071821,Relatorio local
+PRO-01119,2020/2021,2020,2021,Nampula,Rapale,Amendoim,859.4,719.4,554724,Direccao Provincial
+PRO-01120,2020/2021,2020,2021,Nampula,Rapale,Feijão,405.0,343.3,253197,Relatorio local
+PRO-01121,2020/2021,2020,2021,Nampula,Rapale,Arroz,496.1,395.4,1134908,Relatorio local
+PRO-01122,2020/2021,2020,2021,Nampula,Rapale,Gergelim,140.4,122.7,51465,Estimativa distrital
+PRO-01123,2021/2022,2021,2022,Nampula,Nampula,Milho,1751.5,1581.8,3217747,Direccao Provincial
+PRO-01124,2021/2022,2021,2022,Nampula,Nampula,Mandioca,1855.0,1657.9,21345108,Relatorio local
+PRO-01125,2021/2022,2021,2022,Nampula,Nampula,Amendoim,476.5,453.7,406941,SDAE
+PRO-01126,2021/2022,2021,2022,Nampula,Nampula,Feijão,791.7,732.5,579488,Relatorio local
+PRO-01127,2021/2022,2021,2022,Nampula,Nampula,Arroz,391.6,312.0,730449,Relatorio local
+PRO-01128,2021/2022,2021,2022,Nampula,Nampula,Gergelim,389.0,335.3,154161,Estimativa distrital
+PRO-01129,2021/2022,2021,2022,Nampula,Nacala-Porto,Milho,2297.0,2113.1,3860319,SDAE
+PRO-01130,2021/2022,2021,2022,Nampula,Nacala-Porto,Mandioca,496.1,437.1,4494227,Inquerito agricola
+PRO-01131,2021/2022,2021,2022,Nampula,Nacala-Porto,Amendoim,731.9,657.1,703680,Estimativa distrital
+PRO-01132,2021/2022,2021,2022,Nampula,Nacala-Porto,Feijão,368.8,343.9,173273,SDAE
+PRO-01133,2021/2022,2021,2022,Nampula,Nacala-Porto,Arroz,717.6,559.9,1248957,Direccao Provincial
+PRO-01134,2021/2022,2021,2022,Nampula,Nacala-Porto,Gergelim,788.0,703.9,378059,SDAE
+PRO-01135,2021/2022,2021,2022,Nampula,Nacala-a-Velha,Milho,683.3,618.0,1089936,SDAE
+PRO-01136,2021/2022,2021,2022,Nampula,Nacala-a-Velha,Mandioca,1328.8,1294.7,15862321,Relatorio local
+PRO-01137,2021/2022,2021,2022,Nampula,Nacala-a-Velha,Amendoim,861.6,709.3,777941,Direccao Provincial
+PRO-01138,2021/2022,2021,2022,Nampula,Nacala-a-Velha,Feijão,972.5,793.7,465389,Estimativa distrital
+PRO-01139,2021/2022,2021,2022,Nampula,Nacala-a-Velha,Arroz,349.3,325.0,957741,SDAE
+PRO-01140,2021/2022,2021,2022,Nampula,Nacala-a-Velha,Gergelim,409.1,339.4,195567,SDAE
+PRO-01141,2021/2022,2021,2022,Nampula,Monapo,Milho,1634.6,1479.0,2929768,Estimativa distrital
+PRO-01142,2021/2022,2021,2022,Nampula,Monapo,Mandioca,1671.7,1505.1,21618706,Relatorio local
+PRO-01143,2021/2022,2021,2022,Nampula,Monapo,Amendoim,721.1,636.0,616259,Direccao Provincial
+PRO-01144,2021/2022,2021,2022,Nampula,Monapo,Feijão,769.0,684.4,604381,SDAE
+PRO-01145,2021/2022,2021,2022,Nampula,Monapo,Arroz,253.9,220.6,609236,Estimativa distrital
+PRO-01146,2021/2022,2021,2022,Nampula,Monapo,Gergelim,392.2,327.9,281194,Relatorio local
+PRO-01147,2021/2022,2021,2022,Nampula,Meconta,Milho,1067.4,834.1,1346546,SDAE
+PRO-01148,2021/2022,2021,2022,Nampula,Meconta,Mandioca,1461.5,1204.6,16013960,Inquerito agricola
+PRO-01149,2021/2022,2021,2022,Nampula,Meconta,Amendoim,1156.4,989.8,830970,Estimativa distrital
+PRO-01150,2021/2022,2021,2022,Nampula,Meconta,Feijão,733.2,614.7,527650,Estimativa distrital
+PRO-01151,2021/2022,2021,2022,Nampula,Meconta,Arroz,423.9,408.8,1258176,Inquerito agricola
+PRO-01152,2021/2022,2021,2022,Nampula,Meconta,Gergelim,578.0,501.6,173043,Direccao Provincial
+PRO-01153,2021/2022,2021,2022,Nampula,Murrupula,Milho,651.6,578.7,981080,Relatorio local
+PRO-01154,2021/2022,2021,2022,Nampula,Murrupula,Mandioca,366.3,319.7,3670079,Inquerito agricola
+PRO-01155,2021/2022,2021,2022,Nampula,Murrupula,Amendoim,402.9,341.9,288396,Estimativa distrital
+PRO-01156,2021/2022,2021,2022,Nampula,Murrupula,Feijão,429.0,407.6,303057,SDAE
+PRO-01157,2021/2022,2021,2022,Nampula,Murrupula,Arroz,624.0,516.7,1551337,Inquerito agricola
+PRO-01158,2021/2022,2021,2022,Nampula,Murrupula,Gergelim,460.1,420.5,237765,Direccao Provincial
+PRO-01159,2021/2022,2021,2022,Nampula,Ribáuè,Milho,2498.3,2041.2,2642237,Relatorio local
+PRO-01160,2021/2022,2021,2022,Nampula,Ribáuè,Mandioca,1536.4,1371.1,11225804,Direccao Provincial
+PRO-01161,2021/2022,2021,2022,Nampula,Ribáuè,Amendoim,233.6,200.6,121774,Relatorio local
+PRO-01162,2021/2022,2021,2022,Nampula,Ribáuè,Feijão,168.9,156.4,132719,Estimativa distrital
+PRO-01163,2021/2022,2021,2022,Nampula,Ribáuè,Arroz,135.3,117.9,286799,Relatorio local
+PRO-01164,2021/2022,2021,2022,Nampula,Ribáuè,Gergelim,265.5,241.7,138938,Estimativa distrital
+PRO-01165,2021/2022,2021,2022,Nampula,Malema,Milho,1810.3,1478.2,2666810,Relatorio local
+PRO-01166,2021/2022,2021,2022,Nampula,Malema,Mandioca,989.7,855.5,9215190,Direccao Provincial
+PRO-01167,2021/2022,2021,2022,Nampula,Malema,Amendoim,222.7,175.2,123784,Estimativa distrital
+PRO-01168,2021/2022,2021,2022,Nampula,Malema,Feijão,865.0,803.8,712425,Direccao Provincial
+PRO-01169,2021/2022,2021,2022,Nampula,Malema,Arroz,427.2,362.7,948793,Relatorio local
+PRO-01170,2021/2022,2021,2022,Nampula,Malema,Gergelim,656.9,520.5,247539,Estimativa distrital
+PRO-01171,2021/2022,2021,2022,Nampula,Mogovolas,Milho,1724.0,1351.2,2021020,Direccao Provincial
+PRO-01172,2021/2022,2021,2022,Nampula,Mogovolas,Mandioca,640.6,564.6,6807189,Inquerito agricola
+PRO-01173,2021/2022,2021,2022,Nampula,Mogovolas,Amendoim,362.0,348.0,381635,SDAE
+PRO-01174,2021/2022,2021,2022,Nampula,Mogovolas,Feijão,694.7,599.8,566058,Relatorio local
+PRO-01175,2021/2022,2021,2022,Nampula,Mogovolas,Arroz,413.5,346.4,873566,SDAE
+PRO-01176,2021/2022,2021,2022,Nampula,Mogovolas,Gergelim,834.8,678.7,541912,Direccao Provincial
+PRO-01177,2021/2022,2021,2022,Nampula,Angoche,Milho,1228.2,1040.0,2614721,SDAE
+PRO-01178,2021/2022,2021,2022,Nampula,Angoche,Mandioca,667.0,596.9,9362204,Relatorio local
+PRO-01179,2021/2022,2021,2022,Nampula,Angoche,Amendoim,759.4,618.2,867991,Relatorio local
+PRO-01180,2021/2022,2021,2022,Nampula,Angoche,Feijão,95.0,80.8,100855,Direccao Provincial
+PRO-01181,2021/2022,2021,2022,Nampula,Angoche,Arroz,213.9,205.2,443358,Direccao Provincial
+PRO-01182,2021/2022,2021,2022,Nampula,Angoche,Gergelim,727.8,709.1,529250,Relatorio local
+PRO-01183,2021/2022,2021,2022,Nampula,Moma,Milho,675.2,535.3,1179724,Relatorio local
+PRO-01184,2021/2022,2021,2022,Nampula,Moma,Mandioca,954.2,766.2,9583301,SDAE
+PRO-01185,2021/2022,2021,2022,Nampula,Moma,Amendoim,300.3,237.5,201013,Estimativa distrital
+PRO-01186,2021/2022,2021,2022,Nampula,Moma,Feijão,673.8,626.2,425154,Inquerito agricola
+PRO-01187,2021/2022,2021,2022,Nampula,Moma,Arroz,456.3,441.9,893172,Inquerito agricola
+PRO-01188,2021/2022,2021,2022,Nampula,Moma,Gergelim,793.7,770.3,619612,SDAE
+PRO-01189,2021/2022,2021,2022,Nampula,Eráti,Milho,1878.4,1536.3,2589692,Estimativa distrital
+PRO-01190,2021/2022,2021,2022,Nampula,Eráti,Mandioca,1155.7,925.7,10772778,SDAE
+PRO-01191,2021/2022,2021,2022,Nampula,Eráti,Amendoim,964.6,828.6,778561,Direccao Provincial
+PRO-01192,2021/2022,2021,2022,Nampula,Eráti,Feijão,738.3,584.0,324112,Relatorio local
+PRO-01193,2021/2022,2021,2022,Nampula,Eráti,Arroz,560.8,522.1,1119901,Estimativa distrital
+PRO-01194,2021/2022,2021,2022,Nampula,Eráti,Gergelim,357.9,323.4,147125,Estimativa distrital
+PRO-01195,2021/2022,2021,2022,Nampula,Memba,Milho,1319.7,1047.2,2101216,Direccao Provincial
+PRO-01196,2021/2022,2021,2022,Nampula,Memba,Mandioca,1174.5,1114.0,14845530,SDAE
+PRO-01197,2021/2022,2021,2022,Nampula,Memba,Amendoim,276.3,239.8,304792,Relatorio local
+PRO-01198,2021/2022,2021,2022,Nampula,Memba,Feijão,671.7,619.1,314232,Inquerito agricola
+PRO-01199,2021/2022,2021,2022,Nampula,Memba,Arroz,615.0,559.2,1717327,Relatorio local
+PRO-01200,2021/2022,2021,2022,Nampula,Memba,Gergelim,845.7,798.9,447733,Inquerito agricola
+PRO-01201,2021/2022,2021,2022,Nampula,Mossuril,Milho,841.1,776.4,1436903,Direccao Provincial
+PRO-01202,2021/2022,2021,2022,Nampula,Mossuril,Mandioca,716.9,675.3,9948450,Estimativa distrital
+PRO-01203,2021/2022,2021,2022,Nampula,Mossuril,Amendoim,174.0,165.1,169165,Direccao Provincial
+PRO-01204,2021/2022,2021,2022,Nampula,Mossuril,Feijão,591.1,566.2,536415,Estimativa distrital
+PRO-01205,2021/2022,2021,2022,Nampula,Mossuril,Arroz,696.9,659.3,1787324,Relatorio local
+PRO-01206,2021/2022,2021,2022,Nampula,Mossuril,Gergelim,590.7,499.5,311734,SDAE
+PRO-01207,2021/2022,2021,2022,Nampula,Ilha de Moçambique,Milho,1139.4,1013.4,1743789,Relatorio local
+PRO-01208,2021/2022,2021,2022,Nampula,Ilha de Moçambique,Mandioca,1255.4,1007.3,14201743,SDAE
+PRO-01209,2021/2022,2021,2022,Nampula,Ilha de Moçambique,Amendoim,1045.0,966.4,1355375,Direccao Provincial
+PRO-01210,2021/2022,2021,2022,Nampula,Ilha de Moçambique,Feijão,865.7,756.2,688873,Relatorio local
+PRO-01211,2021/2022,2021,2022,Nampula,Ilha de Moçambique,Arroz,645.6,547.7,1407026,Direccao Provincial
+PRO-01212,2021/2022,2021,2022,Nampula,Ilha de Moçambique,Gergelim,879.0,761.6,494138,Inquerito agricola
+PRO-01213,2021/2022,2021,2022,Nampula,Lalaua,Milho,2013.6,1845.4,3890319,Direccao Provincial
+PRO-01214,2021/2022,2021,2022,Nampula,Lalaua,Mandioca,805.4,734.6,8233487,Estimativa distrital
+PRO-01215,2021/2022,2021,2022,Nampula,Lalaua,Amendoim,761.3,628.1,646770,Relatorio local
+PRO-01216,2021/2022,2021,2022,Nampula,Lalaua,Feijão,527.9,469.8,387678,SDAE
+PRO-01217,2021/2022,2021,2022,Nampula,Lalaua,Arroz,419.1,396.7,928402,Relatorio local
+PRO-01218,2021/2022,2021,2022,Nampula,Lalaua,Gergelim,468.5,434.9,186542,Estimativa distrital
+PRO-01219,2021/2022,2021,2022,Nampula,Rapale,Milho,550.4,461.3,962796,Relatorio local
+PRO-01220,2021/2022,2021,2022,Nampula,Rapale,Mandioca,473.8,383.2,4809224,Relatorio local
+PRO-01221,2021/2022,2021,2022,Nampula,Rapale,Amendoim,690.0,550.6,716706,SDAE
+PRO-01222,2021/2022,2021,2022,Nampula,Rapale,Feijão,403.2,318.0,249290,SDAE
+PRO-01223,2021/2022,2021,2022,Nampula,Rapale,Arroz,320.9,303.8,776749,SDAE
+PRO-01224,2021/2022,2021,2022,Nampula,Rapale,Gergelim,778.2,672.3,445395,Estimativa distrital
+PRO-01225,2022/2023,2022,2023,Nampula,Nampula,Milho,2070.8,1938.1,4117883,Estimativa distrital
+PRO-01226,2022/2023,2022,2023,Nampula,Nampula,Mandioca,1090.9,935.7,9808258,Estimativa distrital
+PRO-01227,2022/2023,2022,2023,Nampula,Nampula,Amendoim,1133.3,1054.2,1364011,SDAE
+PRO-01228,2022/2023,2022,2023,Nampula,Nampula,Feijão,598.6,485.5,452007,SDAE
+PRO-01229,2022/2023,2022,2023,Nampula,Nampula,Arroz,651.0,590.6,1571612,Relatorio local
+PRO-01230,2022/2023,2022,2023,Nampula,Nampula,Gergelim,667.3,590.5,518840,SDAE
+PRO-01231,2022/2023,2022,2023,Nampula,Nacala-Porto,Milho,1088.6,1029.1,1661060,Estimativa distrital
+PRO-01232,2022/2023,2022,2023,Nampula,Nacala-Porto,Mandioca,1967.3,1908.2,22794712,Relatorio local
+PRO-01233,2022/2023,2022,2023,Nampula,Nacala-Porto,Amendoim,218.9,196.9,215500,SDAE
+PRO-01234,2022/2023,2022,2023,Nampula,Nacala-Porto,Feijão,763.5,660.5,732466,Inquerito agricola
+PRO-01235,2022/2023,2022,2023,Nampula,Nacala-Porto,Arroz,436.9,398.7,717564,Direccao Provincial
+PRO-01236,2022/2023,2022,2023,Nampula,Nacala-Porto,Gergelim,207.0,176.9,167226,SDAE
+PRO-01237,2022/2023,2022,2023,Nampula,Nacala-a-Velha,Milho,1455.7,1399.0,2894702,SDAE
+PRO-01238,2022/2023,2022,2023,Nampula,Nacala-a-Velha,Mandioca,695.0,649.7,9834471,SDAE
+PRO-01239,2022/2023,2022,2023,Nampula,Nacala-a-Velha,Amendoim,595.9,539.6,604514,Inquerito agricola
+PRO-01240,2022/2023,2022,2023,Nampula,Nacala-a-Velha,Feijão,872.9,824.3,891630,Inquerito agricola
+PRO-01241,2022/2023,2022,2023,Nampula,Nacala-a-Velha,Arroz,692.2,571.6,1502086,Relatorio local
+PRO-01242,2022/2023,2022,2023,Nampula,Nacala-a-Velha,Gergelim,821.8,689.1,468696,Inquerito agricola
+PRO-01243,2022/2023,2022,2023,Nampula,Monapo,Milho,480.0,459.0,1043287,Inquerito agricola
+PRO-01244,2022/2023,2022,2023,Nampula,Monapo,Mandioca,1948.2,1823.6,26719806,Direccao Provincial
+PRO-01245,2022/2023,2022,2023,Nampula,Monapo,Amendoim,422.9,341.4,536239,Estimativa distrital
+PRO-01246,2022/2023,2022,2023,Nampula,Monapo,Feijão,645.4,518.1,469172,Inquerito agricola
+PRO-01247,2022/2023,2022,2023,Nampula,Monapo,Arroz,583.3,541.0,1086327,SDAE
+PRO-01248,2022/2023,2022,2023,Nampula,Monapo,Gergelim,621.8,525.5,417718,Relatorio local
+PRO-01249,2022/2023,2022,2023,Nampula,Mêconta,Milho,1985.1,1744.7,2977579,SDAE
+PRO-01250,2022/2023,2022,2023,Nampula,Meconta,Mandioca,1528.5,1226.0,18181209,Estimativa distrital
+PRO-01251,2022/2023,2022,2023,Nampula,Meconta,Amendoim,681.0,643.8,1005281,Inquerito agricola
+PRO-01252,2022/2023,2022,2023,Nampula,Meconta,Feijão,654.9,554.8,508092,Direccao Provincial
+PRO-01253,2022/2023,2022,2023,Nampula,Meconta,Arroz,435.5,350.3,998220,Relatorio local
+PRO-01254,2022/2023,2022,2023,Nampula,Meconta,Gergelim,824.7,679.0,503054,Estimativa distrital
+PRO-01255,2022/2023,2022,2023,Nampula,Murrupula,Milho,576.4,503.5,982864,Estimativa distrital
+PRO-01256,2022/2023,2022,2023,Nampula,Murrupula,Mandioca,1289.4,1098.5,12073253,Direccao Provincial
+PRO-01257,2022/2023,2022,2023,Nampula,Murrupula,Amendoim,117.7,97.7,112919,Estimativa distrital
+PRO-01258,2022/2023,2022,2023,Nampula,Murrupula,Feijão,479.0,454.9,389380,Inquerito agricola
+PRO-01259,2022/2023,2022,2023,Nampula,Murrupula,Arroz,268.5,245.0,491163,Direccao Provincial
+PRO-01260,2022/2023,2022,2023,Nampula,Murrupula,Gergelim,178.4,166.7,93887,Inquerito agricola
+PRO-01261,2022/2023,2022,2023,Nampula,Ribáuè,Milho,2039.3,1845.9,4365265,SDAE
+PRO-01262,2022/2023,2022,2023,Nampula,Ribáuè,Mandioca,1579.5,1486.2,17927741,Direccao Provincial
+PRO-01263,2022/2023,2022,2023,Nampula,Ribáuè,Amendoim,1042.4,966.6,1175480,Relatorio local
+PRO-01264,2022/2023,2022,2023,Nampula,Ribáuè,Feijão,809.8,700.8,627792,SDAE
+PRO-01265,2022/2023,2022,2023,Nampula,Ribáuè,Arroz,111.0,92.4,262070,Inquerito agricola
+PRO-01266,2022/2023,2022,2023,Nampula,Ribáuè,Gergelim,787.3,752.3,727205,Relatorio local
+PRO-01267,2022/2023,2022,2023,Nampula,Malema,Milho,2598.8,2430.3,4144654,SDAE
+PRO-01268,2022/2023,2022,2023,Nampula,Malema,Mandioca,1381.9,1122.3,9876762,SDAE
+PRO-01269,2022/2023,2022,2023,Nampula,Malema,Amendoim,867.7,693.0,774373,Relatorio local
+PRO-01270,2022/2023,2022,2023,Nampula,Malema ,Feijão,730.4,620.8,504126,SDAE
+PRO-01271,2022/2023,2022,2023,Nampula,Malema,Arroz,510.9,464.4,870474,Relatorio local
+PRO-01272,2022/2023,2022,2023,Nampula,Malema,Gergelim,760.0,670.8,459252,Inquerito agricola
+PRO-01273,2022/2023,2022,2023,Nampula,Mogovolas,Milho,2466.0,2148.9,3707008,Direccao Provincial
+PRO-01274,2022/2023,2022,2023,Nampula,Mogovolas,Mandioca,1487.0,1308.5,14585381,Inquerito agricola
+PRO-01275,2022/2023,2022,2023,Nampula,Mogovolas,Amendoim,185.0,159.5,237773,Inquerito agricola
+PRO-01276,2022/2023,2022,2023,Nampula,Mogovolas,Feijão,741.9,642.4,669667,Inquerito agricola
+PRO-01277,2022/2023,2022,2023,Nampula,Mogovolas,Arroz,150.5,118.0,204593,Relatorio local
+PRO-01278,2022/2023,2022,2023,Nampula,Mogovolas,Gergelim,664.1,554.8,522057,Direccao Provincial
+PRO-01279,2022/2023,2022,2023,Nampula,Angoche,Milho,471.6,404.6,755992,Relatorio local
+PRO-01280,2022/2023,2022,2023,Nampula,Angoche,Mandioca,626.3,496.6,5609731,Relatorio local
+PRO-01281,2022/2023,2022,2023,Nampula,Angoche,Amendoim,198.9,155.6,194079,SDAE
+PRO-01282,2022/2023,2022,2023,Nampula,Angoche,Feijão,665.9,546.6,677624,Direccao Provincial
+PRO-01283,2022/2023,2022,2023,Nampula,Angoche,Arroz,478.1,461.4,842363,Relatorio local
+PRO-01284,2022/2023,2022,2023,Nampula,Angoche,Gergelim,277.7,224.9,229859,Estimativa distrital
+PRO-01285,2022/2023,2022,2023,Nampula,Moma,Milho,665.1,527.7,1107620,Direccao Provincial
+PRO-01286,2022/2023,2022,2023,Nampula,Moma,Mandioca,427.2,341.7,4083763,Estimativa distrital
+PRO-01287,2022/2023,2022,2023,Nampula,Moma,Amendoim,997.9,936.5,960257,Direccao Provincial
+PRO-01288,2022/2023,2022,2023,Nampula,Moma,Feijão,562.4,542.6,458240,Inquerito agricola
+PRO-01289,2022/2023,2022,2023,Nampula,Moma,Arroz,315.8,269.0,807780,Direccao Provincial
+PRO-01290,2022/2023,2022,2023,Nampula,Moma,Gergelim,414.3,404.7,347917,Estimativa distrital
+PRO-01291,2022/2023,2022,2023,Nampula,Eráti,Milho,1621.8,1305.9,2974792,SDAE
+PRO-01292,2022/2023,2022,2023,Nampula,Eráti,Mandioca,492.0,396.5,4761056,SDAE
+PRO-01293,2022/2023,2022,2023,Nampula,Eráti,Amendoim,1036.3,857.3,1165783,Inquerito agricola
+PRO-01294,2022/2023,2022,2023,Nampula,Eráti,Feijão,904.7,872.0,921547,Inquerito agricola
+PRO-01295,2022/2023,2022,2023,Nampula,Eráti,Arroz,232.2,212.9,443786,Relatorio local
+PRO-01296,2022/2023,2022,2023,Nampula,Eráti,Gergelim,638.7,619.9,528907,Direccao Provincial
+PRO-01297,2022/2023,2022,2023,Nampula,Memba ,Milho,484.9,462.8,919966,Direccao Provincial
+PRO-01298,2022/2023,2022,2023,Nampula,Memba,Mandioca,1331.1,1134.6,12598089,Relatorio local
+PRO-01299,2022/2023,2022,2023,Nampula,Memba,Amendoim,680.2,665.9,902821,Direccao Provincial
+PRO-01300,2022/2023,2022,2023,Nampula,Memba,Feijão,323.8,308.1,268964,SDAE
+PRO-01301,2022/2023,2022,2023,Nampula,Memba,Arroz,666.2,525.4,1423011,Estimativa distrital
+PRO-01302,2022/2023,2022,2023,Nampula,Memba,Gergelim,548.4,506.0,350992,SDAE
+PRO-01303,2022/2023,2022,2023,Nampula,Mossuril,Milho,1424.3,1204.7,2149957,Relatorio local
+PRO-01304,2022/2023,2022,2023,Nampula,Mossuríl,Mandioca,1199.1,988.1,11825115,SDAE
+PRO-01305,2022/2023,2022,2023,Nampula,Mossuríl,Amendoim,125.2,103.3,141217,SDAE
+PRO-01306,2022/2023,2022,2023,Nampula,Mossuril,Feijão,888.4,815.3,842196,Relatorio local
+PRO-01307,2022/2023,2022,2023,Nampula,Mossuril,Arroz,452.5,371.0,796889,Inquerito agricola
+PRO-01308,2022/2023,2022,2023,Nampula,Mossuril,Gergelim,705.6,654.4,595351,SDAE
+PRO-01309,2022/2023,2022,2023,Nampula,Ilha de Moçambique,Milho,474.9,443.9,1040478,Direccao Provincial
+PRO-01310,2022/2023,2022,2023,Nampula,Ilha de Moçambique,Mandioca,1262.9,1133.9,15361293,Inquerito agricola
+PRO-01311,2022/2023,2022,2023,Nampula,Ilha de Moçambique,Amendoim,993.0,799.7,1119567,Direccao Provincial
+PRO-01312,2022/2023,2022,2023,Nampula,Ilha de Moçambique,Feijão,479.1,428.4,519289,Relatorio local
+PRO-01313,2022/2023,2022,2023,Nampula,Ilha de Moçambique,Arroz,308.4,273.5,454138,Direccao Provincial
+PRO-01314,2022/2023,2022,2023,Nampula,Ilha de Moçambique,Gergelim,444.0,347.0,357622,Relatorio local
+PRO-01315,2022/2023,2022,2023,Nampula,Lalaua,Milho,326.0,300.6,451389,Relatorio local
+PRO-01316,2022/2023,2022,2023,Nampula,Lalaua,Mandioca,975.3,798.2,10524528,Relatorio local
+PRO-01317,2022/2023,2022,2023,Nampula,Lalaua,Amendoim,766.2,707.4,718571,SDAE
+PRO-01318,2022/2023,2022,2023,Nampula,Lalaua,Feijão,117.0,94.8,70943,Inquerito agricola
+PRO-01319,2022/2023,2022,2023,Nampula,Lalaua,Arroz,185.3,177.6,442178,Direccao Provincial
+PRO-01320,2022/2023,2022,2023,Nampula,Lalaua,Gergelim,58.8,55.3,20762,Relatorio local
+PRO-01321,2022/2023,2022,2023,Nampula,Rapale,Milho,367.5,302.8,640217,Direccao Provincial
+PRO-01322,2022/2023,2022,2023,Nampula,Rapale,Mandioca,835.3,806.1,11147197,Estimativa distrital
+PRO-01323,2022/2023,2022,2023,Nampula,Rapale,Amendoim,321.1,310.0,494079,Inquerito agricola
+PRO-01324,2022/2023,2022,2023,Nampula,Rapale,Feijão,739.5,665.1,775878,Direccao Provincial
+PRO-01325,2022/2023,2022,2023,Nampula,Rapale ,Arroz,131.4,106.3,210388,Relatorio local
+PRO-01326,2022/2023,2022,2023,Nampula,Rapale,Gergelim,232.4,207.4,221000,Direccao Provincial
+PRO-01327,2023/2024,2023,2024,Nampula,Nampula,Milho,2806.3,2242.3,3977892,SDAE
+PRO-01328,2023/2024,2023,2024,Nampula,Nampula,Mandioca,2394.1,1776.6,20825602,Relatorio local
+PRO-01329,2023/2024,2023,2024,Nampula,Nampula,Amendoim,472.5,396.7,412488,SDAE
+PRO-01330,2023/2024,2023,2024,Nampula,Nampula,Feijão,710.2,602.9,599727,Direccao Provincial
+PRO-01331,2023/2024,2023,2024,Nampula,Nampula,Arroz,708.3,579.2,849464,Direccao Provincial
+PRO-01332,2023/2024,2023,2024,Nampula,Nampula,Gergelim,535.6,456.4,254808,Inquerito agricola
+PRO-01333,2023/2024,2023,2024,Nampula,Nacala-Porto,Milho,1701.1,1433.7,2630061,Inquerito agricola
+PRO-01334,2023/2024,2023,2024,Nampula,Nacala-Porto,Mandioca,360.3,312.1,3282957,Estimativa distrital
+PRO-01335,2023/2024,2023,2024,Nampula,Nacala-Porto,Amendoim,187.1,136.1,145493,Relatorio local
+PRO-01336,2023/2024,2023,2024,Nampula,Nacala-Porto,Feijão,1085.9,875.4,1059310,Relatorio local
+PRO-01337,2023/2024,2023,2024,Nampula,Nacala-Porto,Arroz,386.1,287.2,464289,Direccao Provincial
+PRO-01338,2023/2024,2023,2024,Nampula,Nacala-Porto,Gergelim,550.3,455.2,415784,Inquerito agricola
+PRO-01339,2023/2024,2023,2024,Nampula,Nacala-a-Velha,Milho,710.0,505.9,853948,Relatorio local
+PRO-01340,2023/2024,2023,2024,Nampula,Nacala-a-Velha,Mandioca,842.6,669.8,6192567,Relatorio local
+PRO-01341,2023/2024,2023,2024,Nampula,Nacala-a-Velha,Amendoim,783.6,561.5,466877,Inquerito agricola
+PRO-01342,2023/2024,2023,2024,Nampula,Nacala-a-Velha,Feijão,480.5,341.8,341993,SDAE
+PRO-01343,2023/2024,2023,2024,Nampula,Nacala-a-Velha,Arroz,526.1,464.8,585950,Relatorio local
+PRO-01344,2023/2024,2023,2024,Nampula,Nacala-a-Velha,Gergelim,743.6,676.8,380794,Inquerito agricola
+PRO-01345,2023/2024,2023,2024,Nampula,Monapo,Milho,2005.8,1801.6,2480784,Estimativa distrital
+PRO-01346,2023/2024,2023,2024,Nampula,Monapo,Mandioca,1588.1,1368.5,10558493,SDAE
+PRO-01347,2023/2024,2023,2024,Nampula,Monapo,Amendoim,1191.3,836.7,937467,SDAE
+PRO-01348,2023/2024,2023,2024,Nampula,Monapo,Feijão,296.2,231.2,158289,Relatorio local
+PRO-01349,2023/2024,2023,2024,Nampula,Monapo,Arroz,597.2,471.8,562902,SDAE
+PRO-01350,2023/2024,2023,2024,Nampula,Monapo,Gergelim,253.7,194.9,114372,Inquerito agricola
+PRO-01351,2023/2024,2023,2024,Nampula,Meconta,Milho,1239.6,858.9,2098125,SDAE
+PRO-01352,2023/2024,2023,2024,Nampula,Meconta,Mandioca,1926.5,1390.1,18734798,SDAE
+PRO-01353,2023/2024,2023,2024,Nampula,Meconta,Amendoim,936.4,763.1,1129708,Direccao Provincial
+PRO-01354,2023/2024,2023,2024,Nampula,Meconta,Feijão,504.3,448.9,369760,Direccao Provincial
+PRO-01355,2023/2024,2023,2024,Nampula,Meconta,Arroz,654.7,513.4,1222298,Relatorio local
+PRO-01356,2023/2024,2023,2024,Nampula,Meconta,Gergelim,98.2,78.5,72244,SDAE
+PRO-01357,2023/2024,2023,2024,Nampula,Murrupula,Milho,2228.3,1780.4,3138713,Relatorio local
+PRO-01358,2023/2024,2023,2024,Nampula,Murrupula,Mandioca,726.1,613.2,6113239,Estimativa distrital
+PRO-01359,2023/2024,2023,2024,Nampula,Murrupula,Amendoim,883.1,716.3,655229,Estimativa distrital
+PRO-01360,2023/2024,2023,2024,Nampula,Murrupula,Feijão,696.8,494.8,550318,Relatorio local
+PRO-01361,2023/2024,2023,2024,Nampula,Murrupula,Arroz,586.2,470.8,1018073,SDAE
+PRO-01362,2023/2024,2023,2024,Nampula,Murrupula,Gergelim,746.4,634.4,499037,Direccao Provincial
+PRO-01363,2023/2024,2023,2024,Nampula,Ribáuè,Milho,578.0,453.6,813915,Direccao Provincial
+PRO-01364,2023/2024,2023,2024,Nampula,Ribáuè,Mandioca,739.0,673.1,6643211,Inquerito agricola
+PRO-01365,2023/2024,2023,2024,Nampula,Ribáuè,Amendoim,792.6,621.9,787526,Inquerito agricola
+PRO-01366,2023/2024,2023,2024,Nampula,Ribáuè,Feijão,848.4,730.1,629168,Relatorio local
+PRO-01367,2023/2024,2023,2024,Nampula,Ribáuè,Arroz,295.7,237.7,350021,Relatorio local
+PRO-01368,2023/2024,2023,2024,Nampula,Ribáuè,Gergelim,724.2,590.8,407333,SDAE
+PRO-01369,2023/2024,2023,2024,Nampula,Malema,Milho,1790.1,1650.7,2159517,Estimativa distrital
+PRO-01370,2023/2024,2023,2024,Nampula,Malema,Mandioca,931.6,799.2,6584599,Direccao Provincial
+PRO-01371,2023/2024,2023,2024,Nampula,Malema,Amendoim,1067.0,1014.2,988869,Relatorio local
+PRO-01372,2023/2024,2023,2024,Nampula,Malema,Feijão,876.3,792.9,854305,Relatorio local
+PRO-01373,2023/2024,2023,2024,Nampula,Malema,Arroz,653.9,559.9,925854,Inquerito agricola
+PRO-01374,2023/2024,2023,2024,Nampula,MALEMA,Gergelim,574.5,446.0,379595,SDAE
+PRO-01375,2023/2024,2023,2024,Nampula,Mogovolas,Milho,2138.4,1813.2,2590402,Estimativa distrital
+PRO-01376,2023/2024,2023,2024,Nampula,Mogovolas,Mandioca,659.0,543.5,5542372,Relatorio local
+PRO-01377,2023/2024,2023,2024,Nampula,Mogovolas,Amendoim,463.5,413.2,434772,Relatorio local
+PRO-01378,2023/2024,2023,2024,Nampula,Mogovolas,Feijão,140.5,101.6,79066,Direccao Provincial
+PRO-01379,2023/2024,2023,2024,Nampula,Mogovolas,Arroz,82.8,59.2,84394,Direccao Provincial
+PRO-01380,2023/2024,2023,2024,Nampula,MOGOVOLAS,Gergelim,651.4,567.3,498105,Direccao Provincial
+PRO-01381,2023/2024,2023,2024,Nampula,Angoche,Milho,1904.3,1546.7,2078150,Inquerito agricola
+PRO-01382,2023/2024,2023,2024,Nampula,Angoche,Mandioca,487.4,436.8,4883623,Direccao Provincial
+PRO-01383,2023/2024,2023,2024,Nampula,Angoche,Amendoim,675.5,592.6,805693,Direccao Provincial
+PRO-01384,2023/2024,2023,2024,Nampula,Angoche,Feijão,794.3,663.4,600390,Estimativa distrital
+PRO-01385,2023/2024,2023,2024,Nampula,Angoche,Arroz,646.0,529.3,963684,Relatorio local
+PRO-01386,2023/2024,2023,2024,Nampula,Angoche,Gergelim,678.7,546.0,536683,Relatorio local
+PRO-01387,2023/2024,2023,2024,Nampula,Moma,Milho,981.7,845.7,1000124,Relatorio local
+PRO-01388,2023/2024,2023,2024,Nampula,Moma,Mandioca,421.3,320.0,2942381,SDAE
+PRO-01389,2023/2024,2023,2024,Nampula,Moma,Amendoim,655.6,563.5,638234,Inquerito agricola
+PRO-01390,2023/2024,2023,2024,Nampula,Moma,Feijão,539.3,419.0,448835,Inquerito agricola
+PRO-01391,2023/2024,2023,2024,Nampula,Moma,Arroz,453.6,333.8,391234,Inquerito agricola
+PRO-01392,2023/2024,2023,2024,Nampula,Moma,Gergelim,774.7,688.5,578120,Direccao Provincial
+PRO-01393,2023/2024,2023,2024,Nampula,Eráti,Milho,439.3,362.7,507699,Inquerito agricola
+PRO-01394,2023/2024,2023,2024,Nampula,Eráti,Mandioca,1245.6,1072.7,8512542,Direccao Provincial
+PRO-01395,2023/2024,2023,2024,Nampula,Eráti,Amendoim,339.8,321.5,237215,Relatorio local
+PRO-01396,2023/2024,2023,2024,Nampula,Eráti,Feijão,123.6,100.6,89701,Estimativa distrital
+PRO-01397,2023/2024,2023,2024,Nampula,Eráti,Arroz,354.1,259.0,432935,SDAE
+PRO-01398,2023/2024,2023,2024,Nampula,Eráti,Gergelim,253.4,211.5,144026,Estimativa distrital
+PRO-01399,2023/2024,2023,2024,Nampula,Memba,Milho,1941.4,1774.7,3924978,Direccao Provincial
+PRO-01400,2023/2024,2023,2024,Nampula,Memba,Mandioca,809.7,717.8,8742251,Inquerito agricola
+PRO-01401,2023/2024,2023,2024,Nampula,Memba,Amendoim,351.9,311.8,355111,Estimativa distrital
+PRO-01402,2023/2024,2023,2024,Nampula,Memba,Feijão,359.5,273.0,262552,Estimativa distrital
+PRO-01403,2023/2024,2023,2024,Nampula,Memba,Arroz,159.6,126.3,270532,Relatorio local
+PRO-01404,2023/2024,2023,2024,Nampula,Memba,Gergelim,74.2,52.4,55116,Relatorio local
+PRO-01405,2023/2024,2023,2024,Nampula,Mossuril,Milho,1331.5,1027.0,1335171,Inquerito agricola
+PRO-01406,2023/2024,2023,2024,Nampula,MOSSURIL,Mandioca,1678.0,1454.3,14413828,SDAE
+PRO-01407,2023/2024,2023,2024,Nampula,Mossuril,Amendoim,919.5,683.0,743628,Estimativa distrital
+PRO-01408,2023/2024,2023,2024,Nampula,Mossuril,Feijão,257.8,185.7,166308,Relatorio local
+PRO-01409,2023/2024,2023,2024,Nampula,Mossuril,Arroz,311.3,264.6,445847,Inquerito agricola
+PRO-01410,2023/2024,2023,2024,Nampula,Mossuril,Gergelim,346.3,281.8,210948,SDAE
+PRO-01411,2023/2024,2023,2024,Nampula,Ilha de Moçambique,Milho,1140.0,855.9,896866,Inquerito agricola
+PRO-01412,2023/2024,2023,2024,Nampula,Ilha de Moçambique,Mandioca,989.9,845.0,4257871,Inquerito agricola
+PRO-01413,2023/2024,2023,2024,Nampula,Ilha de Moçambique,Amendoim,355.7,322.6,272606,SDAE
+PRO-01414,2023/2024,2023,2024,Nampula,Ilha de Moçambique,Feijão,304.7,218.1,148169,Estimativa distrital
+PRO-01415,2023/2024,2023,2024,Nampula,Ilha de Moçambique,Arroz,468.3,348.5,278773,Inquerito agricola
+PRO-01416,2023/2024,2023,2024,Nampula,Ilha de Moçambique,Gergelim,447.1,391.0,218264,Estimativa distrital
+PRO-01417,2023/2024,2023,2024,Nampula,Lalaua,Milho,2124.4,1982.2,3832023,Relatorio local
+PRO-01418,2023/2024,2023,2024,Nampula,Lalaua,Mandioca,1378.7,1134.7,8981762,Direccao Provincial
+PRO-01419,2023/2024,2023,2024,Nampula,Lalaua,Amendoim,1010.6,802.7,865294,Direccao Provincial
+PRO-01420,2023/2024,2023,2024,Nampula,Lalaua,Feijão,599.5,433.9,447206,Estimativa distrital
+PRO-01421,2023/2024,2023,2024,Nampula,Lalaua,Arroz,239.0,204.0,248477,Estimativa distrital
+PRO-01422,2023/2024,2023,2024,Nampula,Lalaua,Gergelim,257.6,226.2,158526,Estimativa distrital
+PRO-01423,2023/2024,2023,2024,Nampula,Rapale,Milho,2181.4,1714.8,2609767,Direccao Provincial
+PRO-01424,2023/2024,2023,2024,Nampula,Rapale,Mandioca,276.0,202.0,1763464,SDAE
+PRO-01425,2023/2024,2023,2024,Nampula,Rapale,Amendoim,530.5,455.9,505629,Estimativa distrital
+PRO-01426,2023/2024,2023,2024,Nampula,Rapale,Feijão,578.6,472.3,421672,Direccao Provincial
+PRO-01427,2023/2024,2023,2024,Nampula,Rapale,Arroz,623.1,529.2,728122,Inquerito agricola
+PRO-01428,2023/2024,2023,2024,Nampula,Rapale,Gergelim,114.9,86.6,61893,Relatorio local
+PRO-00648,2016/2017,2016,2017,Nampula,Murrupula,Gergelim,390.3,369.3,92330,Relatorio local
+PRO-00741,2017/2018,2017,2018,Nampula,Meconta,Amendoim,692.8,622.6,736091,Estimativa distrital
+PRO-00394,2013/2014,2013,2014,Nampula,Ilha de Moçambique,Feijão,662.4,554.1,560574,SDAE
+PRO-00360,2013/2014,2013,2014,Nampula,Mogovolas,Gergelim,839.5,735.4,623900,Direccao Provincial
+PRO-00363,2013/2014,2013,2014,Nampula,Angoche,Amendoim,360.5,285.9,401181,SDAE
+PRO-00381,2013/2014,2013,2014,Nampula,Memba,Amendoim,683.3,665.7,793222,Direccao Provincial
+PRO-00798,2017/2018,2017,2018,Nampula,Mossuril,Gergelim,497.7,404.8,346290,Estimativa distrital
+PRO-01064,2020/2021,2020,2021,Nampula,Malema,Mandioca,438.7,349.2,4247918,Estimativa distrital
+PRO-00097,2010/2011,2010,2011,Nampula,Rapale,Milho,1228.3,1107.3,2977450,Relatorio local
+PRO-01343,2023/2024,2023,2024,Nampula,Nacala-a-Velha,Arroz,526.1,464.8,585950,Relatorio local
+PRO-00517,2015/2016,2015,2016,Nampula,Nacala-Porto,Milho,1747.9,1565.6,2512965,Estimativa distrital
+PRO-00757,2017/2018,2017,2018,Nampula,Malema,Milho,1576.0,1358.9,1742076,Estimativa distrital
+PRO-00832,2018/2019,2018,2019,Nampula,Nacala-a-Velha,Feijão,878.5,637.3,703336,Estimativa distrital
+PRO-01205,2021/2022,2021,2022,Nampula,Mossuril,Arroz,696.9,659.3,1787324,Relatorio local
+PRO-01239,2022/2023,2022,2023,Nampula,Nacala-a-Velha,Amendoim,595.9,539.6,604514,Inquerito agricola
+PRO-01409,2023/2024,2023,2024,Nampula,Mossuril,Arroz,311.3,264.6,445847,Inquerito agricola
+PRO-00309,2013/2014,2013,2014,Nampula,Nampula,Amendoim,761.9,738.1,718115,Relatorio local

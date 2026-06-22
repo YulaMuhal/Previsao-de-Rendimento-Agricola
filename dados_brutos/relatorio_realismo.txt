@@ -1,0 +1,67 @@
+RELATÓRIO DE REALISMO DO DATASET SINTÉTICO
+Projecto: Previsão de Rendimento Agrícola em Nampula
+
+1. Natureza dos dados
+Este conjunto de dados é sintético, bruto e não oficial. Foi criado para simular uma situação de recolha de dados agrícolas, climáticos, edáficos e de práticas agrícolas em diferentes distritos da província de Nampula. Não deve ser apresentado como dado real do Governo, do Ministério da Agricultura, do INE ou de qualquer instituição pública.
+
+2. Estrutura criada
+Foram criadas quatro tabelas brutas:
+- producao_agricola.csv
+- clima.csv
+- solo.csv
+- praticas_agricolas.csv
+
+Também foram criados:
+- dicionario_dados.csv
+- relatorio_realismo.txt
+
+3. Unidade de análise
+A unidade de análise foi definida como a combinação distrito-cultura-campanha agrícola. Isto permite observar diferenças entre locais, culturas e anos agrícolas.
+
+4. Campanhas agrícolas
+As campanhas foram simuladas de 2010/2011 a 2023/2024. Foram incluídas campanhas boas, médias e fracas. A campanha 2015/2016, 2018/2019 e 2023/2024 foram tratadas como campanhas relativamente fracas; 2012/2013, 2016/2017, 2020/2021 e 2021/2022 como campanhas mais favoráveis; as restantes como médias.
+
+5. Intervalos de rendimento implícito usados por cultura
+Os rendimentos não foram guardados directamente no ficheiro de produção. A produção foi gerada a partir de um rendimento implícito coerente com a cultura e a área colhida. Os intervalos de referência foram:
+- Milho: 600 a 3000 kg/ha
+- Mandioca: 4000 a 18000 kg/ha
+- Amendoim: 400 a 1800 kg/ha
+- Feijão: 300 a 1600 kg/ha
+- Arroz: 800 a 4000 kg/ha
+- Gergelim: 250 a 1200 kg/ha
+
+6. Regras usadas para gerar clima
+A chuva total variou por distrito e por campanha agrícola. Campanhas fracas tiveram tendência para menos chuva e mais dias secos. Campanhas boas tiveram chuva mais favorável, mas também foram incluídos casos de chuva excessiva. A chuva foi repartida entre início, meio e fim da época agrícola. A temperatura, humidade, radiação solar, dias sem chuva e dias de chuva forte foram simulados de forma coerente com a precipitação total e a condição da campanha.
+
+7. Regras usadas para gerar solo
+Os atributos de solo foram simulados por distrito, porque o solo é mais estável do que o clima. Foram geradas classes de textura, pH, carbono orgânico, argila, areia, silte, nitrogénio e capacidade de retenção de água. A qualidade do solo foi classificada como baixa, média ou boa.
+
+8. Regras usadas para gerar práticas agrícolas
+O uso de fertilizante, semente melhorada, irrigação, pesticida, assistência técnica e mecanização variou por distrito, cultura e campanha. Distritos com maior acesso simulado tiveram maior probabilidade de uso de insumos e assistência. As práticas agrícolas influenciaram a produção de forma moderada, sem criar uma relação perfeita.
+
+9. Imperfeições inseridas
+Foram inseridas imperfeições realistas:
+- valores ausentes em algumas colunas;
+- nomes de distritos com pequenas inconsistências ortográficas;
+- alguns registos duplicados;
+- datas de plantio e colheita em formatos diferentes;
+- valores extremos plausíveis em campanhas fracas ou muito chuvosas.
+
+10. Limitações
+Este dataset não foi extraído de fontes reais. As relações entre clima, solo, práticas agrícolas e produção foram simuladas com regras plausíveis, mas simplificadas. O dataset serve para treino académico, demonstração de pipeline, limpeza de dados, análise exploratória e prototipagem.
+
+11. Como avaliar o realismo
+O realismo pode ser avaliado por:
+- verificação de intervalos plausíveis por cultura;
+- consistência entre produção, área colhida e rendimento calculado;
+- análise da variação entre distritos;
+- análise da variação entre campanhas;
+- verificação de valores ausentes e duplicados;
+- comparação entre campanhas fracas, médias e boas;
+- observação da relação entre chuva, solo, práticas agrícolas e produção.
+
+12. Observação final
+O rendimento agrícola deve ser calculado posteriormente pelo utilizador:
+rendimento_kg_ha = producao_kg / area_colhida_ha
+
+Esse cálculo deve ser feito apenas depois da limpeza, padronização e integração dos dados.

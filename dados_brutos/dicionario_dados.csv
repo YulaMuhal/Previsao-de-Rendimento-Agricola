@@ -1,0 +1,52 @@
+﻿tabela,coluna,tipo_dado,descricao,exemplo
+producao_agricola.csv,id_producao,texto,Identificador único do registo de produção.,PRO-00001
+producao_agricola.csv,ano_campanha,texto,Campanha agrícola no formato ano inicial/ano final.,2020/2021
+producao_agricola.csv,ano_inicio,inteiro,Ano de início da campanha agrícola.,2020
+producao_agricola.csv,ano_fim,inteiro,Ano de fim da campanha agrícola.,2021
+producao_agricola.csv,provincia,texto,Província do registo.,Nampula
+producao_agricola.csv,distrito,texto,"Distrito da observação, com alguns erros intencionais de escrita.",Meconta
+producao_agricola.csv,cultura,texto,Cultura agrícola observada.,Milho
+producao_agricola.csv,area_plantada_ha,decimal,Área plantada em hectares.,1200.5
+producao_agricola.csv,area_colhida_ha,decimal,Área efectivamente colhida em hectares.,1120.4
+producao_agricola.csv,producao_kg,inteiro,Produção total em quilogramas.,1580000
+producao_agricola.csv,fonte_registo,texto,Fonte simulada do registo agrícola.,SDAE
+clima.csv,id_clima,texto,Identificador único do registo climático.,CLI-0001
+clima.csv,ano_campanha,texto,Campanha agrícola associada ao clima.,2020/2021
+clima.csv,distrito,texto,Distrito do registo climático.,Monapo
+clima.csv,chuva_total_mm,decimal,"Precipitação total na campanha agrícola, em milímetros.",850.2
+clima.csv,chuva_inicio_epoca_mm,decimal,Chuva no início da época agrícola.,230.1
+clima.csv,chuva_meio_epoca_mm,decimal,Chuva na fase intermédia da época agrícola.,420.5
+clima.csv,chuva_fim_epoca_mm,decimal,Chuva no fim da época agrícola.,199.6
+clima.csv,temp_media_c,decimal,Temperatura média da campanha.,26.5
+clima.csv,temp_max_media_c,decimal,Temperatura máxima média da campanha.,31.8
+clima.csv,temp_min_media_c,decimal,Temperatura mínima média da campanha.,21.2
+clima.csv,dias_sem_chuva,inteiro,Número estimado de dias secos.,42
+clima.csv,dias_chuva_forte,inteiro,Número estimado de dias com chuva forte.,9
+clima.csv,humidade_media_percent,decimal,Humidade relativa média em percentagem.,72.4
+clima.csv,radiacao_solar_media,decimal,Radiação solar média simulada.,20.3
+clima.csv,observacao_climatica,texto,Descrição qualitativa da campanha climática.,chuva adequada
+solo.csv,id_solo,texto,Identificador único do registo de solo.,SOL-001
+solo.csv,distrito,texto,Distrito do perfil de solo.,Murrupula
+solo.csv,solo_textura,texto,Classe textual simulada do solo.,franco-arenoso
+solo.csv,ph_solo,decimal,pH médio do solo.,5.8
+solo.csv,carbono_organico_g_kg,decimal,Carbono orgânico em g/kg.,12.4
+solo.csv,argila_percent,decimal,Percentagem de argila.,18.5
+solo.csv,areia_percent,decimal,Percentagem de areia.,60.1
+solo.csv,silte_percent,decimal,Percentagem de silte.,21.4
+solo.csv,nitrogenio_total_g_kg,decimal,Nitrogénio total em g/kg.,0.9
+solo.csv,capacidade_retencao_agua,decimal,Índice simulado de retenção de água entre 0 e 1.,0.58
+solo.csv,qualidade_solo,texto,Classificação qualitativa do solo.,media
+praticas_agricolas.csv,id_pratica,texto,Identificador único do registo de práticas agrícolas.,PRA-00001
+praticas_agricolas.csv,ano_campanha,texto,Campanha agrícola.,2020/2021
+praticas_agricolas.csv,distrito,texto,Distrito da prática agrícola.,Rapale
+praticas_agricolas.csv,cultura,texto,Cultura agrícola.,Feijão
+praticas_agricolas.csv,uso_fertilizante,inteiro,"Uso de fertilizante: 1=Sim, 0=Não.",1
+praticas_agricolas.csv,quantidade_fertilizante_kg_ha,decimal,Quantidade de fertilizante aplicada por hectare.,62.5
+praticas_agricolas.csv,uso_irrigacao,inteiro,"Uso de irrigação: 1=Sim, 0=Não.",0
+praticas_agricolas.csv,uso_semente_melhorada,inteiro,"Uso de semente melhorada: 1=Sim, 0=Não.",1
+praticas_agricolas.csv,uso_pesticida,inteiro,"Uso de pesticida: 1=Sim, 0=Não.",1
+praticas_agricolas.csv,assistencia_tecnica,inteiro,"Recebeu assistência técnica: 1=Sim, 0=Não.",1
+praticas_agricolas.csv,mecanizacao,inteiro,"Uso de mecanização: 1=Sim, 0=Não.",0
+praticas_agricolas.csv,densidade_plantio,inteiro,Densidade de plantio simulada.,45000
+praticas_agricolas.csv,data_plantio,texto/data,"Data de plantio, com formatos mistos intencionais.",2020-11-20
+praticas_agricolas.csv,data_colheita,texto/data,"Data de colheita, com formatos mistos intencionais.",15/05/2021
