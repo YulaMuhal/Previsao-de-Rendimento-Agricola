@@ -1,0 +1,18 @@
+﻿id_solo,distrito,solo_textura,ph_solo,carbono_organico_g_kg,argila_percent,areia_percent,silte_percent,nitrogenio_total_g_kg,capacidade_retencao_agua,qualidade_solo
+SOL-001,Nampula,franco,5.96,7.76,29.4,42.5,29.5,0.58,0.8,boa
+SOL-002,Nacala-Porto,arenoso,5.15,8.14,17.7,62.4,21.9,0.62,0.65,média
+SOL-003,Nacala-a-Velha,franco-arenoso,5.31,14.37,18.3,55.5,25.8,0.55,0.63,média
+SOL-004,Monapo,arenoso,5.78,14.09,15.6,71.1,11.4,0.42,0.58,média
+SOL-005,Meconta,franco,6.69,19.5,20.0,47.2,30.2,1.52,0.72,boa
+SOL-006,Murrupula,franco,5.74,6.0,23.3,48.7,25.8,1.67,0.63,média
+SOL-007,Ribáuè,franco-argiloso,5.79,13.43,37.3,30.2,31.4,0.62,0.89,boa
+SOL-009,Mogovolas,franco-arenoso,5.84,7.54,16.3,64.9,17.5,1.51,0.55,média
+SOL-010,Angoche,arenoso,6.23,16.68,16.0,62.1,23.2,0.46,0.71,boa
+SOL-014,Mossuril,arenoso,5.22,11.45,12.6,68.3,21.6,1.45,0.58,média
+SOL-011,Moma,arenoso,6.01,10.3,8.3,69.2,24.7,0.44,0.48,média
+SOL-012,Eráti,franco-arenoso,5.69,7.23,19.7,63.1,19.5,1.38,0.56,média
+SOL-013,Memba,arenoso,5.74,13.08,13.2,77.2,11.2,0.97,0.62,média
+SOL-016,Lalaua,franco-arenoso,5.83,17.21,14.2,64.5,23.7,1.65,0.68,boa
+SOL-015,Ilha de Moçambique,franco,5.04,18.98,18.9,39.6,40.2,1.52,0.77,boa
+SOL-008,Malema,arenoso,5.38,11.14,9.2,63.8,24.3,,0.56,média
+SOL-017,Rapale,arenoso,5.6,,8.2,68.4,21.8,1.6,0.61,boa
